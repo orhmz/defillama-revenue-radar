@@ -51,3 +51,6 @@ class LedgerTests(unittest.TestCase):
         later=report("2026-12-07")
         later["candidates"][0]["current_7d_usd"]=11000
         self.assertEqual(reconcile(later,state)[1],[])
+
+    def test_same_closed_period_not_event(self):
+        self.assertEqual(reconcile(report(flags=["same_closed_period"]),empty())[1],[])
