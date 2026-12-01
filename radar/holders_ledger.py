@@ -22,6 +22,16 @@ def reconcile(report, state):
         raise ValueError("Out-of-order report")
     events = dict(state["events"])
     new = []
+    quiet = dict(state.get("quiet", {}))
+    consecutive = bool(state.get("last_day")) and (date.fromisoformat(day)-date.fromisoformat(state["last_day"])).days==1
+    if state.get("last_day")==day:
+        return state, []
+    observations=report.get("observations",{})
+    for ident in set(quiet) | set(observations):
+        previous=quiet.get(ident,{}) if consecutive else {}
+        observed=observations.get(ident,{})
+        quiet[ident]={kind:previous.get(kind,0)+1 if observed.get(kind) is False else 0 for kind in ("weekly_momentum","positive_after_zero_window")}
+
     for row in report["candidates"]:
         if row["day"] != day:
             raise ValueError("Inconsistent period")
@@ -39,13 +49,14 @@ def reconcile(report, state):
                 if (date.fromisoformat(day) - date.fromisoformat(last["first_period"])).days < 7:
                     continue
                 current, baseline = row.get("current_7d_usd"), last.get("current_7d_usd")
-                if kind != "weekly_momentum" or type(current) not in (int,float) or type(baseline) not in (int,float) or baseline <= 0 or current-baseline < 1000 or current < baseline*1.25:
+                rearmed=consecutive and state.get("quiet",{}).get(str(row["id"]),{}).get(kind,0)>=7
+                if not rearmed and (kind != "weekly_momentum" or type(current) not in (int,float) or type(baseline) not in (int,float) or baseline <= 0 or current-baseline < 1000 or current < baseline*1.25):
                     continue
             event = {"event_id":key,"protocol_id":str(row["id"]),"kind":kind,"first_period":day,
                      "current_7d_usd":row.get("current_7d_usd"), "status":"preview_unverified","notification_eligible":False}
             events[key] = event
             new.append(event)
-    return {"version":1,"last_day":day,"events":events}, new
+    return {"version":1,"last_day":day,"events":events,"quiet":quiet}, new
 
 def load(path):
     path = Path(path)
