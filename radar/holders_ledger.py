@@ -33,10 +33,16 @@ def reconcile(report, state):
             if key in events:
                 continue
             # One ongoing episode, not one alert per overlapping weekly window.
-            if any(e["protocol_id"] == str(row["id"]) and e["kind"] == kind for e in events.values()):
-                continue
+            prior = [e for e in events.values() if e["protocol_id"] == str(row["id"]) and e["kind"] == kind]
+            if prior:
+                last = max(prior, key=lambda e: e["first_period"])
+                if (date.fromisoformat(day) - date.fromisoformat(last["first_period"])).days < 7:
+                    continue
+                current, baseline = row.get("current_7d_usd"), last.get("current_7d_usd")
+                if kind != "weekly_momentum" or type(current) not in (int,float) or type(baseline) not in (int,float) or baseline <= 0 or current-baseline < 1000 or current < baseline*1.25:
+                    continue
             event = {"event_id":key,"protocol_id":str(row["id"]),"kind":kind,"first_period":day,
-                     "status":"preview_unverified","notification_eligible":False}
+                     "current_7d_usd":row.get("current_7d_usd"), "status":"preview_unverified","notification_eligible":False}
             events[key] = event
             new.append(event)
     return {"version":1,"last_day":day,"events":events}, new
