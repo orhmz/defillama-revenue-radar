@@ -42,7 +42,7 @@ def scan(current, previous, now):
             reasons.append("daily_threshold")
         if number(a) and number(b) and b > 0 and a-b >= 1000 and a/b >= 1.25:
             reasons.append("weekly_momentum")
-        if number(a) and b == 0 and a > 0:
+        if number(a) and number(b) and b == 0 and a > 0:
             reasons.append("positive_after_zero_window")
         if number(rolling.get("total24h")) and rolling["total24h"] >= 5000:
             reasons.append("rolling_watch")
