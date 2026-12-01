@@ -18,6 +18,19 @@ def advance(incoming, directory, now):
     day=date.fromisoformat(f["last_completed_utc_day"])
     prior=date.fromisoformat(p["last_completed_utc_day"])
     if day==prior:
+        changes=[]
+        _,old_rows=feed(old,now,False)
+        _,new_rows=feed(incoming,now)
+        for ident in sorted(old_rows.keys() & new_rows.keys()):
+            before,after=old_rows[ident],new_rows[ident]
+            fields={}
+            for key in ("current_7d_usd","previous_7d_usd","daily_completed_utc"):
+                if before.get(key)!=after.get(key):
+                    fields[key]={"before":before.get(key),"after":after.get(key)}
+            if fields:
+                changes.append({"id":ident,"changes":fields})
+        if changes:
+            save(directory/"holders-revision.json",{"day":day.isoformat(),"fetched_at":f["fetched_at_utc"],"changes":changes,"alerts_enabled":False})
         return "same_period_preserved"
     if day-prior!=timedelta(days=1):
         raise ValueError("Nonconsecutive closed periods; manual recovery required")
