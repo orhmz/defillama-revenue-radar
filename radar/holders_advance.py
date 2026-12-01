@@ -6,6 +6,7 @@ from pathlib import Path
 from .holders_preview import feed, scan
 from .holders_ledger import load, save, reconcile
 from .holders_assess import assess
+from .holders_integrated import evaluate
 
 def advance(incoming, directory, now):
     current=directory/"holders-current.json"
@@ -52,7 +53,11 @@ def advance(incoming, directory, now):
     state=load(ledger)
     updated,events=reconcile(report,state)
     for row in report["candidates"]:
-        row["research_score"]=assess(row)
+        # No reviewed evidence registry yet: explicitly score only available data.
+        assessment=evaluate(row,{"protocol_id":row["id"]},now)
+        row["research_score"]=assessment["assessment"]
+        row["research_evidence"]=assessment
+        row["notification_eligible"]=False
     report["preview_events"]=events
     save(directory/"holders-previous.json",old)
     save(directory/"holders-report.json",report)
