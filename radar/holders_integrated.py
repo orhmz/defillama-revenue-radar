@@ -32,4 +32,13 @@ def evaluate(row, evidence, now):
                 factors["tokenomics"]=details[key]["tokenomics_factor"]
         except (ValueError,KeyError,TypeError) as error:
             errors[key]=str(error)
+    market=details.get("market",{})
+    liq,vol=market.get("liquidity"),market.get("volume_24h")
+    if number(liq) and number(vol):
+        factors["liquidity"]=min(1,liq/100000,vol/25000)
+    mechanism=details.get("mechanism",{})
+    if mechanism.get("status")=="reviewed_execution":
+        factors["evidence"]=.7 if market else .5
+    elif mechanism.get("status")=="documented_unconfirmed":
+        factors["evidence"]=.3
     return {"protocol_id":str(row["id"]),"assessment":score(factors),"details":details,"errors":errors,"notification_eligible":False}
