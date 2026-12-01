@@ -60,3 +60,41 @@ jobs:
           python -m radar.holders_replay replay/previous/source_snapshot.json replay/current/source_snapshot.json --output restored/recheck.json --ledger restored/ledger.json --require-ledger
           python -c "import json; r=json.load(open('restored/recheck.json')); assert not r['preview_events']; print('Restored checkpoint: zero repeated events')"
 
+  durable-checkpoint-test:
+    needs: tests
+    if: github.event_name == 'push' && github.ref == 'refs/heads/holders-v2-preview'
+    permissions:
+      contents: write
+    concurrency:
+      group: holders-v2-state-preview-writer
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v7
+        with:
+          name: holders-preview-replay
+          path: replay
+      - uses: actions/checkout@v5
+        with:
+          ref: holders-v2-state-preview
+          path: checkpoint-repo
+      - name: Update isolated preview checkpoint
+        run: |
+          python -m radar.holders_checkpoint replay/report.json checkpoint-repo/state/holders-preview.json
+          python -m radar.holders_checkpoint replay/report.json checkpoint-repo/state/holders-preview.json
+          cd checkpoint-repo
+          test "$(git branch --show-current)" = holders-v2-state-preview
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- state/holders-preview.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update isolated holders preview checkpoint'
+            git push origin HEAD:refs/heads/holders-v2-state-preview
+          fi
