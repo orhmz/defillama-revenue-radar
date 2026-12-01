@@ -40,10 +40,10 @@ def reconcile(report, state):
             if kind not in row["reasons"] or "incomplete_history" in row["flags"] or "no_prior_coverage" in row["flags"] or "same_closed_period" in row["flags"]:
                 continue
             key = event_key(row["id"], kind, day)
-            if key in events:
+            if key in events or key in state.get("notification_history",{}):
                 continue
             # One ongoing episode, not one alert per overlapping weekly window.
-            prior = [e for e in events.values() if e["protocol_id"] == str(row["id"]) and e["kind"] == kind]
+            prior = [e for e in list(events.values()) + [{**h,"first_period":h["period"]} for h in state.get("notification_history",{}).values()] if e["protocol_id"] == str(row["id"]) and e["kind"] == kind and e["first_period"] <= day]
             if prior:
                 last = max(prior, key=lambda e: e["first_period"])
                 if (date.fromisoformat(day) - date.fromisoformat(last["first_period"])).days < 7:
