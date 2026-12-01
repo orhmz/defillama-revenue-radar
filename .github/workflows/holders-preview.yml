@@ -29,8 +29,34 @@ jobs:
           gh run download 46473330349 -n revenue-source-snapshot -D replay/previous
           gh run download 46602327262 -n revenue-source-snapshot -D replay/current
       - name: Replay actual historical data
-        run: python -m radar.holders_replay replay/previous/source_snapshot.json replay/current/source_snapshot.json --output replay/report.json
+        run: python -m radar.holders_replay replay/previous/source_snapshot.json replay/current/source_snapshot.json --output replay/report.json --ledger replay/ledger.json
       - uses: actions/upload-artifact@v6
         with:
           name: holders-preview-replay
-          path: replay/report.json
+          path: |
+            replay/report.json
+            replay/ledger.json
+  restore-test:
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v7
+        with:
+          name: holders-preview-replay
+          path: restored
+      - name: Download historical snapshots
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 46473330349 -n revenue-source-snapshot -D replay/previous
+          gh run download 46602327262 -n revenue-source-snapshot -D replay/current
+      - name: Verify restored ledger suppresses repeated events
+        run: |
+          python -m radar.holders_replay replay/previous/source_snapshot.json replay/current/source_snapshot.json --output restored/recheck.json --ledger restored/ledger.json --require-ledger
+          python -c "import json; r=json.load(open('restored/recheck.json')); assert not r['preview_events']; print('Restored checkpoint: zero repeated events')"
+
