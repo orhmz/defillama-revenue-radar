@@ -29,6 +29,7 @@ def scan(current, previous, now):
     if datetime.fromisoformat(p["fetched_at_utc"]) >= datetime.fromisoformat(f["fetched_at_utc"]) or p["last_completed_utc_day"] > day:
         raise ValueError("Invalid baseline order")
     candidates = []
+    observations = {}
     for ident, row in rows.items():
         prior = old.get(ident)
         series = row["daily_completed_utc"]
@@ -46,6 +47,8 @@ def scan(current, previous, now):
             reasons.append("positive_after_zero_window")
         if number(rolling.get("total24h")) and rolling["total24h"] >= 5000:
             reasons.append("rolling_watch")
+        if prior is not None and row["complete_14d"] and number(a) and number(b) and p["last_completed_utc_day"] < day:
+            observations[ident] = {"weekly_momentum": "weekly_momentum" in reasons, "positive_after_zero_window": "positive_after_zero_window" in reasons}
         if not reasons:
             continue
         flags = []
@@ -64,7 +67,7 @@ def scan(current, previous, now):
             "tier": "very_strong" if number(latest) and latest >= 40000 else "strong" if number(latest) and latest >= 15000 else "watch",
             "notification_eligible": False})
     return {"mode": "preview", "alerts_enabled": False, "source": f["source"], "day": day,
-            "coverage": f["coverage"], "baseline_day": p["last_completed_utc_day"], "candidates": candidates}
+            "coverage": f["coverage"], "baseline_day": p["last_completed_utc_day"], "candidates": candidates, "observations": observations}
 
 def main():
     parser = argparse.ArgumentParser()
