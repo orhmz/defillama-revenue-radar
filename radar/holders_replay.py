@@ -4,6 +4,7 @@ import argparse
 from datetime import datetime
 from pathlib import Path
 from .holders_preview import scan
+from .holders_assess import assess
 from .holders_ledger import reconcile, load, save
 
 def main():
@@ -25,6 +26,8 @@ def main():
     state=load(args.ledger)
     _,repeated=reconcile(report,state)
     assert not repeated, "Replay generated duplicates"
+    for row in report['candidates']:
+        row['research_score']=assess(row)
     report["historical_replay"]=True
     report["preview_events"]=events
     report["repeat_events"]=len(repeated)
