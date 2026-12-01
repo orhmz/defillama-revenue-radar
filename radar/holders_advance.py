@@ -5,8 +5,7 @@ from datetime import datetime, timezone, date, timedelta
 from pathlib import Path
 from .holders_preview import feed, scan
 from .holders_ledger import load, save, reconcile
-from .holders_assess import assess
-from .holders_integrated import evaluate
+from .holders_enrich import enrich
 
 def advance(incoming, directory, now):
     current=directory/"holders-current.json"
@@ -52,9 +51,12 @@ def advance(incoming, directory, now):
     report=scan(incoming,old,now)
     state=load(ledger)
     updated,events=reconcile(report,state)
+    registry_path=directory/"holders-identity-registry.json"
+    registry=json.loads(registry_path.read_text()) if registry_path.is_file() else {}
+    if not isinstance(registry,dict):
+        raise ValueError("Invalid identity registry")
     for row in report["candidates"]:
-        # No reviewed evidence registry yet: explicitly score only available data.
-        assessment=evaluate(row,{"protocol_id":row["id"]},now)
+        assessment=enrich(row,registry,now)
         row["research_score"]=assessment["assessment"]
         row["research_evidence"]=assessment
         row["notification_eligible"]=False
