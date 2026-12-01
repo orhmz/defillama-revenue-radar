@@ -14,7 +14,7 @@ def fetch(url):
     with urllib.request.urlopen(req,timeout=25) as response:
         return json.load(response)
 
-def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone.utc)):
+def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone.utc),raw=False):
     chain=expected.get("chain_id")
     if expected.get("verified") is not True or not expected.get("source") or type(chain) is not int or chain not in CHAINS:
         raise ValueError("Unsupported or unverified token")
@@ -44,6 +44,8 @@ def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone
               "observed_at":now.isoformat(),"market_cap":pair.get("marketCap"),
               "fdv":pair.get("fdv"),"liquidity":liquidity,
               "volume_24h":(pair.get("volume") or {}).get("h24")}
+    if raw:
+        return observed
     result=assess_market(expected,observed,revenue_30d,now)
     result.update({"pair_address":pair.get("pairAddress"),"liquidity_scope":"largest matching pool only",
                    "volume_scope":"selected pool only","timestamp_type":"retrieval_time_not_provider_quote_time"})
