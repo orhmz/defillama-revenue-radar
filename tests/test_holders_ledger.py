@@ -36,3 +36,18 @@ class LedgerTests(unittest.TestCase):
     def test_never_notify(self):
         _,events = reconcile(report(),empty())
         self.assertFalse(events[0]["notification_eligible"])
+
+    def test_material_new_week(self):
+        first=report()
+        first["candidates"][0]["current_7d_usd"]=10000
+        state,_=reconcile(first,empty())
+        later=report("2026-12-07")
+        later["candidates"][0]["current_7d_usd"]=14000
+        self.assertEqual(len(reconcile(later,state)[1]),1)
+    def test_small_new_week(self):
+        first=report()
+        first["candidates"][0]["current_7d_usd"]=10000
+        state,_=reconcile(first,empty())
+        later=report("2026-12-07")
+        later["candidates"][0]["current_7d_usd"]=11000
+        self.assertEqual(reconcile(later,state)[1],[])
