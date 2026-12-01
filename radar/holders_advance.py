@@ -33,7 +33,21 @@ def advance(incoming, directory, now):
             save(directory/"holders-revision.json",{"day":day.isoformat(),"fetched_at":f["fetched_at_utc"],"changes":changes,"alerts_enabled":False})
         return "same_period_preserved"
     if day-prior!=timedelta(days=1):
-        raise ValueError("Nonconsecutive closed periods; manual recovery required")
+        if day<prior:
+            raise ValueError("Out-of-order snapshot")
+        state=load(ledger)
+        if state.get("last_day")!=prior.isoformat():
+            raise ValueError("Inconsistent checkpoint")
+        # A gap is not evidence of a new event. Preserve history and reset
+        # consecutive quiet counters; resume from a fresh validated baseline.
+        recovery={"mode":"gap_rebaseline","from_day":prior.isoformat(),
+                  "to_day":day.isoformat(),"missing_days":(day-prior).days-1,
+                  "alerts_enabled":False,"preview_events":[]}
+        save(directory/"holders-previous.json",old)
+        save(directory/"holders-report.json",recovery)
+        save(ledger,{**state,"last_day":day.isoformat(),"quiet":{}})
+        save(current,incoming)
+        return "gap_rebaseline"
     report=scan(incoming,old,now)
     state=load(ledger)
     updated,events=reconcile(report,state)
