@@ -56,7 +56,7 @@ def reconcile(report, state):
                      "current_7d_usd":row.get("current_7d_usd"), "status":"preview_unverified","notification_eligible":False}
             events[key] = event
             new.append(event)
-    return {"version":1,"last_day":day,"events":events,"quiet":quiet}, new
+    return {**state,"version":1,"last_day":day,"events":events,"quiet":quiet}, new
 
 def load(path):
     path = Path(path)
