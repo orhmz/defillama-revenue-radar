@@ -54,3 +54,39 @@ class LedgerTests(unittest.TestCase):
 
     def test_same_closed_period_not_event(self):
         self.assertEqual(reconcile(report(flags=["same_closed_period"]),empty())[1],[])
+
+    def quiet_day(self, state, day, observed=True):
+        r=report(day)
+        r["candidates"]=[]
+        r["observations"]={"123":{"weekly_momentum":False,"positive_after_zero_window":False}} if observed else {}
+        return reconcile(r,state)[0]
+
+    def test_rearm_after_seven_quiet_days(self):
+        state,_=reconcile(report(),empty())
+        for i in range(1,8):
+            state=self.quiet_day(state,f"2026-12-{i:02d}")
+        self.assertEqual(len(reconcile(report("2026-12-08"),state)[1]),1)
+
+    def test_missing_day_breaks_quiet_streak(self):
+        state,_=reconcile(report(),empty())
+        for i in range(1,8):
+            state=self.quiet_day(state,f"2026-12-{i:02d}",observed=i!=4)
+        self.assertEqual(reconcile(report("2026-12-08"),state)[1],[])
+
+    def test_gap_breaks_quiet_streak(self):
+        state,_=reconcile(report(),empty())
+        for i in (1,2,3,5,6,7,8):
+            state=self.quiet_day(state,f"2026-12-{i:02d}")
+        self.assertEqual(reconcile(report("2026-12-09"),state)[1],[])
+
+    def test_same_day_does_not_increment_quiet(self):
+        state,_=reconcile(report(),empty())
+        for _ in range(8):
+            state=self.quiet_day(state,"2026-12-01")
+        self.assertEqual(state["quiet"]["123"]["weekly_momentum"],1)
+
+    def test_zero_window_can_rearm(self):
+        state,_=reconcile(report(reasons=["positive_after_zero_window"]),empty())
+        for i in range(1,8):
+            state=self.quiet_day(state,f"2026-12-{i:02d}")
+        self.assertEqual(len(reconcile(report("2026-12-08",reasons=["positive_after_zero_window"]),state)[1]),1)
