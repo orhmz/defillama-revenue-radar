@@ -38,3 +38,15 @@ class AdvanceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             advance(self.incoming,self.p,NOW)
         self.assertEqual(self.ledger.read_bytes(),before)
+    def test_revision_is_not_event(self):
+        advance(self.incoming,self.p,NOW)
+        before=self.ledger.read_bytes()
+        baseline=self.current.read_bytes()
+        revised=doc(rows=[row(a=25000,b=10000)])
+        revised["feeds"]["holders_global"]["fetched_at_utc"]="2026-12-01T11:00:00+00:00"
+        self.assertEqual(advance(revised,self.p,NOW),"same_period_preserved")
+        self.assertEqual(self.ledger.read_bytes(),before)
+        self.assertEqual(self.current.read_bytes(),baseline)
+        audit=json.loads((self.p/"holders-revision.json").read_text())
+        self.assertEqual(audit["changes"][0]["changes"]["current_7d_usd"],{"before":20000,"after":25000})
+        self.assertFalse(audit["alerts_enabled"])
