@@ -39,3 +39,7 @@ class PreviewTests(unittest.TestCase):
         d["feeds"]["holders_global"]["source"]="wrong"
         with self.assertRaises(ValueError):
             scan(d,old(),NOW)
+
+    def test_boolean_not_zero(self):
+        c=scan(doc(rows=[row(b=False)]),old(),NOW)["candidates"][0]
+        self.assertNotIn("positive_after_zero_window",c["reasons"])
