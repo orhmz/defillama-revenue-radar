@@ -27,7 +27,7 @@ def reconcile(report, state):
             raise ValueError("Inconsistent period")
         # Rolling observations and new listings alone never create events.
         for kind in ("weekly_momentum", "positive_after_zero_window"):
-            if kind not in row["reasons"] or "incomplete_history" in row["flags"] or "no_prior_coverage" in row["flags"]:
+            if kind not in row["reasons"] or "incomplete_history" in row["flags"] or "no_prior_coverage" in row["flags"] or "same_closed_period" in row["flags"]:
                 continue
             key = event_key(row["id"], kind, day)
             if key in events:
