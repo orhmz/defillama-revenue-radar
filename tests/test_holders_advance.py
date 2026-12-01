@@ -50,3 +50,17 @@ class AdvanceTests(unittest.TestCase):
         audit=json.loads((self.p/"holders-revision.json").read_text())
         self.assertEqual(audit["changes"][0]["changes"]["current_7d_usd"],{"before":20000,"after":25000})
         self.assertFalse(audit["alerts_enabled"])
+
+    def test_gap_recovery_preserves_history(self):
+        self.current.write_text(json.dumps(doc("2026-11-28T10:00:00+00:00","2026-11-27",[row()])))
+        state={"version":1,"last_day":"2026-11-27","events":{"existing":{"notification_eligible":False}},"quiet":{"123":{"weekly_momentum":6}}}
+        self.ledger.write_text(json.dumps(state))
+        self.assertEqual(advance(self.incoming,self.p,NOW),"gap_rebaseline")
+        recovered=json.loads(self.ledger.read_text())
+        self.assertEqual(recovered["events"],state["events"])
+        self.assertEqual(recovered["quiet"],{})
+        self.assertEqual(recovered["last_day"],"2026-11-30")
+        report=json.loads((self.p/"holders-report.json").read_text())
+        self.assertEqual(report["missing_days"],2)
+        self.assertEqual(report["preview_events"],[])
+        self.assertEqual(advance(self.incoming,self.p,NOW),"same_period_preserved")
