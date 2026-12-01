@@ -3,6 +3,8 @@ name: Revenue radar
 on:
   schedule:
     - cron: '17 6 * * *'
+    - cron: '17 10 * * *'
+    - cron: '17 14 * * *'
   workflow_dispatch:
     inputs:
       notify:
@@ -22,6 +24,8 @@ jobs:
     if: github.ref == 'refs/heads/main' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     timeout-minutes: 10
+    outputs:
+      needed: ${{ steps.guard.outputs.needed }}
     permissions:
       contents: read
       actions: read
@@ -30,15 +34,38 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - name: Check published UTC day
+        id: guard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          python - <<'PY'
+          import os
+          from datetime import datetime, timezone, timedelta
+          from radar.checkpoint import last_published_day
+          needed = True
+          if os.environ['EVENT_NAME'] == 'schedule':
+              today = datetime.now(timezone.utc).date()
+              last = last_published_day(os.environ['GITHUB_REPOSITORY'], os.environ['GITHUB_TOKEN'], today=today)
+              needed = last is None or last < today - timedelta(days=1)
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print(f'needed={str(needed).lower()}', file=out)
+          print(f'Scan needed: {needed}')
+          PY
       - name: Check radar rules
+        if: steps.guard.outputs.needed == 'true'
         run: python -m unittest discover -s tests -v
       - name: Scan public daily revenue data
+        if: steps.guard.outputs.needed == 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python -m radar.cli --output out --resume-github
       - name: Add report to run summary
+        if: steps.guard.outputs.needed == 'true'
         run: cat out/report.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v6
+        if: steps.guard.outputs.needed == 'true'
         with:
           name: revenue-radar-report
           path: out/
@@ -47,7 +74,7 @@ jobs:
 
   notify:
     needs: scan
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.notify))
+    if: needs.scan.outputs.needed == 'true' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.notify))
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
