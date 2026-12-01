@@ -26,15 +26,17 @@ jobs:
         with:
           ref: holders-v2-state-preview
           path: checkpoint-repo
-      - name: Capture validated global holders data
-        run: python -m radar.holders_capture --output checkpoint-repo/state/holders-current.json
+      - name: Capture and compare validated global holders data
+        run: |
+          python -m radar.holders_capture --output next.json
+          python -m radar.holders_advance next.json checkpoint-repo/state
       - name: Persist validated capture only
         run: |
           cd checkpoint-repo
           test "$(git branch --show-current)" = holders-v2-state-preview
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- state/holders-current.json
+          git add -- state/
           if ! git diff --cached --quiet; then
             git commit -m 'Store validated holders preview snapshot'
             git push origin HEAD:refs/heads/holders-v2-state-preview
