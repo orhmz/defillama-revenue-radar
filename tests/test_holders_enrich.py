@@ -61,3 +61,18 @@ class EnrichTests(unittest.TestCase):
         for chain in self.row["chains"]:
             self.assertIn(chain,result["errors"]["market_fetch"])
         self.assertFalse(result["notification_eligible"])
+
+    def test_unverified_identity_never_fetches(self):
+        self.identity["verified"]=False
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("market_fetch",result["errors"])
+
+    def test_blank_identity_source_never_fetches(self):
+        self.identity["source"]="  "
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("market_fetch",result["errors"])
+
+    def test_invalid_identity_address_never_fetches(self):
+        self.identity["address"]="0x0"
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("market_fetch",result["errors"])
