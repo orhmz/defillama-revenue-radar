@@ -18,4 +18,5 @@ def assess_market(expected, observed, revenue_30d, now):
         values[key]=v if number(v) else None
     if values["market_cap"] is not None and values["fdv"] is not None and values["market_cap"]>values["fdv"]:
         raise ValueError("Inconsistent valuation")
-    return {**values,**valuation(revenue_30d,values["market_cap"],values["fdv"],identity_verified=True),"source":observed["source"],"observed_at":stamp.isoformat(),"notification_eligible":False}
+    scope={key:observed[key] for key in ("pair_address","liquidity_scope","volume_scope","timestamp_type") if key in observed}
+    return {**scope,**values,**valuation(revenue_30d,values["market_cap"],values["fdv"],identity_verified=True),"source":observed["source"],"observed_at":stamp.isoformat(),"notification_eligible":False}
