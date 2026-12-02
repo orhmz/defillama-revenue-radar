@@ -32,3 +32,15 @@ class EnrichTests(unittest.TestCase):
         result=enrich(self.row,self.registry,NOW,fail)
         self.assertIn("market_fetch",result["errors"])
         self.assertFalse(result["notification_eligible"])
+
+    def test_cross_network_identity(self):
+        self.identity["chain_id"]=8453
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("market_fetch",result["errors"])
+    def test_unsupported_network(self):
+        self.identity["chain_id"]=999999
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("market_fetch",result["errors"])
+    def test_missing_coverage_explicit(self):
+        result=enrich(self.row,{},NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("market_fetch",result["errors"])
