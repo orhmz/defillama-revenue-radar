@@ -44,3 +44,20 @@ class EnrichTests(unittest.TestCase):
     def test_missing_coverage_explicit(self):
         result=enrich(self.row,{},NOW,lambda *a,**k:self.fail("Unexpected fetch"))
         self.assertIn("market_fetch",result["errors"])
+
+    def test_malformed_registry_record(self):
+        result=enrich(self.row,{"1":"invalid"},NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("Malformed",result["errors"]["market_fetch"])
+        self.assertFalse(result["notification_eligible"])
+
+    def test_invalid_chain_coverage(self):
+        self.row["chains"]=None
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIn("Invalid protocol chain coverage",result["errors"]["market_fetch"])
+
+    def test_unsupported_coverage_labels(self):
+        self.row["chains"]=["Solana","Robinhood","Elysium"]
+        result=enrich(self.row,{},NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        for chain in self.row["chains"]:
+            self.assertIn(chain,result["errors"]["market_fetch"])
+        self.assertFalse(result["notification_eligible"])
