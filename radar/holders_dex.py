@@ -26,24 +26,33 @@ def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone
         raise ValueError("Unexpected market response")
     matches=[]
     for pair in pairs:
-        if pair.get("chainId")!=network:
+        if not isinstance(pair,dict) or pair.get("chainId")!=network:
+            continue
+        base=pair.get("baseToken")
+        if not isinstance(base,dict):
             continue
         try:
-            if evm_address(pair.get("baseToken",{}).get("address"))!=address:
+            if evm_address(base.get("address"))!=address:
                 continue
         except ValueError:
             continue
-        liquidity=(pair.get("liquidity") or {}).get("usd")
+        pool=pair.get("liquidity")
+        if not isinstance(pool,dict):
+            continue
+        liquidity=pool.get("usd")
         if number(liquidity) and liquidity>0:
             matches.append((liquidity,pair))
     if not matches:
         raise ValueError("No matching liquid base-token pair")
     liquidity,pair=max(matches,key=lambda item:item[0])
+    volume=pair.get("volume")
+    if not isinstance(volume,dict):
+        volume={}
     now=clock()
     observed={"chain_id":chain,"address":address,"source":url,"currency":"USD",
               "observed_at":now.isoformat(),"market_cap":pair.get("marketCap"),
               "fdv":pair.get("fdv"),"liquidity":liquidity,
-              "volume_24h":(pair.get("volume") or {}).get("h24")}
+              "volume_24h":volume.get("h24")}
     observed.update({"pair_address":pair.get("pairAddress"),"liquidity_scope":"largest matching pool only",
                    "volume_scope":"selected pool only","timestamp_type":"retrieval_time_not_provider_quote_time"})
     if raw:
