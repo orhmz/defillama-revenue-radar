@@ -11,10 +11,13 @@ class EnrichTests(unittest.TestCase):
         self.assertEqual(identity,self.identity)
         self.assertEqual(revenue,100000)
         self.assertTrue(kwargs["raw"])
-        return {"chain_id":1,"address":identity["address"],"source":"fixture","currency":"USD","observed_at":NOW.isoformat(),"fdv":2000000,"market_cap":1000000,"liquidity":100000,"volume_24h":25000}
+        return {"chain_id":1,"address":identity["address"],"source":"fixture","currency":"USD","observed_at":NOW.isoformat(),"fdv":2000000,"market_cap":1000000,"liquidity":100000,"volume_24h":25000,"liquidity_scope":"largest matching pool only","volume_scope":"selected pool only","timestamp_type":"retrieval_time_not_provider_quote_time"}
     def test_reviewed(self):
         result=enrich(self.row,self.registry,NOW,self.fetch)
         self.assertIn("market",result["details"])
+        self.assertEqual(result["details"]["market"]["liquidity_scope"],"largest matching pool only")
+        self.assertEqual(result["details"]["market"]["volume_scope"],"selected pool only")
+        self.assertEqual(result["details"]["market"]["timestamp_type"],"retrieval_time_not_provider_quote_time")
         self.assertFalse(result["notification_eligible"])
     def test_wrong_chain(self):
         self.registry["1"]["protocol_chain"]="Base"
