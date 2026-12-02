@@ -10,11 +10,16 @@ def enrich(row, registry, now, fetch_market=market):
     record=registry.get(ident)
     evidence={"protocol_id":ident}
     error=None
-    if record is not None:
+    chains=row.get("chains")
+    if not isinstance(chains,list) or any(not isinstance(chain,str) for chain in chains):
+        error="Invalid protocol chain coverage; market coverage unknown"
+    elif record is not None and not isinstance(record,dict):
+        error="Malformed reviewed token mapping; market coverage unknown"
+    elif record is not None:
         identity=record.get("identity",{})
         if (not isinstance(identity,dict) or str(record.get("protocol_id"))!=ident
                 or record.get("reviewed") is not True
-                or record.get("protocol_chain") not in row.get("chains",[])
+                or record.get("protocol_chain") not in chains
                 or type(identity.get("chain_id")) is not int
                 or identity.get("chain_id") not in CHAINS
                 or PROTOCOL_CHAINS.get(identity.get("chain_id"))!=record.get("protocol_chain")):
@@ -26,7 +31,10 @@ def enrich(row, registry, now, fetch_market=market):
             except (ValueError,KeyError,TypeError,OSError) as exc:
                 error=str(exc)
     else:
+        unsupported=sorted(set(chains)-set(PROTOCOL_CHAINS.values()))
         error="No reviewed token mapping; market coverage unknown"
+        if unsupported:
+            error+="; unsupported protocol chains: "+", ".join(unsupported)
     result=evaluate(row,evidence,now)
     if error:
         result["errors"]["market_fetch"]=error
