@@ -44,9 +44,8 @@ def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone
               "observed_at":now.isoformat(),"market_cap":pair.get("marketCap"),
               "fdv":pair.get("fdv"),"liquidity":liquidity,
               "volume_24h":(pair.get("volume") or {}).get("h24")}
+    observed.update({"pair_address":pair.get("pairAddress"),"liquidity_scope":"largest matching pool only",
+                   "volume_scope":"selected pool only","timestamp_type":"retrieval_time_not_provider_quote_time"})
     if raw:
         return observed
-    result=assess_market(expected,observed,revenue_30d,now)
-    result.update({"pair_address":pair.get("pairAddress"),"liquidity_scope":"largest matching pool only",
-                   "volume_scope":"selected pool only","timestamp_type":"retrieval_time_not_provider_quote_time"})
-    return result
+    return assess_market(expected,observed,revenue_30d,now)
