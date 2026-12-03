@@ -1,10 +1,17 @@
 name: Holders V2 market adapter validation
 on:
+  push:
+    branches: [holders-v2-preview]
+    paths:
+      - '.github/workflows/holders-market-validation.yml'
+      - 'radar/holders_*.py'
+      - 'tests/test_holders_*.py'
   pull_request:
     branches: [main]
     paths:
       - '.github/workflows/holders-market-validation.yml'
-      - 'radar/holders_dex.py'
+      - 'radar/holders_*.py'
+      - 'tests/test_holders_*.py'
   workflow_dispatch:
 permissions:
   contents: read
