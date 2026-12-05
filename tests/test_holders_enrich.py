@@ -76,3 +76,19 @@ class EnrichTests(unittest.TestCase):
         self.identity["address"]="0x0"
         result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
         self.assertIn("market_fetch",result["errors"])
+
+    def test_reviewed_multichain_coverage_remains_partial(self):
+        self.row["chains"]=["Ethereum","Solana","Robinhood","Elysium"]
+        result=enrich(self.row,self.registry,NOW,self.fetch)
+        self.assertEqual(result["market_coverage"],{
+            "unsupported_chains":["Elysium","Robinhood","Solana"],
+            "assessed_chain":"Ethereum",
+            "protocol_wide_verified":False,
+        })
+        self.assertFalse(result["notification_eligible"])
+
+    def test_invalid_coverage_is_unknown(self):
+        self.row["chains"]=None
+        result=enrich(self.row,self.registry,NOW,lambda *a,**k:self.fail("Unexpected fetch"))
+        self.assertIsNone(result["market_coverage"]["unsupported_chains"])
+        self.assertIsNone(result["market_coverage"]["assessed_chain"])
