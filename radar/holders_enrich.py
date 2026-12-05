@@ -40,6 +40,13 @@ def enrich(row, registry, now, fetch_market=market):
         if unsupported:
             error+="; unsupported protocol chains: "+", ".join(unsupported)
     result=evaluate(row,evidence,now)
+    # A successful market lookup on one chain does not establish coverage elsewhere.
+    valid_chains=isinstance(chains,list) and all(isinstance(chain,str) for chain in chains)
+    result["market_coverage"]={
+        "unsupported_chains": sorted(set(chains)-set(PROTOCOL_CHAINS.values())) if valid_chains else None,
+        "assessed_chain": record.get("protocol_chain") if "market" in result["details"] and isinstance(record,dict) else None,
+        "protocol_wide_verified": False,
+    }
     if error:
         result["errors"]["market_fetch"]=error
     result["notification_eligible"]=False
