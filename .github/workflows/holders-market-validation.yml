@@ -1,0 +1,38 @@
+name: Holders V2 market adapter validation
+on:
+  push:
+    branches: [holders-v2-preview]
+    paths:
+      - '.github/workflows/holders-market-validation.yml'
+      - 'radar/holders_*.py'
+      - 'tests/test_holders_*.py'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/holders-market-validation.yml'
+      - 'radar/holders_*.py'
+      - 'tests/test_holders_*.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  market:
+    if: github.head_ref == 'holders-v2-preview' || github.ref == 'refs/heads/holders-v2-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate live market adapter using known Ethereum WETH control
+        run: |
+          python - <<'PY'
+          import json
+          from radar.holders_dex import market
+          identity={"verified":True,"chain_id":1,"address":"0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2","source":"https://github.com/gnosis/canonical-weth"}
+          result=market(identity,None)
+          assert result["liquidity"]>0
+          assert result["notification_eligible"] is False
+          print(json.dumps(result))
+          PY

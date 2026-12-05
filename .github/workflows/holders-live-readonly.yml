@@ -1,0 +1,43 @@
+name: Holders V2 live read-only validation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/holders-live-readonly.yml'
+      - 'radar/holders_advance.py'
+      - 'radar/holders_capture.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.head_ref == 'holders-v2-preview' || github.ref == 'refs/heads/holders-v2-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          ref: holders-v2-state-preview
+          path: checkpoint-repo
+          persist-credentials: false
+      - name: Fetch current source and exercise checkpoint locally
+        run: |
+          python -m radar.holders_capture --output next.json
+          python -m radar.holders_advance next.json checkpoint-repo/state
+          python -m radar.holders_advance next.json checkpoint-repo/state
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("checkpoint-repo/state")
+          s=json.loads((p/"holders-preview.json").read_text())
+          f=json.loads(Path("next.json").read_text())["feeds"]["holders_global"]
+          assert s["last_day"] == f["last_completed_utc_day"]
+          assert all(e["notification_eligible"] is False for e in s["events"].values())
+          print(json.dumps({"source_day":f["last_completed_utc_day"],"coverage":f["coverage"],"ledger_events":len(s["events"]),"alerts_enabled":False}))
+          PY

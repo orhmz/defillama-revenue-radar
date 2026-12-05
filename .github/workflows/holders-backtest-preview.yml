@@ -1,0 +1,43 @@
+name: Holders V2 historical validation
+on:
+  push:
+    branches: [holders-v2-preview]
+    paths:
+      - '.github/workflows/holders-backtest-preview.yml'
+      - 'radar/holders_backtest.py'
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/holders-backtest-preview.yml'
+      - 'radar/holders_backtest.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    if: github.ref == 'refs/heads/holders-v2-preview' || (github.event_name == 'pull_request' && github.head_ref == 'holders-v2-preview')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v5
+        with:
+          ref: holders-v2-state-preview
+          path: checkpoint-repo
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+      - name: Replay actual stored daily history
+        run: |
+          python -m radar.holders_backtest checkpoint-repo/state/holders-current.json --output replay.json
+          python - <<'PY'
+          import json
+          r=json.load(open("replay.json"))
+          assert r["alerts_enabled"] is False
+          assert len(r["days"]) >= 17
+          assert all(d["repeat_events"] == 0 for d in r["days"])
+          assert all(e["notification_eligible"] is False for e in r["events"])
+          print(json.dumps({"days":r["days"],"events":len(r["events"]),"unique_protocols":len({e["protocol_id"] for e in r["events"]})},indent=2))
+          PY
