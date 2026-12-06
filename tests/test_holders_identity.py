@@ -19,3 +19,14 @@ class IdentityTests(unittest.TestCase):
     def test_invalid_address(self):
         self.observed["address"]="0x0"
         self.assertFalse(match_evm(self.expected,self.observed))
+
+    def test_invalid_provenance(self):
+        for source in ("", "  ", True, [], 123):
+            with self.subTest(source=source):
+                self.expected["source"]=source
+                self.assertFalse(match_evm(self.expected,self.observed))
+    def test_malformed_records(self):
+        for record in (None, [], "token", 1):
+            with self.subTest(record=record):
+                self.assertFalse(match_evm(record,self.observed))
+                self.assertFalse(match_evm(self.expected,record))
