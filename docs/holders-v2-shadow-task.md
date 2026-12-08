@@ -1,0 +1,11 @@
+# İzole V2 test ve gölge görevi — kuruluma hazır, henüz aktif değil
+
+Mevcut ChatGPT görevleri değiştirilmez. 8 Aralık'taki oluşturma isteği 5/5 görev limitiyle reddedildi. Bir görev yeri açıldığında **tek** yeni V2 görevi kurulabilir. Varsayılan gölge kontrol aralığı 6 saattir; gerçek gelir bildirimi kapalı kalır.
+
+Görev talimatı:
+
+> orhmz/defillama-revenue-radar için yalnız V2 preview gölge çalıştırması yap. Önce PR #35'in açık/draft, head dalının holders-v2-preview olduğunu doğrula. PR birleştirilmişse, head farklıysa veya preview workflow içeriği canlı bildirim gönderecek biçimde değişmişse dur. Main, canlı radarlar ve diğer otomasyonları değiştirme. GitHub bağlantısı ve gerekirse yetkili Cloud terminalinden `gh workflow run holders-capture-preview.yml --repo orhmz/defillama-revenue-radar --ref holders-v2-preview` kullan. Sonuçta başlatılan run ID'sini, head SHA'yı, job sonucunu, state dalı commit'ini ve state/holders-preview.json last_day değerini doğrula. Workflow zaten aynı ref için sürüyorsa ikinci çalıştırma açma. API/CI hatasını başarılı tarama sayma; checkpoint'i kendin sıfırlama. Başarılı rutin taramada sessiz kal. Yeni bir erişim/CI engeli varsa önceki görev sonuçlarıyla tekilleştirip bir kez bildir.
+>
+> İzole teslimat testi için yalnız evidence/holders-v2/delivery-canary.json dosyasını oku. Channel holders-v2-isolated-test, kind integration_test_only, production_signal false ve notification_eligible false olmalı. Canary event_id'si bu görevin önceki başarılı test sonucunda zaten varsa tekrar çıktı üretme. Önceki sonuçlara erişemiyorsan yeniden göndermek yerine test teslimatını belirsiz işaretle. İlk doğrulanmış testte kendi görev sonucunda “Holders V2 izole teslimat testi: GitHub canary okundu. Test kimliği: <okunan event_id>. Bu gerçek gelir sinyali değildir.” yaz. Başka kanala, issue'ya veya kişiye mesaj gönderme. Başarıyı canary okumadan varsayma. Bu test sonucu push'ın kullanıcı cihazında alındığını kanıtlamaz; gerçek sonuç kaydı ayrıca incelenecek.
+
+Kurulumdan sonra görev ID'si ve gerçek `run_details` ilerleme dosyasına eklenmelidir. `run_now` kabulü tek başına tamamlanma/teslimat kanıtı değildir. Görev oluşturulmadıkça bu belge otomatik tarama çalışıyor anlamına gelmez.

@@ -45,3 +45,21 @@ GitHub `schedule` sadece varsayılan daldan çalıştığından preview dalına 
 - [Canlı yerel restart testi](../evidence/holders-v2/live-restart.json): diskten yeniden okuma sonrası 23 → 23, ledger SHA256 sabit. Çoklu bağımsız process ve her yazım sınırında kesinti ayrıca offline test edildi.
 - [Bağımsız canlı on-chain kontrol](../evidence/holders-v2/live-onchain.json): resmî Raydium fee collector imzası, finalized slot `479059156`, `0,145155593 wSOL` çıkışı / `7,199997 RAY` girişi RPC ile doğrulandı. [İşlem](https://solscan.io/tx/57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R). Bu bounded collector execution kanıtıdır; harcanan tüm fonların revenue kökeni, burn ve holder dağıtımı doğrulanmadı. Önceki küçük transferle karıştırılmaz.
 - İzole ChatGPT testini oluşturma denemesi **5/5 görev limiti** nedeniyle reddedildi (`too_many_active_automations`). Hiçbir mevcut görev değiştirilmedi. Kullanıcı bir yer açacağını belirtti; alan gerçekten açılana kadar yeni görev/teslimat doğrulanmış sayılmaz.
+
+### İkinci geliştirme ve bağımsız CI doğrulaması
+
+- [ebf7952](https://github.com/orhmz/defillama-revenue-radar/commit/ebf7952982715fc836e6e9df5939b80217057ec9): **154 offline test**; üç ayrı process ile checkpoint eşzamanlılığı, Solana signer/bakiye/finality kontrolleri ve resmî kaynak hash bütünlüğü dahil.
+- Gerçek GitHub CI: [154 test](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516763), [8/8 piyasa + finalized Solana kontrolü](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516776), [gerçek kaynak restart](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537060), [geçmiş replay](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537106) başarılı.
+- [CI sonuç arşivi](../evidence/holders-v2/ci-results.json), indirilen gerçek [piyasa artefaktı](../evidence/holders-v2/ci-live-enrichment.json) ve [on-chain artefaktı](../evidence/holders-v2/ci-live-onchain.json). Doğrudan gh artefakt indirme yönlendirmesi 403 verdi; GitHub plugin indirmesi başarılı oldu, ZIP içindeki JSON'lar okundu. Test başarısızlığı değildi.
+- Elysium alternatif RPC de [403](../evidence/holders-v2/elysium-alternative.json) döndü. Erişim sağlanana kadar network-wide doğrulama veya token enrichment iddiası yok.
+- [Tek görevle izole test/gölge çalışma talimatı](holders-v2-shadow-task.md) hazır; aktif görev olarak sunulmaz.
+
+### Canlıya geçiş engelleri
+
+1. Unreviewed tokenlar için resmî network/adres/protokol bağı kurulmalı; kanıtsız eşleşme yapılmaz.
+2. Gelir fon akışı, burn ve gelir paylaşımı mekanizmaları için örnek işlem ötesinde protokol bazlı bağımsız inceleme tamamlanmalı.
+3. Tam geçmiş ChatGPT bildirim/delivery export'u olmadan eski holders bildirimleri dedup'a “teslim edilmiş” olarak yazılamaz. Arşivlenen GitHub kayıtları başka metriktedir.
+4. ChatGPT görev alanı açılıp izole testin gerçek sonucu görüldükten sonra otomatik gölge tetikleyici doğrulanmalı. Cihaz push teslimatı araçlarda unknown olabilir; bu ayrıca açıkça raporlanır.
+5. Robinhood ve Elysium piyasa kapsamı desteklenmiyor; Elysium RPC erişimi doğrulanmadı.
+
+Hiçbir kritik eksik yeşil CI ile kapatılmış sayılmadı. PR draft kalır; merge/deploy yapılmadı ve canlıya alma ayrı onay gerektirir.
