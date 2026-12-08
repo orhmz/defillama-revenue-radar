@@ -58,7 +58,7 @@ class EnrichTests(unittest.TestCase):
     def test_unsupported_coverage_labels(self):
         self.row["chains"]=["Solana","Robinhood","Elysium"]
         result=enrich(self.row,{},NOW,lambda *a,**k:self.fail("Unexpected fetch"))
-        for chain in self.row["chains"]:
+        for chain in ("Robinhood","Elysium"):
             self.assertIn(chain,result["errors"]["market_fetch"])
         self.assertFalse(result["notification_eligible"])
 
@@ -81,7 +81,7 @@ class EnrichTests(unittest.TestCase):
         self.row["chains"]=["Ethereum","Solana","Robinhood","Elysium"]
         result=enrich(self.row,self.registry,NOW,self.fetch)
         self.assertEqual(result["market_coverage"],{
-            "unsupported_chains":["Elysium","Robinhood","Solana"],
+            "unsupported_chains":["Elysium","Robinhood"],
             "assessed_chain":"Ethereum",
             "protocol_wide_verified":False,
         })

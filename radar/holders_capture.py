@@ -3,7 +3,8 @@ import argparse
 import json
 from datetime import datetime, timezone
 from pathlib import Path
-from .source_snapshot import FEEDS, fetch, snapshot
+from .source_snapshot import FEEDS, snapshot
+from .holders_http import fetch
 from .holders_preview import feed
 
 def capture(now, fetcher=fetch):

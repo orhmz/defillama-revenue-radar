@@ -1,0 +1,277 @@
+{
+  "status": "transfer_only_not_buyback_proof",
+  "result": [
+    {
+      "signature": "3i5EVsoQMgsPCfo1bStJNmSTtwFfk19T8CYNV7qUMXvmh8yckDtzwsWVBAqptbzhqqfvAZWkf8G4MijX58fW6ejs",
+      "slot": 472668012,
+      "instruction_index": 1,
+      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "destination_owner": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+      "source_account": "9f5e3zw6BNwqXj4je6qbEhDndf9CemEDEPzin8zJVaGL",
+      "authority": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+      "amount_raw": "130",
+      "decimals": 6,
+      "status": "finalized_transfer_only",
+      "revenue_funding_verified": false,
+      "notification_eligible": false
+    }
+  ],
+  "calls": [
+    {
+      "source": "https://api.mainnet-beta.solana.com",
+      "method": "getGenesisHash",
+      "params": [],
+      "retrieved_at": "2026-12-08T16:33:42.128485+00:00",
+      "response": {
+        "jsonrpc": "2.0",
+        "result": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+        "id": 1
+      }
+    },
+    {
+      "source": "https://api.mainnet-beta.solana.com",
+      "method": "getSignatureStatuses",
+      "params": [
+        [
+          "3i5EVsoQMgsPCfo1bStJNmSTtwFfk19T8CYNV7qUMXvmh8yckDtzwsWVBAqptbzhqqfvAZWkf8G4MijX58fW6ejs"
+        ],
+        {
+          "searchTransactionHistory": true
+        }
+      ],
+      "retrieved_at": "2026-12-08T16:33:42.358149+00:00",
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "context": {
+            "apiVersion": "4.5.0-rc.1",
+            "slot": 479060704
+          },
+          "value": [
+            {
+              "confirmationStatus": "finalized",
+              "confirmations": null,
+              "err": null,
+              "slot": 472668012,
+              "status": {
+                "Ok": null
+              }
+            }
+          ]
+        },
+        "id": 1
+      }
+    },
+    {
+      "source": "https://api.mainnet-beta.solana.com",
+      "method": "getTransaction",
+      "params": [
+        "3i5EVsoQMgsPCfo1bStJNmSTtwFfk19T8CYNV7qUMXvmh8yckDtzwsWVBAqptbzhqqfvAZWkf8G4MijX58fW6ejs",
+        {
+          "encoding": "jsonParsed",
+          "commitment": "finalized",
+          "maxSupportedTransactionVersion": 0
+        }
+      ],
+      "retrieved_at": "2026-12-08T16:33:42.608509+00:00",
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "blockTime": 1795377841,
+          "meta": {
+            "computeUnitsConsumed": 4542,
+            "costUnits": 6220,
+            "err": null,
+            "fee": 5000,
+            "innerInstructions": [],
+            "logMessages": [
+              "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL invoke [1]",
+              "Program log: CreateIdempotent",
+              "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL consumed 4437 of 400000 compute units",
+              "Program ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL success",
+              "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [1]",
+              "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 105 of 395563 compute units",
+              "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success"
+            ],
+            "postBalances": [
+              67465417,
+              1488440,
+              2040180,
+              1,
+              346827788910,
+              3388612899,
+              7823801354,
+              240130698
+            ],
+            "postTokenBalances": [
+              {
+                "accountIndex": 1,
+                "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                "owner": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+                "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "uiTokenAmount": {
+                  "amount": "66302",
+                  "decimals": 6,
+                  "uiAmount": 0.066302,
+                  "uiAmountString": "0.066302"
+                }
+              },
+              {
+                "accountIndex": 2,
+                "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                "owner": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+                "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "uiTokenAmount": {
+                  "amount": "23497814693509",
+                  "decimals": 6,
+                  "uiAmount": 23497814.693509,
+                  "uiAmountString": "23497814.693509"
+                }
+              }
+            ],
+            "preBalances": [
+              67470417,
+              1488440,
+              2040180,
+              1,
+              346827788910,
+              3388612899,
+              7823801354,
+              240130698
+            ],
+            "preTokenBalances": [
+              {
+                "accountIndex": 1,
+                "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                "owner": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+                "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "uiTokenAmount": {
+                  "amount": "66432",
+                  "decimals": 6,
+                  "uiAmount": 0.066432,
+                  "uiAmountString": "0.066432"
+                }
+              },
+              {
+                "accountIndex": 2,
+                "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                "owner": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+                "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "uiTokenAmount": {
+                  "amount": "23497814693379",
+                  "decimals": 6,
+                  "uiAmount": 23497814.693379,
+                  "uiAmountString": "23497814.693379"
+                }
+              }
+            ],
+            "rewards": [],
+            "status": {
+              "Ok": null
+            }
+          },
+          "slot": 472668012,
+          "transaction": {
+            "message": {
+              "accountKeys": [
+                {
+                  "pubkey": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+                  "signer": true,
+                  "source": "transaction",
+                  "writable": true
+                },
+                {
+                  "pubkey": "9f5e3zw6BNwqXj4je6qbEhDndf9CemEDEPzin8zJVaGL",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": true
+                },
+                {
+                  "pubkey": "BEVT2yGq2rvvPCnMipktFWxJaouidExC7scW9GHhMuzi",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": true
+                },
+                {
+                  "pubkey": "11111111111111111111111111111111",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": false
+                },
+                {
+                  "pubkey": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": false
+                },
+                {
+                  "pubkey": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": false
+                },
+                {
+                  "pubkey": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": false
+                },
+                {
+                  "pubkey": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                  "signer": false,
+                  "source": "transaction",
+                  "writable": false
+                }
+              ],
+              "instructions": [
+                {
+                  "parsed": {
+                    "info": {
+                      "account": "BEVT2yGq2rvvPCnMipktFWxJaouidExC7scW9GHhMuzi",
+                      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                      "source": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+                      "systemProgram": "11111111111111111111111111111111",
+                      "tokenProgram": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                      "wallet": "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz"
+                    },
+                    "type": "createIdempotent"
+                  },
+                  "program": "spl-associated-token-account",
+                  "programId": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+                  "stackHeight": 1
+                },
+                {
+                  "parsed": {
+                    "info": {
+                      "authority": "PNLCEXttgDdmAe7KoPgWDXWWAEHW14yPcGJRTA8BpvF",
+                      "destination": "BEVT2yGq2rvvPCnMipktFWxJaouidExC7scW9GHhMuzi",
+                      "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+                      "source": "9f5e3zw6BNwqXj4je6qbEhDndf9CemEDEPzin8zJVaGL",
+                      "tokenAmount": {
+                        "amount": "130",
+                        "decimals": 6,
+                        "uiAmount": 0.00013,
+                        "uiAmountString": "0.00013"
+                      }
+                    },
+                    "type": "transferChecked"
+                  },
+                  "program": "spl-token",
+                  "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                  "stackHeight": 1
+                }
+              ],
+              "recentBlockhash": "J1s9itdMbnxcNAiA9vA4nxxb6xczGTXNymWGLFq8UtPe"
+            },
+            "signatures": [
+              "3i5EVsoQMgsPCfo1bStJNmSTtwFfk19T8CYNV7qUMXvmh8yckDtzwsWVBAqptbzhqqfvAZWkf8G4MijX58fW6ejs"
+            ]
+          },
+          "transactionIndex": 280,
+          "version": "legacy"
+        },
+        "id": 1
+      }
+    }
+  ]
+}

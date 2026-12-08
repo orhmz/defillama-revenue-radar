@@ -53,6 +53,7 @@ class AdvanceTests(unittest.TestCase):
 
     def test_gap_recovery_preserves_history(self):
         self.current.write_text(json.dumps(doc("2026-11-28T10:00:00+00:00","2026-11-27",[row()])))
+        self.incoming["feeds"]["holders_global"]["coverage"]["daily_window_start"]="2026-11-01"
         state={"version":1,"last_day":"2026-11-27","events":{"existing":{"notification_eligible":False}},"quiet":{"123":{"weekly_momentum":6}}}
         self.ledger.write_text(json.dumps(state))
         self.assertEqual(advance(self.incoming,self.p,NOW),"gap_rebaseline")

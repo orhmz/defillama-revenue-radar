@@ -1,9 +1,9 @@
 """Enrich only explicitly reviewed protocol identities; never infer by ticker."""
 from .holders_dex import market, CHAINS
-from .holders_identity import evm_address
+from .holders_identity import token_address, SOLANA
 
 # Explicit DeFiLlama labels; no inferred chain aliases.
-PROTOCOL_CHAINS={1:"Ethereum",56:"BSC",137:"Polygon",42161:"Arbitrum",8453:"Base",10:"Optimism",43114:"Avalanche"}
+PROTOCOL_CHAINS={1:"Ethereum",56:"BSC",137:"Polygon",42161:"Arbitrum",8453:"Base",10:"OP Mainnet",43114:"Avalanche",SOLANA:"Solana"}
 from .holders_integrated import evaluate
 
 def enrich(row, registry, now, fetch_market=market):
@@ -21,7 +21,7 @@ def enrich(row, registry, now, fetch_market=market):
         if (not isinstance(identity,dict) or str(record.get("protocol_id"))!=ident
                 or record.get("reviewed") is not True
                 or record.get("protocol_chain") not in chains
-                or type(identity.get("chain_id")) is not int
+                or not (type(identity.get("chain_id")) is int or identity.get("chain_id")==SOLANA)
                 or identity.get("chain_id") not in CHAINS
                 or PROTOCOL_CHAINS.get(identity.get("chain_id"))!=record.get("protocol_chain")):
             error="Unreviewed or mismatched protocol mapping"
@@ -29,7 +29,7 @@ def enrich(row, registry, now, fetch_market=market):
             try:
                 if identity.get("verified") is not True or not isinstance(identity.get("source"),str) or not identity["source"].strip():
                     raise ValueError("Missing verified token identity provenance")
-                evm_address(identity.get("address"))
+                token_address(identity.get("chain_id"),identity.get("address"))
                 evidence["identity"]=identity
                 evidence["market"]=fetch_market(identity,row.get("rolling",{}).get("total30d"),clock=lambda:now,raw=True)
             except (ValueError,KeyError,TypeError,OSError) as exc:

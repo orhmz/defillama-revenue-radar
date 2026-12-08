@@ -26,18 +26,30 @@ jobs:
         with:
           ref: holders-v2-state-preview
           path: checkpoint-repo
+      - name: Check preview regression suite
+        run: python -m unittest discover -s tests -q
       - name: Capture and compare validated global holders data
         run: |
+          cp config/holders-identity-registry.json checkpoint-repo/state/holders-identity-registry.json
           python -m radar.holders_capture --output next.json
           python -m radar.holders_advance next.json checkpoint-repo/state
+          python -m radar.holders_advance next.json checkpoint-repo/state
+          python -m radar.holders_live_validation --output checkpoint-repo/state/holders-market-audit.json
       - name: Persist validated capture only
         run: |
           cd checkpoint-repo
           test "$(git branch --show-current)" = holders-v2-state-preview
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- state/
+          git add -- state/holders-*.json
           if ! git diff --cached --quiet; then
             git commit -m 'Store validated holders preview snapshot'
             git push origin HEAD:refs/heads/holders-v2-state-preview
           fi
+      - name: Preserve preview evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: holders-v2-shadow-evidence
+          path: checkpoint-repo/state/holders-*.json
+          retention-days: 30

@@ -1,11 +1,11 @@
 """Validate timestamped market observations against independently verified identity."""
 from datetime import datetime,timedelta
-from .holders_identity import match_evm
+from .holders_identity import match_token
 from .holders_preview import number
 from .holders_valuation import valuation
 
 def assess_market(expected, observed, revenue_30d, now):
-    if not match_evm(expected,observed):
+    if not match_token(expected,observed):
         raise ValueError("Token identity mismatch")
     if not observed.get("source") or observed.get("currency")!="USD":
         raise ValueError("Missing source or wrong currency")

@@ -2,23 +2,20 @@
 import json
 import urllib.request
 from datetime import datetime,timezone
-from .holders_identity import evm_address
+from .holders_identity import token_address, SOLANA
 from .holders_preview import number
 from .holders_market import assess_market
 
 # Explicit mappings only; unsupported networks remain unknown.
-CHAINS={1:"ethereum",56:"bsc",137:"polygon",42161:"arbitrum",8453:"base",10:"optimism",43114:"avalanche"}
+CHAINS={1:"ethereum",56:"bsc",137:"polygon",42161:"arbitrum",8453:"base",10:"optimism",43114:"avalanche",SOLANA:"solana"}
 
-def fetch(url):
-    req=urllib.request.Request(url,headers={"User-Agent":"holders-radar-preview/1.0"})
-    with urllib.request.urlopen(req,timeout=25) as response:
-        return json.load(response)
+from .holders_http import fetch
 
 def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone.utc),raw=False):
     chain=expected.get("chain_id")
-    if expected.get("verified") is not True or not expected.get("source") or type(chain) is not int or chain not in CHAINS:
+    if expected.get("verified") is not True or not isinstance(expected.get("source"),str) or not expected["source"].strip() or not (type(chain) is int or chain == SOLANA) or chain not in CHAINS:
         raise ValueError("Unsupported or unverified token")
-    address=evm_address(expected.get("address"))
+    address=token_address(chain,expected.get("address"))
     network=CHAINS[chain]
     url=f"https://api.dexscreener.com/token-pairs/v1/{network}/{address}"
     pairs=fetcher(url)
@@ -32,7 +29,7 @@ def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone
         if not isinstance(base,dict):
             continue
         try:
-            if evm_address(base.get("address"))!=address:
+            if token_address(chain,base.get("address"))!=address:
                 continue
         except ValueError:
             continue
