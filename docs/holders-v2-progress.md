@@ -18,8 +18,8 @@ V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otom
 | Mekanizma | [Raydium resmî buyback](../evidence/holders-v2/ray-buybacks.raw), [bağımsız finalized transfer](../evidence/holders-v2/ray-transfer-verification.json), [değerlendirme](../evidence/holders-v2/mechanism-review.json) | 0,000130 RAY transferi gelirle finanse edilmiş buyback kanıtı değildir. Burn ve doğrudan dağıtım doğrulanmadı. Diğer protokoller için de tam fon akışı incelemesi eksik |
 | Geçmiş bildirimler | [34 gerçek GitHub yayını](../evidence/holders-v2/history-audit.json) kaynak, metrik, event marker ve body hash ile arşivlendi | GitHub yayını ChatGPT teslimatını kanıtlamaz. `dailyRevenue` holders dedup'a aktarılmadı. Tam eski ChatGPT teslimat geçmişi mevcut araçlarla alınamadı |
 | Kesinti | İşlem günlüğü ile checkpoint kurtarma; ayrı revised-history incelemesi | Replay point-in-time değildir; geçmiş adaylar bildirim olarak yayımlanmaz |
-| Dedup / restart | Dosya kilidi, fsync + redo journal; aynı dönem tekrarında ledger değişmez; 7 tam sessiz günle rearm | Kalıcı state ve CI aşağıda; otomatik tetikleyici görev limiti nedeniyle bekliyor |
-| ChatGPT | İzole canary dosyası; prod sinyali değil | Görev limiti nedeniyle test oluşturulamadı; push alındı varsayılmaz |
+| Dedup / restart | Dosya kilidi, fsync + redo journal; aynı dönem tekrarında ledger değişmez; 7 tam sessiz günle rearm | Kalıcı state ve CI aşağıda; tek otomatik görev kuruldu; ilk gerçek çalışma sonucu bekleniyor |
+| ChatGPT | İzole canary dosyası; prod sinyali değil | Görev alanı açıldı ve test/gölge görevi kuruldu; gerçek sonuç ve cihaz teslimatı henüz doğrulanmadı |
 | Hata senaryoları | 429/Retry-After, timeout, bozuk JSON, yanlış ağ/mint, eksik geçmiş, metrik çakışması, her checkpoint yazım sınırında kesinti | Offline testler gerçek on-chain/doğrudan teslimat kanıtı değildir |
 
 ## Çalıştırma
@@ -52,14 +52,20 @@ GitHub `schedule` sadece varsayılan daldan çalıştığından preview dalına 
 - Gerçek GitHub CI: [154 test](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516763), [8/8 piyasa + finalized Solana kontrolü](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516776), [gerçek kaynak restart](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537060), [geçmiş replay](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537106) başarılı.
 - [CI sonuç arşivi](../evidence/holders-v2/ci-results.json), indirilen gerçek [piyasa artefaktı](../evidence/holders-v2/ci-live-enrichment.json) ve [on-chain artefaktı](../evidence/holders-v2/ci-live-onchain.json). Doğrudan gh artefakt indirme yönlendirmesi 403 verdi; GitHub plugin indirmesi başarılı oldu, ZIP içindeki JSON'lar okundu. Test başarısızlığı değildi.
 - Elysium alternatif RPC de [403](../evidence/holders-v2/elysium-alternative.json) döndü. Erişim sağlanana kadar network-wide doğrulama veya token enrichment iddiası yok.
-- [Tek görevle izole test/gölge çalışma talimatı](holders-v2-shadow-task.md) hazır; aktif görev olarak sunulmaz.
+- [Tek görevle izole test/gölge çalışma talimatı](holders-v2-shadow-task.md) hazır; güncel kurulum ve güvenli tekrar kontrolü burada tutulur.
 
 ### Canlıya geçiş engelleri
 
 1. Unreviewed tokenlar için resmî network/adres/protokol bağı kurulmalı; kanıtsız eşleşme yapılmaz.
 2. Gelir fon akışı, burn ve gelir paylaşımı mekanizmaları için örnek işlem ötesinde protokol bazlı bağımsız inceleme tamamlanmalı.
 3. Tam geçmiş ChatGPT bildirim/delivery export'u olmadan eski holders bildirimleri dedup'a “teslim edilmiş” olarak yazılamaz. Arşivlenen GitHub kayıtları başka metriktedir.
-4. ChatGPT görev alanı açılıp izole testin gerçek sonucu görüldükten sonra otomatik gölge tetikleyici doğrulanmalı. Cihaz push teslimatı araçlarda unknown olabilir; bu ayrıca açıkça raporlanır.
+4. ChatGPT görev alanı açıldı ve tek görev kuruldu. İzole testin gerçek sonucu görüldükten sonra otomatik gölge tetikleyici doğrulanmalı. Cihaz push teslimatı araçlarda unknown olabilir; bu ayrıca açıkça raporlanır.
 5. Robinhood ve Elysium piyasa kapsamı desteklenmiyor; Elysium RPC erişimi doğrulanmadı.
 
 Hiçbir kritik eksik yeşil CI ile kapatılmış sayılmadı. PR draft kalır; merge/deploy yapılmadı ve canlıya alma ayrı onay gerektirir.
+
+### Görev alanı açıldıktan sonraki kurulum
+
+Kullanıcının “Açtım” yanıtından sonra 4 aktif görev görüldü ve tek **Holders V2 Test ve Gölge** görevi başarıyla oluşturuldu. [Araçtan okunan kurulum](../evidence/holders-v2/automation-setup.json): 6 saatte bir, condition_watch, Europe/Istanbul. Diğer görevlerde değişiklik yapılmadı.
+
+Manuel `run_now` eylemi çağrıdan önce 404 (Action not found) döndürdü. Planlı çalışma etkin; `run_details` henüz sonuç içermediği için başarılı dispatch veya ChatGPT teslimatı iddiası yok. Görev geçmişinin kısmi olabilmesi nedeniyle canary için state dalında atomik rezervasyon şartı eklendi. Rezervasyon veya görev oluşturulması teslimat kanıtı sayılmıyor.
