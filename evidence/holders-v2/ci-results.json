@@ -1,0 +1,70 @@
+{
+  "tested_commit": "ebf7952982715fc836e6e9df5939b80217057ec9",
+  "runs": [
+    {
+      "conclusion": "success",
+      "databaseId": 48108537301,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537301",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48108537106,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537106",
+      "workflowName": "Holders V2 historical validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48108537202,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537202",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48108537220,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537220",
+      "workflowName": "Tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48108537060,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108537060",
+      "workflowName": "Holders V2 live read-only validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48108516776,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516776",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 48108516763,
+      "headSha": "ebf7952982715fc836e6e9df5939b80217057ec9",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516763",
+      "workflowName": "Holders V2 preview tests"
+    }
+  ],
+  "artifact_readback": {
+    "market": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48108516776/artifacts/16189353543",
+    "method": "GitHub plugin ZIP download followed by JSON readback; gh direct storage redirect returned 403",
+    "files": [
+      "ci-live-enrichment.json",
+      "ci-live-onchain.json"
+    ]
+  },
+  "notifications": "task creation blocked by 5/5 active automation quota; no existing tasks changed"
+}

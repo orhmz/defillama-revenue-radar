@@ -1,0 +1,31 @@
+{
+  "status": "scheduled_message_observed_and_preview_workflow_verified",
+  "automation_id": "Automation_9c0ebb7a4a2c8191b9632af0de5ff17c",
+  "trigger_context": "Scheduled automation message arrived in this conversation; user also requested continue. Workflow dispatched by the active agent. This is not proof of a separate autonomous background worker.",
+  "github_run": {
+    "id": 48146264597,
+    "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48146264597",
+    "status": "completed",
+    "conclusion": "success",
+    "code_sha": "b5c6d4654d531d349e540b5a5b1c3ac2901fe0e4",
+    "state_commit": "9ad40dcd8a757daccab2adc8d80b38ecdd26e4f0",
+    "tests_passed": 154,
+    "market_reviewed": 8,
+    "market_failed": [],
+    "source_day": "2026-12-07",
+    "ledger_events": 23,
+    "eligible_events": 0,
+    "repeat_result": "same_period_preserved",
+    "artifact_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/48146264597/artifacts/16207288457"
+  },
+  "canary": {
+    "event_id": "944e41d7-ff87-4de5-b9b5-7319eb8751e6",
+    "source_blob_sha": "a8c6fde6e35be487b41ca9a11e6b33862a2ad867",
+    "reservation_commit": "8d9bbceba598361ae732d23bd04cf6d40a1abaf7",
+    "reservation_readback_verified": true,
+    "status": "reserved_before_result",
+    "device_delivery_verified": false,
+    "publication_verification": "Not claimed before the final result is emitted; requires subsequent observation"
+  },
+  "production_notifications": false
+}
