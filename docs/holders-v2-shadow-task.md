@@ -2,7 +2,7 @@
 
 8 Aralık 2026 tarihinde kullanıcı görev yeri açtıktan sonra tek yeni görev oluşturuldu. Mevcut canlı radarlar değiştirilmedi. Altı saat aralıkla condition_watch; Europe/Istanbul zaman dilimi. İlk kontrol yeniden 19:50:23 TSİ için ayarlandı. Kurulum kanıtı: [automation-setup.json](../evidence/holders-v2/automation-setup.json).
 
-Görev aktiftir; gerçek çalışma sonucu ve cihaz teslimatı henüz doğrulanmadı. `run_now` servisi action çağrısından önce 404 döndü; bunun yerine planlı çalışmanın sonucu izleniyor.
+Görev aktiftir. Planlı mesaj sonrası preview workflow başarıyla tamamlandı; çalışma kanıtı [automation-execution.json](../evidence/holders-v2/automation-execution.json). Ayrı arka plan worker sonucu ve cihaz teslimatı henüz doğrulanmadı. `run_now` servisi action çağrısından önce 404 döndü; bunun yerine planlı çalışmanın sonucu izleniyor.
 
 ## Güncel görev talimatı
 

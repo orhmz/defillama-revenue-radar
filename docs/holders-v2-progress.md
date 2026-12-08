@@ -18,8 +18,8 @@ V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otom
 | Mekanizma | [Raydium resmî buyback](../evidence/holders-v2/ray-buybacks.raw), [bağımsız finalized transfer](../evidence/holders-v2/ray-transfer-verification.json), [değerlendirme](../evidence/holders-v2/mechanism-review.json) | 0,000130 RAY transferi gelirle finanse edilmiş buyback kanıtı değildir. Burn ve doğrudan dağıtım doğrulanmadı. Diğer protokoller için de tam fon akışı incelemesi eksik |
 | Geçmiş bildirimler | [34 gerçek GitHub yayını](../evidence/holders-v2/history-audit.json) kaynak, metrik, event marker ve body hash ile arşivlendi | GitHub yayını ChatGPT teslimatını kanıtlamaz. `dailyRevenue` holders dedup'a aktarılmadı. Tam eski ChatGPT teslimat geçmişi mevcut araçlarla alınamadı |
 | Kesinti | İşlem günlüğü ile checkpoint kurtarma; ayrı revised-history incelemesi | Replay point-in-time değildir; geçmiş adaylar bildirim olarak yayımlanmaz |
-| Dedup / restart | Dosya kilidi, fsync + redo journal; aynı dönem tekrarında ledger değişmez; 7 tam sessiz günle rearm | Kalıcı state ve CI aşağıda; tek otomatik görev kuruldu; ilk gerçek çalışma sonucu bekleniyor |
-| ChatGPT | İzole canary dosyası; prod sinyali değil | Görev alanı açıldı ve test/gölge görevi kuruldu; gerçek sonuç ve cihaz teslimatı henüz doğrulanmadı |
+| Dedup / restart | Dosya kilidi, fsync + redo journal; aynı dönem tekrarında ledger değişmez; 7 tam sessiz günle rearm | Kalıcı state ve CI aşağıda; tek görev aktif; planlı mesaj sonrası workflow doğrulandı, bağımsız arka plan tekrarları henüz doğrulanmadı |
+| ChatGPT | İzole canary dosyası; prod sinyali değil | Görev alanı açıldı ve test/gölge görevi kuruldu; canary kaynağı ve kalıcı rezervasyon doğrulandı; sonuç yayımı/cihaz teslimatı ayrıca doğrulanmalı |
 | Hata senaryoları | 429/Retry-After, timeout, bozuk JSON, yanlış ağ/mint, eksik geçmiş, metrik çakışması, her checkpoint yazım sınırında kesinti | Offline testler gerçek on-chain/doğrudan teslimat kanıtı değildir |
 
 ## Çalıştırma
@@ -69,3 +69,13 @@ Hiçbir kritik eksik yeşil CI ile kapatılmış sayılmadı. PR draft kalır; m
 Kullanıcının “Açtım” yanıtından sonra 4 aktif görev görüldü ve tek **Holders V2 Test ve Gölge** görevi başarıyla oluşturuldu. [Araçtan okunan kurulum](../evidence/holders-v2/automation-setup.json): 6 saatte bir, condition_watch, Europe/Istanbul. Diğer görevlerde değişiklik yapılmadı.
 
 Manuel `run_now` eylemi çağrıdan önce 404 (Action not found) döndürdü. Planlı çalışma etkin; `run_details` henüz sonuç içermediği için başarılı dispatch veya ChatGPT teslimatı iddiası yok. Görev geçmişinin kısmi olabilmesi nedeniyle canary için state dalında atomik rezervasyon şartı eklendi. Rezervasyon veya görev oluşturulması teslimat kanıtı sayılmıyor.
+
+### Planlı mesaj sonrası gerçek gölge çalışma
+
+Planlı otomasyon mesajı bu konuşmaya ulaştı; kullanıcı ayrıca “Devam et” dedi. Aktif agent bu mesajı işleyerek preview workflow'unu başlattı. Bu, ayrı bir arka plan worker'ının bağımsız tamamlandığı iddiası değildir. Otomasyon `run_details` alanının boş olması çalışma yapılmadığını kanıtlamaz; burada GitHub sonuçları ve konuşmaya ulaşan mesaj esas alınır.
+
+- Kod [b5c6d46](https://github.com/orhmz/defillama-revenue-radar/commit/b5c6d4654d531d349e540b5a5b1c3ac2901fe0e4), [Actions 48146264597](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48146264597): **success**, 154 test, gerçek market 8/8; iki advance çağrısı `same_period_preserved`.
+- Workflow state commit'i [9ad40dc](https://github.com/orhmz/defillama-revenue-radar/commit/9ad40dcd8a757daccab2adc8d80b38ecdd26e4f0); son veri günü 7 Aralık, 23 olay ve sıfır bildirim-uygun olay.
+- [Gerçek gölge artefaktı](https://github.com/orhmz/defillama-revenue-radar/actions/runs/48146264597/artifacts/16207288457), [yapılandırılmış çalışma kanıtı](../evidence/holders-v2/automation-execution.json).
+- Canary kaynak dosyası GitHub'dan okundu ve güvenlik bayrakları kontrol edildi. State dalında marker yokluğu 404 ile doğrulandı; create_file ile atomik [rezervasyon 8d9bbce](https://github.com/orhmz/defillama-revenue-radar/commit/8d9bbceba598361ae732d23bd04cf6d40a1abaf7) yapıldı ve geri okundu. `reserved_before_result` teslimat kanıtı değildir. Nihai test çıktısı bu rezervasyondan sonra bir kez üretilecek; cihaz push teslimatı unknown kalır.
+- Diğer otomasyonlar değiştirilmedi; altı saatlik tek V2 görevi aktiftir. Main ve canlı radarlar değişmedi; PR #35 draft.
