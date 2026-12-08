@@ -41,3 +41,34 @@ def verified_transfers(rpc, signature, mint, owner):
                        'decimals':amount['decimals'],'status':'finalized_transfer_only',
                        'revenue_funding_verified':False,'notification_eligible':False})
     return result
+
+
+def collector_swap(rpc, signature, collector, input_mint, output_mint):
+    """Bounded execution evidence, not proof of every input's revenue provenance."""
+    incoming = verified_transfers(rpc, signature, output_mint, collector)
+    if not incoming:
+        return None
+    tx = rpc('getTransaction', [signature, {'encoding':'jsonParsed', 'commitment':'finalized', 'maxSupportedTransactionVersion':0}])
+    if (not tx or tx['meta'].get('err') is not None or tx['slot'] != incoming[0]['slot']
+            or tx['transaction']['signatures'][0] != signature):
+        return None
+    keys = tx['transaction']['message']['accountKeys']
+    if not any(k['pubkey'] == collector and k.get('signer') is True for k in keys):
+        return None
+    def balance(side, mint):
+        entries=[b for b in tx['meta'][side] if b.get('owner') == collector and b.get('mint') == mint
+                 and b.get('programId') == TOKEN_PROGRAM]
+        # Missing is unknown, not zero. Newly created accounts require separate review.
+        if not entries:
+            raise ValueError('Missing collector token balance')
+        return sum(int(b['uiTokenAmount']['amount']) for b in entries)
+    spent=balance('preTokenBalances',input_mint)-balance('postTokenBalances',input_mint)
+    received=balance('postTokenBalances',output_mint)-balance('preTokenBalances',output_mint)
+    if spent <= 0 or received <= 0 or received != sum(int(t['amount_raw']) for t in incoming):
+        return None
+    return {'status':'finalized_collector_swap','signature':signature,'slot':tx['slot'],
+            'collector':collector,'input_mint':input_mint,'input_spent_raw':str(spent),
+            'output_mint':output_mint,'output_received_raw':str(received),
+            'revenue_funding_verified':False,'burn_verified':False,'distribution_verified':False,
+            'limitation':'Collector ownership must be reviewed against official docs. Full provenance of spent funds not traced.',
+            'notification_eligible':False}

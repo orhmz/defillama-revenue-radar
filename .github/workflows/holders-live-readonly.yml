@@ -6,6 +6,7 @@ on:
       - '.github/workflows/holders-live-readonly.yml'
       - 'radar/holders_advance.py'
       - 'radar/holders_capture.py'
+      - 'radar/holders_e2e.py'
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,18 +27,12 @@ jobs:
           ref: holders-v2-state-preview
           path: checkpoint-repo
           persist-credentials: false
-      - name: Fetch current source and exercise checkpoint locally
-        run: |
-          python -m radar.holders_capture --output next.json
-          python -m radar.holders_advance next.json checkpoint-repo/state
-          python -m radar.holders_advance next.json checkpoint-repo/state
-          python - <<'PY'
-          import json
-          from pathlib import Path
-          p=Path("checkpoint-repo/state")
-          s=json.loads((p/"holders-preview.json").read_text())
-          f=json.loads(Path("next.json").read_text())["feeds"]["holders_global"]
-          assert s["last_day"] == f["last_completed_utc_day"]
-          assert all(e["notification_eligible"] is False for e in s["events"].values())
-          print(json.dumps({"source_day":f["last_completed_utc_day"],"coverage":f["coverage"],"ledger_events":len(s["events"]),"alerts_enabled":False}))
-          PY
+      - name: Fetch current source and verify isolated restart
+        run: python -m radar.holders_e2e checkpoint-repo/state --output out/restart-evidence.json
+      - name: Preserve restart evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: holders-v2-restart-evidence
+          path: out/restart-evidence.json
+          retention-days: 30

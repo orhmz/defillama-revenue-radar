@@ -71,3 +71,24 @@ class RecoveryTests(unittest.TestCase):
     def test_journal_cannot_write_arbitrary_files(self):
         with tempfile.TemporaryDirectory() as temp:
             with self.assertRaises(ValueError): commit(Path(temp),{'../escape':{}})
+
+    def test_independent_processes_serialize_checkpoint(self):
+        import subprocess
+        import sys
+        with tempfile.TemporaryDirectory() as temp:
+            directory=Path(temp)
+            (directory/'holders-current.json').write_text(json.dumps(old([row()])))
+            (directory/'holders-preview.json').write_text(json.dumps({'version':1,'last_day':None,'events':{}}))
+            incoming=directory/'incoming.json'
+            incoming.write_text(json.dumps(doc(rows=[row(a=20000,b=10000)])))
+            code='''import json,sys
+from datetime import datetime
+from pathlib import Path
+from radar.holders_advance import advance
+advance(json.loads(Path(sys.argv[1]).read_text()),Path(sys.argv[2]),datetime.fromisoformat(sys.argv[3]))
+'''
+            processes=[subprocess.Popen([sys.executable,'-c',code,str(incoming),str(directory),NOW.isoformat()],stdout=subprocess.PIPE,stderr=subprocess.PIPE) for _ in range(3)]
+            for process in processes:
+                stdout,stderr=process.communicate(timeout=15)
+                self.assertEqual(process.returncode,0,stderr.decode())
+            self.assertEqual(len(json.loads((directory/'holders-preview.json').read_text())['events']),1)

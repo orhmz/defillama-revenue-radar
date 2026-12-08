@@ -29,10 +29,12 @@ jobs:
           python-version: '3.12'
       - name: Validate reviewed protocol identities against live providers
         run: python -m radar.holders_live_validation --output out/live-enrichment.json
+      - name: Independently verify finalized Solana collector swap
+        run: python -m radar.holders_onchain_validation --signature 57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R --output out/live-onchain.json
       - name: Preserve real provider evidence, including partial failures
         if: always()
         uses: actions/upload-artifact@v6
         with:
           name: holders-v2-market-evidence
-          path: out/live-enrichment.json
+          path: out/live-*.json
           retention-days: 30
