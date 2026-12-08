@@ -1,0 +1,960 @@
+{
+  "alerts_enabled": false,
+  "days": [
+    {
+      "candidate_events": 28,
+      "complete_protocols": 982,
+      "day": "2026-12-01",
+      "new_preview_events": 2,
+      "repeat_events": 0
+    },
+    {
+      "candidate_events": 25,
+      "complete_protocols": 983,
+      "day": "2026-12-02",
+      "new_preview_events": 6,
+      "repeat_events": 0
+    },
+    {
+      "candidate_events": 35,
+      "complete_protocols": 995,
+      "day": "2026-12-03",
+      "new_preview_events": 12,
+      "repeat_events": 0
+    },
+    {
+      "candidate_events": 60,
+      "complete_protocols": 995,
+      "day": "2026-12-04",
+      "new_preview_events": 31,
+      "repeat_events": 0
+    },
+    {
+      "candidate_events": 80,
+      "complete_protocols": 997,
+      "day": "2026-12-05",
+      "new_preview_events": 24,
+      "repeat_events": 0
+    },
+    {
+      "candidate_events": 80,
+      "complete_protocols": 998,
+      "day": "2026-12-06",
+      "new_preview_events": 9,
+      "repeat_events": 0
+    },
+    {
+      "candidate_events": 78,
+      "complete_protocols": 986,
+      "day": "2026-12-07",
+      "new_preview_events": 16,
+      "repeat_events": 0
+    }
+  ],
+  "events": [
+    {
+      "current_7d_usd": 7635.0,
+      "event_id": "a9ac80dd74fed52eae8183d119c453f0382d8550bb7741f51cbde8899995a62e",
+      "first_period": "2026-12-01",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6622",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 64782.0,
+      "event_id": "952220ba820ff69230034b5c37d005a913d53892d45e2221e84f9300c0f6b198",
+      "first_period": "2026-12-01",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8058",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 12837.0,
+      "event_id": "4260c7e605ceee4227151e74c0dc0932e9e247da75774ab585af5dd06d44cac0",
+      "first_period": "2026-12-02",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "113",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 70507.0,
+      "event_id": "97fbcad531d8e064b139fadc1a48dd8bd1080e3e39a7993321e807d6b6899d27",
+      "first_period": "2026-12-02",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "1320",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 43950.16,
+      "event_id": "2536e85aaf071df7b25c58878918ef6a42c3be668e7a647aed8e4f70bec5fba1",
+      "first_period": "2026-12-02",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "4882",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 221778.0,
+      "event_id": "5772d928361ae865bc4d9830445694befbb41c65523f57e1232cf21b8932fa90",
+      "first_period": "2026-12-02",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6282",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 6303.0,
+      "event_id": "e358632ecb67b0c3c879543b9269576f5f98095b6926775deff2a6ef6985c3a0",
+      "first_period": "2026-12-02",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6613",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 0.07,
+      "event_id": "37b7666e248fdc7755049360a9c58cc209f903f84f03a94a163b2b59659edc4b",
+      "first_period": "2026-12-02",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "8838",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2785.06,
+      "event_id": "28f9830e41e98bcc7918eba2179a284711afaa512cd4855ee566343d1f30cd19",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "1044",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 10375.0,
+      "event_id": "16f34f412627899f05ef0a425524b0975ea3bcb9c0ed1d1c28d351c7cc9c3919",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3005",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 8374.0,
+      "event_id": "9eca6d0d2b445ef8f5642d29f76d64abbda2a481fd074bf3bc62bfaba8fd9c00",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3499",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 5664.0,
+      "event_id": "76fea9dc4bd6f94acd272ae281c26c8dee7480b95cb2cae376d0459842126811",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "4257",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 133690.0,
+      "event_id": "04ffafd34a5a640ee5d51c36263fa13bbf40ca28983f6b191a77c708f0c82dbb",
+      "first_period": "2026-12-03",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "4867",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2760.0,
+      "event_id": "e4303fa4a64b6aed9748c479b039b8f1b81425e79e9206950aa071e1f6413331",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5280",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 5010.0,
+      "event_id": "5f30c1b47894cb23fea752ddf6f9007d0767aa088395fe4035dc8d017390e95e",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5837",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 23389.0,
+      "event_id": "4d45dea38e0804bd41d10a7b33267f83c3b508d9c1e8c5bf2c3afd187e3445ca",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6074",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 13283.0,
+      "event_id": "2caa7c8c1962f0e6db2da4c37548d705b8c4d4685575edcc101ac48f69aa69c0",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6179",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 63177.0,
+      "event_id": "e2e8cc5ee9c1d24888d162a974fcda274293133241ed42d3a7a6b57271c8caa9",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7966",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 79328.0,
+      "event_id": "5f4207c46feb7010a56994f329a5062c44fc97b1ba07ee0bba28f66d39018f64",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9296",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 570348.0,
+      "event_id": "82d8e8f70f2ad160ea12e3646887e6116ec27af59a89df7b81e91d0ad98431e3",
+      "first_period": "2026-12-03",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9388",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 10687.33,
+      "event_id": "30649d9ea3cf24ac6c31f1d53664da5976ce7155013c3950948afdf367fd5a56",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "122",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 143237.0,
+      "event_id": "aa6e973bba85fb706cf5414d7dc860d6319492377a67bdf802d49cc206ed1d77",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "212",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 16127.0,
+      "event_id": "3add6e6c31c2312097bd8d94b39081caea6dc67ed72d54575b4f6babcf75a37d",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "283",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 13092.06,
+      "event_id": "e2f0f3bf1b6faaf27440c9be2578f243189ec2341e159659d6c89564b1e48915",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "1452",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 7890.0,
+      "event_id": "1358c7b564dea7881e0a4ab44674cf1c35ca32d3417d9a72e213572f864db8f9",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "1494",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 738900.0,
+      "event_id": "d8ac135c1d2fc4511e51880708af3d572ad61c2365f0328d5402bd12d5588cd5",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "2141",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 103106.0,
+      "event_id": "960765df09f87e5904913ad99e3086ca3f003d86d2f997c858c35cd21f8ee149",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "2197",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1481046.0,
+      "event_id": "129a60e8632e48212bf6cf89a3dfbf6481039b3e0d9300213d5e2a0b1e44df8a",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "2198",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 83896.0,
+      "event_id": "47101841306f54bbc25c63501f19c4b6aa2af4f35f1a68367279c7588b11effa",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3365",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 15173.0,
+      "event_id": "777dba81d298a64331e096af68be8e1793df0651b6341e43a08d16fd09261d8f",
+      "first_period": "2026-12-04",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "4448",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 0.31,
+      "event_id": "f79243211d662f345ddabf76ceb039eab59f7948fb3846c2cf52f8a2a9341f83",
+      "first_period": "2026-12-04",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "4455",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 27437142.0,
+      "event_id": "5ce5735f2663b3f77ed26bfc1e42446037ddec0db06e96306b00efedad9e8bd2",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5507",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 7896.0,
+      "event_id": "578b594df9ffd6d46ae3ef0a5fb6d3332fcf07ab21cedebc59c72941fbd29ac2",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5570",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 276204.0,
+      "event_id": "ca742003cd158c01049ffd82ad540bc9e9b1e11453dd485175e2a4431ff741dc",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5690",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 739581.0,
+      "event_id": "a2eeada65ae0deceb712803b712ab1666ccf996c81bc480e56c949266ee1b2ed",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5761",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 21711.0,
+      "event_id": "ebf87486e8d8ca71a8a0e0d8ac0fed93191e7863486858bbcf29825cffe29644",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6133",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 589723.0,
+      "event_id": "7ef1c99c9ceb6cb06fa64788fba93efcdddae0e2c7e85ff7f58a0db288569d8a",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6225",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 39861.0,
+      "event_id": "ecdc48e52c0e0123d87e8bda752fcff714b84f04902cc1580220bf79182ecb6d",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6515",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 68213.0,
+      "event_id": "4e1eebee3a7b909e0299b875cc4dfd74f15c90e6928c75adee168e564a7e9612",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6643",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1364635.0,
+      "event_id": "17b1b085c821995eb20bd92256ae5deffd060dd04fb2f6e47a501385cc28db70",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6751",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 147820.0,
+      "event_id": "2d0995f6a4e81e977c33c40badb3d7240edd09b728e2da29333663e7c93a2567",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6854",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 370.0,
+      "event_id": "acbeb4521740afeeb8c7b22adcf14767efd0395db402762be5a59ff69c978c79",
+      "first_period": "2026-12-04",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "7224",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 423750.0,
+      "event_id": "c432764d0f21c3929002e7321b2343ab958850eb01e0e62a8357d8f83b38a077",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7297",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 7487.0,
+      "event_id": "41e10d7d55a27526d36bfd07676dd3a4a194885a2c0964b3d49dcf42ad1b0cbb",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7882",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 33334.0,
+      "event_id": "63634e220ce132ab0730d01dc265535d056e2cb8ede4dd15c2c278f5d106dc38",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8022",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2064.83,
+      "event_id": "75af99058beb19e9daeeeef8a2fec8e9fd9857041166032a288cfaad431c0c7d",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8057",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2650.0,
+      "event_id": "8d6b1c1dfe5afa60f44023bb6e2c0389c0a75bb10bdd802689a1ad224d0ac018",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8719",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 131466.0,
+      "event_id": "3357d58f33aebad39399b2c53c9b9ea6250f2a65b06d3382899053bf3913dd84",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8931",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 110225.0,
+      "event_id": "528c32c055c8141fb848a7eb347218237e295478597678212078fd2a91fa51df",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9172",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 5801.0,
+      "event_id": "0800f509d92065361743c7829e44254a6975a35fb1e20f3bda5c40c98ff22c1a",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9415",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 47932.0,
+      "event_id": "6c586a60e6dac62ec97a7ea49ffdc605c3495b1c7eab062610b9ea49216ebcdd",
+      "first_period": "2026-12-04",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9511",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3000.0,
+      "event_id": "db553b14913237867940cdbe7f394d8fb6f3d8e5b4db433f8f026a42fcbf9c04",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "119",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 68746.0,
+      "event_id": "efb0b466cb59db9371e74d437a29586de86af93c54a53e939ae1062d5e8fa11d",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "382",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 9434.0,
+      "event_id": "d40ef335e5a1cae34464d797e5bd2f8c453e5c9ccfd0c79f37c42901072793c7",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "831",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 16407.0,
+      "event_id": "2f8ec39e0a1af91b65782cd65303c85537a0bf9122d585099c487c104ae9f0cd",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "2995",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 5081.0,
+      "event_id": "91d7f3554650e6cc30e99a5a2de9b388be6e4bb13e2a426bd9c4d9918e06b440",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3354",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 0.47,
+      "event_id": "23e27682f39dc426e1c0c45118755822d0f29eefe29a5cf44eae1a823f296106",
+      "first_period": "2026-12-05",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "4015",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1355.19,
+      "event_id": "0786aa60a1cf26e7751f5b23861733429e47fd4dadedaa6ac952134978f5f0fd",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "4043",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 37248.0,
+      "event_id": "391c5ea90377f0f613db172f2323f5beb1a73193a1b0f20ff2651d1e7255bfcd",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "4108",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2407.71,
+      "event_id": "5c7c6a452f99c7bb3a0f527d7da1146f4d59a31d1f8ac482b6164f5489087b5b",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5744",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 5.77,
+      "event_id": "2e8129e0b14a2a1cede63b5a3cdcb39c1fa0c6959e2584393717affafa6a9d47",
+      "first_period": "2026-12-05",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "5964",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3089.0,
+      "event_id": "dd9fcf93419ccce29cd5067d4a65cb6d0e962292e96f49337bd83982ab826e36",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5966",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 14237.0,
+      "event_id": "c26d096e87f6a27783ac5186dfa24ec53077f844013554a15606e70bc3126fa8",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6173",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1428.46,
+      "event_id": "b8fcc5e4c9ad9374948e18fad4af724112c59a924a70d79bf8a7c3e98ef317af",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6184",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 9580.0,
+      "event_id": "e4e365e3c0310b6659525a506e3f701d16f6fa7cdb8c3015443075ea335833c5",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6431",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3999.07,
+      "event_id": "1b9de8c0e4e699d5f3c34353601f900f1b57bca7f056b6902a1966f3e9eff0ec",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6686",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3382.0,
+      "event_id": "e21205bf0e0bda009d8a14bd436be9026d75815b9273bfdbcbc228de4ae67f4b",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6889",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 118071.0,
+      "event_id": "f9be9b614fac811ce596fa89834f0d3d0c7cd2bf9de8518007fe5cbe750cdfe6",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6941",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3972.0,
+      "event_id": "f35dd92a601751f90f25897bdf5bb4f410cec7edfcf96c57a7ef8b2fceb5095f",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7360",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2318221.0,
+      "event_id": "0da63558be0101c81c8476f86cd9b3823431afc1171b4f365698bf4a2217670e",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8691",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1748201.0,
+      "event_id": "e067cc672c76325718a7fad942c2d74fc201690d536eaa3b457848df5af37958",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9065",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 0.9,
+      "event_id": "deedc8564129e38dd0eae33cc448ee481789b213e239c3fb1fae9e1eb25604d1",
+      "first_period": "2026-12-05",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "9130",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 33282.0,
+      "event_id": "e67d7219eedc76eaf3f80a6a2f53008cdb2fa544cabbdab740f559cef778e47b",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9163",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 31077.0,
+      "event_id": "28d186060c791b744f5e29475857fb21550e19610620b12bf17bfe6eba0e2e51",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9381",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 26063.0,
+      "event_id": "9cbbfe501fe8ca0bc9adc88d1117bbe0b3e63f8cb94fc91eb3bcdc1bd658f737",
+      "first_period": "2026-12-05",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9425",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 80777.0,
+      "event_id": "b2a295e08707aa0aa42c47c408735251fc64a2682d2cd6aced296d433d22e69a",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "148",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 8155.0,
+      "event_id": "9a789a349115b9b3ab8b829c053611f007bddca6334abd3c0ffdefca6ad954c5",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "326",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3639.0,
+      "event_id": "d58b1b0a86790c56c3286e69e44c5ca2e93c316e5766deddf98be2cf897730d0",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3883",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 135093.0,
+      "event_id": "bed8281b7ec2a6a5aaecb7ce9e42fda36276a6895433f00482c97ddb020d4597",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "4822",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3219.0,
+      "event_id": "ea59d0cc18d65fd2c94c2e66702ea5ed2fb4e7cb19a86aa3d64591b6924b763a",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "5296",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 5229.0,
+      "event_id": "f470322cb957ef02143fb6b7edbd2984b2dfc6a1b8c7f48f0e1a130d22c4e93b",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7005",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 346616.0,
+      "event_id": "158f359ae768c71ce85757ae2fa9e41084ec4021dad583ccf3cb815878e01b3a",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7209",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 12459.0,
+      "event_id": "993148c43fb703f8c9ef965852bba49f7eea14fc853c22c893e3e58bfeade830",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8651",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 2017.22,
+      "event_id": "b745164423a2958febf5e75f7356ca80adc471fa1eadf7f0a97a9dd6bd828c41",
+      "first_period": "2026-12-06",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9322",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 518409.0,
+      "event_id": "4eecbb4f42536c74467fcd5c83169161ba88a52415036bff3350de584d8f7690",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 217509.0,
+      "event_id": "beedd11eed48ff24a1a666ea98b1aece632d11f9bbb050847b7dd203863a471c",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "214",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 8931.0,
+      "event_id": "0555b42f5c7f7aef9cdbdd530e9a2638252ce1a8bfb4eab14fbd644fa5aec15b",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "270",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 82696.0,
+      "event_id": "44bbdc52b88c55754f05cc12ce294dfb286520c484b84626c46fd69a08243525",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "587",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 6258.0,
+      "event_id": "4e4b96af5b4849273589dc77d13aeee2e9facc25a341e56ccfc2d255e63e5b18",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "626",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 4362.67,
+      "event_id": "fc075bb2cc1d204fb3fc217827ef8b9f7fb61c8922b687baf685eec8765c44f9",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "900",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 92181.0,
+      "event_id": "ffea1d2c6adb82326d6300d8a1af0d3cdd3e5bf7c231013b91d040d63f9fa425",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "1462",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1242.02,
+      "event_id": "0429c95910c66c23a31194ea34cb3825efafaf144538e73762b1c5384b4fcd01",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "1979",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 268189.0,
+      "event_id": "2dadc40982f6679994d1d57b9a931d12ae7578e7765a4f1f12f1f47d916825ce",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "2769",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3897.0,
+      "event_id": "e445384b4a4afb591da8b0acbf21d2b1dd274c3d4c4aa67f8ee0fb068a06624c",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "2864",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3408.0,
+      "event_id": "ea9ab3c9142c8a30d139bb3b074ee475daf4b6da6ed78555e25260ef804aff71",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "3791",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 52522.0,
+      "event_id": "7cf718fbebd7fa26a804033d6b179847d8d5051abb2c3a91af372aa438a31aa3",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "4067",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 4780.0,
+      "event_id": "662a912d88dd813071f2e253910ef5022ed206e17a385b480df41b435ebfab3f",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6402",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 16781.0,
+      "event_id": "d1f178c0283654283e1f27e4162d014ff9d4d789df119d1ea685416e3eed2044",
+      "first_period": "2026-12-07",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "6675",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 4235.62,
+      "event_id": "2f4d88924c138dd13ab02736a21954eee8d7c7d13f420a3375236a115463649c",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6853",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 736967.0,
+      "event_id": "35f8c27af3befe084bff366f8bf3a7bd530c788a08687153285c41bc7618b655",
+      "first_period": "2026-12-07",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "7891",
+      "status": "preview_unverified"
+    }
+  ],
+  "mode": "retrospective_revised_history",
+  "requested_from_day": "2026-12-01",
+  "uncovered_days": [],
+  "warning": "Revised history only; not point-in-time signals or missed deliveries. Not merged into ledger."
+}
