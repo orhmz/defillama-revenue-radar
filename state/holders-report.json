@@ -1,6 +1,6 @@
 {
   "alerts_enabled": false,
-  "baseline_day": "2026-12-08",
+  "baseline_day": "2026-12-09",
   "candidates": [
     {
       "chains": [
@@ -26,15 +26,15 @@
         "Robinhood Chain",
         "Etherlink"
       ],
-      "closed_daily_usd": 134881.0,
-      "current_7d_usd": 521499.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 14152.0,
+      "current_7d_usd": 468014.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "3",
       "name": "Curve DEX",
       "notification_eligible": false,
-      "previous_7d_usd": 197800.0,
-      "prior_closed_daily_usd": 14001.0,
+      "previous_7d_usd": 254965.0,
+      "prior_closed_daily_usd": 134881.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -43,7 +43,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 96.71,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -54,7 +54,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 16.71
         },
         "details": {},
         "errors": {
@@ -85,7 +85,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 96.71,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -96,28 +96,28 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 16.71
       },
       "rolling": {
-        "total24h": 138034.0,
-        "total30d": 1534871.0,
-        "total7d": 521499.0
+        "total24h": 11430.0,
+        "total30d": 1536158.0,
+        "total7d": 468014.0
       },
-      "tier": "very_strong"
+      "tier": "watch"
     },
     {
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 242022.0,
-      "current_7d_usd": 1663335.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 237710.0,
+      "current_7d_usd": 1658542.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "118",
       "name": "Sky Lending",
       "notification_eligible": false,
-      "previous_7d_usd": 2745196.0,
-      "prior_closed_daily_usd": 239111.0,
+      "previous_7d_usd": 2014849.0,
+      "prior_closed_daily_usd": 242022.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -166,9 +166,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 242022.0,
-        "total30d": 11595801.0,
-        "total7d": 1663335.0
+        "total24h": 237710.0,
+        "total30d": 11650349.0,
+        "total7d": 1658542.0
       },
       "tier": "very_strong"
     },
@@ -194,22 +194,22 @@
         "Katana",
         "Arc"
       ],
-      "closed_daily_usd": 284.0,
-      "current_7d_usd": 3474.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 92.46,
+      "current_7d_usd": 3012.46,
+      "day": "2026-12-10",
       "flags": [],
       "id": "119",
       "name": "SushiSwap",
       "notification_eligible": false,
-      "previous_7d_usd": 1413.0,
-      "prior_closed_daily_usd": 242.0,
+      "previous_7d_usd": 1778.0,
+      "prior_closed_daily_usd": 284.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 93.89,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -220,7 +220,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 13.89
         },
         "details": {},
         "errors": {
@@ -249,7 +249,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 93.89,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -260,78 +260,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 13.89
       },
       "rolling": {
-        "total24h": 226.0,
-        "total30d": 8883.0,
-        "total7d": 3474.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Ethereum"
-      ],
-      "closed_daily_usd": 1313.0,
-      "current_7d_usd": 13745.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "122",
-      "name": "Nexus Mutual Insurance",
-      "notification_eligible": false,
-      "previous_7d_usd": 9508.33,
-      "prior_closed_daily_usd": 7290.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 88.91,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 8.91
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "122"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 88.91,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 8.91
-      },
-      "rolling": {
-        "total24h": 1313.0,
-        "total30d": 54334.08,
-        "total7d": 13745.0
+        "total24h": 35.24,
+        "total30d": 8739.46,
+        "total7d": 3012.46
       },
       "tier": "watch"
     },
@@ -345,15 +279,15 @@
         "Polygon",
         "Ethereum"
       ],
-      "closed_daily_usd": 16799.0,
-      "current_7d_usd": 208245.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 29572.0,
+      "current_7d_usd": 230641.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "148",
       "name": "Tornado Cash",
       "notification_eligible": false,
-      "previous_7d_usd": 34836.0,
-      "prior_closed_daily_usd": 56474.0,
+      "previous_7d_usd": 36751.0,
+      "prior_closed_daily_usd": 16799.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -405,9 +339,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 21022.0,
-        "total30d": 330310.0,
-        "total7d": 208245.0
+        "total24h": 23858.0,
+        "total30d": 351175.0,
+        "total7d": 230641.0
       },
       "tier": "strong"
     },
@@ -425,15 +359,15 @@
         "Monad",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 36000.0,
-      "current_7d_usd": 151930.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 36404.0,
+      "current_7d_usd": 171433.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "194",
       "name": "PancakeSwap AMM",
       "notification_eligible": false,
-      "previous_7d_usd": 84500.0,
-      "prior_closed_daily_usd": 12138.0,
+      "previous_7d_usd": 90611.0,
+      "prior_closed_daily_usd": 36000.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -442,7 +376,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 95.96,
+          "maximum_possible": 97.84,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -453,7 +387,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 15.96
+          "score": 17.84
         },
         "details": {},
         "errors": {
@@ -477,7 +411,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 95.96,
+        "maximum_possible": 97.84,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -488,12 +422,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 15.96
+        "score": 17.84
       },
       "rolling": {
-        "total24h": 36000.0,
-        "total30d": 550168.0,
-        "total7d": 151930.0
+        "total24h": 36404.0,
+        "total30d": 567317.0,
+        "total7d": 171433.0
       },
       "tier": "strong"
     },
@@ -508,15 +442,15 @@
         "OP Mainnet",
         "Unichain"
       ],
-      "closed_daily_usd": 913.0,
-      "current_7d_usd": 173394.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 930.0,
+      "current_7d_usd": 153480.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "212",
       "name": "Venus Core Pool",
       "notification_eligible": false,
-      "previous_7d_usd": 8719.0,
-      "prior_closed_daily_usd": 899.0,
+      "previous_7d_usd": 28354.0,
+      "prior_closed_daily_usd": 913.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -568,9 +502,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 946.0,
-        "total30d": 251981.0,
-        "total7d": 173394.0
+        "total24h": 978.0,
+        "total30d": 251103.0,
+        "total7d": 153480.0
       },
       "tier": "watch"
     },
@@ -578,24 +512,23 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 32137.0,
-      "current_7d_usd": 212894.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 22543.0,
+      "current_7d_usd": 186681.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "214",
       "name": "Raydium AMM",
       "notification_eligible": false,
-      "previous_7d_usd": 150081.0,
-      "prior_closed_daily_usd": 21850.0,
+      "previous_7d_usd": 181772.0,
+      "prior_closed_daily_usd": 32137.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 50,
-          "maximum_possible": 70.01,
+          "maximum_possible": 62.2,
           "missing": [
             "mechanism",
             "evidence",
@@ -604,23 +537,23 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.01
+          "score": 12.2
         },
         "details": {
           "market": {
-            "annualized_revenue_usd": 10901455.0,
-            "fdv": 663052062,
-            "fdv_yield_pct": 1.644132583965933,
-            "liquidity": 5342739.56,
+            "annualized_revenue_usd": 10687978.666666666,
+            "fdv": 642076787,
+            "fdv_yield_pct": 1.664595089413607,
+            "liquidity": 5257977.48,
             "liquidity_scope": "largest matching pool only",
-            "market_cap": 322522761,
-            "mc_yield_pct": 3.3800575705725153,
+            "market_cap": 312319937,
+            "mc_yield_pct": 3.4221250072379035,
             "notification_eligible": false,
-            "observed_at": "2026-12-10T17:08:48.916643+00:00",
+            "observed_at": "2026-12-11T11:08:42.740553+00:00",
             "pair_address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
             "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
             "timestamp_type": "retrieval_time_not_provider_quote_time",
-            "volume_24h": 248852.08,
+            "volume_24h": 164549.86,
             "volume_scope": "selected pool only"
           }
         },
@@ -635,7 +568,7 @@
       },
       "research_score": {
         "coverage_pct": 50,
-        "maximum_possible": 70.01,
+        "maximum_possible": 62.2,
         "missing": [
           "mechanism",
           "evidence",
@@ -644,12 +577,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.01
+        "score": 12.2
       },
       "rolling": {
-        "total24h": 24950.0,
-        "total30d": 896010.0,
-        "total7d": 212894.0
+        "total24h": 19761.0,
+        "total30d": 878464.0,
+        "total7d": 186681.0
       },
       "tier": "strong"
     },
@@ -657,22 +590,22 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 813.0,
-      "current_7d_usd": 9729.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 320.0,
+      "current_7d_usd": 5484.0,
+      "day": "2026-12-10",
       "flags": [],
-      "id": "270",
-      "name": "Liquity V1",
+      "id": "249",
+      "name": "Stake DAO Yield",
       "notification_eligible": false,
-      "previous_7d_usd": 765.0,
+      "previous_7d_usd": 8875.0,
       "prior_closed_daily_usd": 0.0,
       "reasons": [
-        "weekly_momentum"
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -683,7 +616,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 0.0
         },
         "details": {},
         "errors": {
@@ -695,11 +628,11 @@
           "unsupported_chains": []
         },
         "notification_eligible": false,
-        "protocol_id": "270"
+        "protocol_id": "249"
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -710,12 +643,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 0.0,
-        "total30d": 39791.0,
-        "total7d": 9729.0
+        "total24h": 6712.0,
+        "total30d": 28415.0,
+        "total7d": 5484.0
       },
       "tier": "watch"
     },
@@ -724,22 +657,22 @@
         "Solana",
         "Eclipse"
       ],
-      "closed_daily_usd": 1883.0,
-      "current_7d_usd": 21409.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 1672.0,
+      "current_7d_usd": 17984.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "283",
       "name": "Orca DEX",
       "notification_eligible": false,
-      "previous_7d_usd": 8996.0,
-      "prior_closed_daily_usd": 1688.0,
+      "previous_7d_usd": 12789.0,
+      "prior_closed_daily_usd": 1883.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 88.12,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -750,7 +683,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 8.12
         },
         "details": {},
         "errors": {
@@ -768,7 +701,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 88.12,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -779,12 +712,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 8.12
       },
       "rolling": {
-        "total24h": 2001.0,
-        "total30d": 62456.0,
-        "total7d": 21409.0
+        "total24h": 1517.0,
+        "total30d": 61643.0,
+        "total7d": 17984.0
       },
       "tier": "watch"
     },
@@ -793,22 +726,22 @@
         "Polygon",
         "Base"
       ],
-      "closed_daily_usd": 739.0,
-      "current_7d_usd": 7563.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 656.0,
+      "current_7d_usd": 6886.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "306",
       "name": "Quickswap Dex",
       "notification_eligible": false,
-      "previous_7d_usd": 4940.0,
-      "prior_closed_daily_usd": 683.0,
+      "previous_7d_usd": 4589.0,
+      "prior_closed_daily_usd": 739.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 90.62,
+          "maximum_possible": 90.01,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -819,7 +752,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 10.62
+          "score": 10.01
         },
         "details": {},
         "errors": {
@@ -835,7 +768,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 90.62,
+        "maximum_possible": 90.01,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -846,12 +779,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.62
+        "score": 10.01
       },
       "rolling": {
-        "total24h": 597.0,
-        "total30d": 25312.0,
-        "total7d": 7563.0
+        "total24h": 612.0,
+        "total30d": 25589.0,
+        "total7d": 6886.0
       },
       "tier": "watch"
     },
@@ -859,15 +792,15 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 2496.0,
-      "current_7d_usd": 124175.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 1541.0,
+      "current_7d_usd": 123905.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "319",
       "name": "Convex Finance",
       "notification_eligible": false,
-      "previous_7d_usd": 25928.0,
-      "prior_closed_daily_usd": 110805.0,
+      "previous_7d_usd": 25547.0,
+      "prior_closed_daily_usd": 2496.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -915,9 +848,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 1713.0,
-        "total30d": 521044.0,
-        "total7d": 124175.0
+        "total24h": 1548.0,
+        "total30d": 353428.0,
+        "total7d": 123905.0
       },
       "tier": "watch"
     },
@@ -948,22 +881,22 @@
         "Saga",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 650.0,
-      "current_7d_usd": 8861.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 879.0,
+      "current_7d_usd": 8969.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "326",
       "name": "Beefy",
       "notification_eligible": false,
-      "previous_7d_usd": 4947.0,
-      "prior_closed_daily_usd": 815.0,
+      "previous_7d_usd": 4862.0,
+      "prior_closed_daily_usd": 650.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 95.82,
+          "maximum_possible": 96.89,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -974,7 +907,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 15.82
+          "score": 16.89
         },
         "details": {},
         "errors": {
@@ -1008,7 +941,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 95.82,
+        "maximum_possible": 96.89,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -1019,12 +952,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 15.82
+        "score": 16.89
       },
       "rolling": {
-        "total24h": 879.0,
-        "total30d": 26145.0,
-        "total7d": 8861.0
+        "total24h": 806.0,
+        "total30d": 26381.0,
+        "total7d": 8969.0
       },
       "tier": "watch"
     },
@@ -1044,15 +977,15 @@
         "X Layer",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 12493.0,
-      "current_7d_usd": 58760.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 13453.0,
+      "current_7d_usd": 66760.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "382",
       "name": "Pendle V2",
       "notification_eligible": false,
-      "previous_7d_usd": 66309.0,
-      "prior_closed_daily_usd": 8115.0,
+      "previous_7d_usd": 54840.0,
+      "prior_closed_daily_usd": 12493.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -1060,7 +993,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 80.0,
+          "maximum_possible": 84.35,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -1071,7 +1004,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 0.0
+          "score": 4.35
         },
         "details": {},
         "errors": {
@@ -1096,7 +1029,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 80.0,
+        "maximum_possible": 84.35,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -1107,12 +1040,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 0.0
+        "score": 4.35
       },
       "rolling": {
-        "total24h": 18376.0,
-        "total30d": 292207.0,
-        "total7d": 58760.0
+        "total24h": 10079.0,
+        "total30d": 301207.0,
+        "total7d": 66760.0
       },
       "tier": "watch"
     },
@@ -1121,24 +1054,22 @@
         "Ethereum",
         "Off Chain"
       ],
-      "closed_daily_usd": 21745.0,
-      "current_7d_usd": 83338.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 44.0,
+      "current_7d_usd": 83157.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "587",
       "name": "Maple",
       "notification_eligible": false,
-      "previous_7d_usd": 56796.0,
-      "prior_closed_daily_usd": 370.0,
+      "previous_7d_usd": 54457.0,
+      "prior_closed_daily_usd": 21745.0,
       "reasons": [
-        "daily_threshold",
-        "weekly_momentum",
-        "rolling_watch"
+        "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 89.35,
+          "maximum_possible": 90.54,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -1149,7 +1080,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 9.35
+          "score": 10.54
         },
         "details": {},
         "errors": {
@@ -1167,7 +1098,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 89.35,
+        "maximum_possible": 90.54,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -1178,14 +1109,14 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 9.35
+        "score": 10.54
       },
       "rolling": {
-        "total24h": 21745.0,
-        "total30d": 307030.0,
-        "total7d": 83338.0
+        "total24h": 44.0,
+        "total30d": 291085.0,
+        "total7d": 83157.0
       },
-      "tier": "strong"
+      "tier": "watch"
     },
     {
       "chains": [
@@ -1193,14 +1124,14 @@
         "Base",
         "BSC"
       ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 6104.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 1741.0,
+      "current_7d_usd": 6964.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "626",
       "name": "Reserve Protocol",
       "notification_eligible": false,
-      "previous_7d_usd": 2578.0,
+      "previous_7d_usd": 3081.0,
       "prior_closed_daily_usd": 0.0,
       "reasons": [
         "weekly_momentum"
@@ -1250,8 +1181,8 @@
       },
       "rolling": {
         "total24h": 1741.0,
-        "total30d": 24986.0,
-        "total7d": 6104.0
+        "total30d": 25738.0,
+        "total7d": 6964.0
       },
       "tier": "watch"
     },
@@ -1259,22 +1190,22 @@
       "chains": [
         "Cronos"
       ],
-      "closed_daily_usd": 695.0,
-      "current_7d_usd": 10532.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 741.0,
+      "current_7d_usd": 8419.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "831",
       "name": "VVS Standard",
       "notification_eligible": false,
-      "previous_7d_usd": 2825.0,
-      "prior_closed_daily_usd": 434.0,
+      "previous_7d_usd": 5397.0,
+      "prior_closed_daily_usd": 695.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 91.2,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -1285,7 +1216,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 11.2
         },
         "details": {},
         "errors": {
@@ -1303,7 +1234,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 91.2,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -1314,80 +1245,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 11.2
       },
       "rolling": {
-        "total24h": 899.0,
-        "total30d": 36432.0,
-        "total7d": 10532.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "MultiversX"
-      ],
-      "closed_daily_usd": 136.0,
-      "current_7d_usd": 1804.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "854",
-      "name": "xExchange",
-      "notification_eligible": false,
-      "previous_7d_usd": 607.0,
-      "prior_closed_daily_usd": 139.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 20.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: MultiversX"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "MultiversX"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "854"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 20.0
-      },
-      "rolling": {
-        "total24h": 139.0,
-        "total30d": 6292.0,
-        "total7d": 1804.0
+        "total24h": 674.0,
+        "total30d": 35941.0,
+        "total7d": 8419.0
       },
       "tier": "watch"
     },
@@ -1395,15 +1258,15 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 8.0,
-      "current_7d_usd": 4361.45,
-      "day": "2026-12-09",
+      "closed_daily_usd": 5.19,
+      "current_7d_usd": 4332.39,
+      "day": "2026-12-10",
       "flags": [],
       "id": "900",
       "name": "Rocket Pool",
       "notification_eligible": false,
-      "previous_7d_usd": 527.67,
-      "prior_closed_daily_usd": 4.75,
+      "previous_7d_usd": 555.07,
+      "prior_closed_daily_usd": 8.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -1451,34 +1314,33 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 8.19,
-        "total30d": 32552.180000000004,
-        "total7d": 4361.45
+        "total24h": 6.93,
+        "total30d": 32494.370000000003,
+        "total7d": 4332.389999999999
       },
       "tier": "watch"
     },
     {
       "chains": [
-        "BSC",
-        "Ethereum",
-        "Hedera"
+        "Vaulta"
       ],
-      "closed_daily_usd": 138.0,
-      "current_7d_usd": 2703.12,
-      "day": "2026-12-09",
+      "closed_daily_usd": 5951.0,
+      "current_7d_usd": 9769.15,
+      "day": "2026-12-10",
       "flags": [],
-      "id": "1044",
-      "name": "Stader",
+      "id": "1452",
+      "name": "PayCash",
       "notification_eligible": false,
-      "previous_7d_usd": 633.06,
-      "prior_closed_daily_usd": 51.0,
+      "previous_7d_usd": 9547.06,
+      "prior_closed_daily_usd": 60.0,
       "reasons": [
-        "weekly_momentum"
+        "daily_threshold",
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -1489,25 +1351,25 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 0.0
         },
         "details": {},
         "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hedera"
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Vaulta"
         },
         "market_coverage": {
           "assessed_chain": null,
           "protocol_wide_verified": false,
           "unsupported_chains": [
-            "Hedera"
+            "Vaulta"
           ]
         },
         "notification_eligible": false,
-        "protocol_id": "1044"
+        "protocol_id": "1452"
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -1518,12 +1380,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 138.0,
-        "total30d": 4763.28,
-        "total7d": 2703.12
+        "total24h": 5951.0,
+        "total30d": 66860.20999999999,
+        "total7d": 9769.15
       },
       "tier": "watch"
     },
@@ -1562,19 +1424,17 @@
         "Cronos",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 17709.0,
-      "current_7d_usd": 121504.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 3987.0,
+      "current_7d_usd": 109184.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "1462",
       "name": "deBridge",
       "notification_eligible": false,
-      "previous_7d_usd": 24183.0,
-      "prior_closed_daily_usd": 17455.0,
+      "previous_7d_usd": 38005.0,
+      "prior_closed_daily_usd": 17709.0,
       "reasons": [
-        "daily_threshold",
-        "weekly_momentum",
-        "rolling_watch"
+        "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
@@ -1645,24 +1505,24 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 17709.0,
-        "total30d": 395727.0,
-        "total7d": 121504.0
+        "total24h": 3987.0,
+        "total30d": 381868.0,
+        "total7d": 109184.0
       },
-      "tier": "strong"
+      "tier": "watch"
     },
     {
       "chains": [
         "Hedera"
       ],
-      "closed_daily_usd": 272.0,
-      "current_7d_usd": 1769.52,
-      "day": "2026-12-09",
+      "closed_daily_usd": 275.0,
+      "current_7d_usd": 2010.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "1979",
       "name": "SaucerSwap V1",
       "notification_eligible": false,
-      "previous_7d_usd": 62.59,
+      "previous_7d_usd": 82.36,
       "prior_closed_daily_usd": 272.0,
       "reasons": [
         "weekly_momentum"
@@ -1713,9 +1573,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 277.0,
-        "total30d": 2060.87,
-        "total7d": 1769.52
+        "total24h": 265.0,
+        "total30d": 2323.3999999999996,
+        "total7d": 2010.0
       },
       "tier": "watch"
     },
@@ -1739,15 +1599,15 @@
         "Arc",
         "Elysium"
       ],
-      "closed_daily_usd": 12918.0,
-      "current_7d_usd": 158685.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 6437.0,
+      "current_7d_usd": 137341.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "2197",
       "name": "Uniswap V2",
       "notification_eligible": false,
-      "previous_7d_usd": 42057.0,
-      "prior_closed_daily_usd": 7639.0,
+      "previous_7d_usd": 65685.0,
+      "prior_closed_daily_usd": 12918.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -1808,9 +1668,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 13686.0,
-        "total30d": 374666.0,
-        "total7d": 158685.0
+        "total24h": 6084.0,
+        "total30d": 372118.0,
+        "total7d": 137341.0
       },
       "tier": "watch"
     },
@@ -1865,15 +1725,15 @@
         "Redbelly",
         "Elysium"
       ],
-      "closed_daily_usd": 177323.0,
-      "current_7d_usd": 2307636.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 126604.0,
+      "current_7d_usd": 1888639.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "2198",
       "name": "Uniswap V3",
       "notification_eligible": false,
-      "previous_7d_usd": 845804.0,
-      "prior_closed_daily_usd": 111450.0,
+      "previous_7d_usd": 1305826.0,
+      "prior_closed_daily_usd": 177323.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -1882,7 +1742,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 88.93,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -1893,7 +1753,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 8.93
         },
         "details": {},
         "errors": {
@@ -1951,7 +1811,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 88.93,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -1962,44 +1822,42 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 8.93
       },
       "rolling": {
-        "total24h": 183501.0,
-        "total30d": 6159143.0,
-        "total7d": 2307636.0
+        "total24h": 98691.0,
+        "total30d": 6106731.0,
+        "total7d": 1888639.0
       },
       "tier": "very_strong"
     },
     {
       "chains": [
-        "Polygon",
-        "Polygon zkEVM",
-        "Dogechain",
-        "Manta",
-        "Immutable zkEVM",
-        "Soneium",
-        "X Layer"
+        "Ethereum",
+        "OP Mainnet",
+        "Base",
+        "Plasma"
       ],
-      "closed_daily_usd": 93.28,
-      "current_7d_usd": 1362.18,
-      "day": "2026-12-09",
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 0.0,
+      "day": "2026-12-10",
       "flags": [],
-      "id": "2239",
-      "name": "Quickswap V3",
+      "id": "2428",
+      "name": "Metronome Synth",
       "notification_eligible": false,
-      "previous_7d_usd": 335.76,
-      "prior_closed_daily_usd": 56.29,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
-        "weekly_momentum"
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
-          "coverage_pct": 20,
+          "coverage_pct": 0,
           "maximum_possible": 100.0,
           "missing": [
             "mechanism",
             "valuation_yield",
+            "momentum",
             "evidence",
             "liquidity",
             "tokenomics"
@@ -2007,33 +1865,29 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 0.0
         },
         "details": {},
         "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Dogechain, Immutable zkEVM, Manta, Polygon zkEVM, Soneium, X Layer"
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Plasma"
         },
         "market_coverage": {
           "assessed_chain": null,
           "protocol_wide_verified": false,
           "unsupported_chains": [
-            "Dogechain",
-            "Immutable zkEVM",
-            "Manta",
-            "Polygon zkEVM",
-            "Soneium",
-            "X Layer"
+            "Plasma"
           ]
         },
         "notification_eligible": false,
-        "protocol_id": "2239"
+        "protocol_id": "2428"
       },
       "research_score": {
-        "coverage_pct": 20,
+        "coverage_pct": 0,
         "maximum_possible": 100.0,
         "missing": [
           "mechanism",
           "valuation_yield",
+          "momentum",
           "evidence",
           "liquidity",
           "tokenomics"
@@ -2041,12 +1895,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 73.35,
-        "total30d": 3010.55,
-        "total7d": 1362.1799999999998
+        "total24h": 30996.0,
+        "total30d": 0.0,
+        "total7d": 0.0
       },
       "tier": "watch"
     },
@@ -2064,24 +1918,23 @@
         "Monad",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 31913.0,
-      "current_7d_usd": 263259.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 26782.0,
+      "current_7d_usd": 232311.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "2769",
       "name": "PancakeSwap AMM V3",
       "notification_eligible": false,
-      "previous_7d_usd": 200153.0,
-      "prior_closed_daily_usd": 25356.0,
+      "previous_7d_usd": 234808.0,
+      "prior_closed_daily_usd": 31913.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 86.31,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -2092,7 +1945,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 6.31
+          "score": 0.0
         },
         "details": {},
         "errors": {
@@ -2115,7 +1968,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 86.31,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -2126,12 +1979,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 6.31
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 31913.0,
-        "total30d": 1064073.0,
-        "total7d": 263259.0
+        "total24h": 26782.0,
+        "total30d": 1050280.0,
+        "total7d": 232311.0
       },
       "tier": "strong"
     },
@@ -2139,22 +1992,22 @@
       "chains": [
         "BSC"
       ],
-      "closed_daily_usd": 384.0,
-      "current_7d_usd": 4233.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 473.0,
+      "current_7d_usd": 4194.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "2864",
       "name": "THENA FUSION",
       "notification_eligible": false,
-      "previous_7d_usd": 2526.0,
-      "prior_closed_daily_usd": 429.0,
+      "previous_7d_usd": 2779.0,
+      "prior_closed_daily_usd": 384.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 93.52,
+          "maximum_possible": 90.18,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -2165,7 +2018,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 13.52
+          "score": 10.18
         },
         "details": {},
         "errors": {
@@ -2181,7 +2034,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 93.52,
+        "maximum_possible": 90.18,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -2192,12 +2045,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 13.52
+        "score": 10.18
       },
       "rolling": {
-        "total24h": 384.0,
-        "total30d": 12139.0,
-        "total7d": 4233.0
+        "total24h": 473.0,
+        "total30d": 12291.0,
+        "total7d": 4194.0
       },
       "tier": "watch"
     },
@@ -2207,7 +2060,7 @@
       ],
       "closed_daily_usd": 0.0,
       "current_7d_usd": 871.0,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [],
       "id": "2901",
       "name": "Swell Liquid Staking",
@@ -2271,223 +2124,19 @@
     },
     {
       "chains": [
-        "Ethereum"
-      ],
-      "closed_daily_usd": 5491.0,
-      "current_7d_usd": 20925.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "2994",
-      "name": "crvUSD",
-      "notification_eligible": false,
-      "previous_7d_usd": 21785.0,
-      "prior_closed_daily_usd": 0.0,
-      "reasons": [
-        "daily_threshold"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 80.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 0.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "2994"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 80.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 0.0
-      },
-      "rolling": {
-        "total24h": 853.0,
-        "total30d": 113437.0,
-        "total7d": 20925.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "PulseChain"
-      ],
-      "closed_daily_usd": 1699.0,
-      "current_7d_usd": 17369.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "2995",
-      "name": "PulseX V1",
-      "notification_eligible": false,
-      "previous_7d_usd": 10960.0,
-      "prior_closed_daily_usd": 1529.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 91.7,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 11.7
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: PulseChain"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "PulseChain"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "2995"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 91.7,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 11.7
-      },
-      "rolling": {
-        "total24h": 1773.0,
-        "total30d": 54923.0,
-        "total7d": 17369.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Tron"
-      ],
-      "closed_daily_usd": 1273.0,
-      "current_7d_usd": 18941.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "3005",
-      "name": "SUNSwap V2",
-      "notification_eligible": false,
-      "previous_7d_usd": 8170.0,
-      "prior_closed_daily_usd": 1732.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 20.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Tron"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Tron"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "3005"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 20.0
-      },
-      "rolling": {
-        "total24h": 1273.0,
-        "total30d": 41558.0,
-        "total7d": 18941.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
         "BSC",
         "Arbitrum",
         "Ethereum"
       ],
-      "closed_daily_usd": 0.33,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 0.33,
-      "day": "2026-12-09",
-      "flags": [
-        "concentrated_latest_day"
-      ],
+      "day": "2026-12-10",
+      "flags": [],
       "id": "3083",
       "name": "Penpie",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
+      "prior_closed_daily_usd": 0.33,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -2545,85 +2194,19 @@
     },
     {
       "chains": [
-        "BSC"
-      ],
-      "closed_daily_usd": 371.0,
-      "current_7d_usd": 4769.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "3354",
-      "name": "Lista Liquid Staking",
-      "notification_eligible": false,
-      "previous_7d_usd": 3633.0,
-      "prior_closed_daily_usd": 458.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 86.25,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 6.25
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "3354"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 86.25,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 6.25
-      },
-      "rolling": {
-        "total24h": 383.0,
-        "total30d": 16817.0,
-        "total7d": 4769.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
         "Arbitrum",
         "Avalanche",
         "MegaETH"
       ],
-      "closed_daily_usd": 6633.0,
-      "current_7d_usd": 144577.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 7885.0,
+      "current_7d_usd": 124271.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "3365",
       "name": "GMX EVM",
       "notification_eligible": false,
-      "previous_7d_usd": 40166.0,
-      "prior_closed_daily_usd": 17218.0,
+      "previous_7d_usd": 63280.0,
+      "prior_closed_daily_usd": 6633.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -2632,7 +2215,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 50,
-          "maximum_possible": 81.3,
+          "maximum_possible": 80.24,
           "missing": [
             "mechanism",
             "evidence",
@@ -2641,23 +2224,23 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 31.3
+          "score": 30.24
         },
         "details": {
           "market": {
-            "annualized_revenue_usd": 4828122.666666667,
-            "fdv": 78750454,
-            "fdv_yield_pct": 6.1309140727832085,
-            "liquidity": 236859.08,
+            "annualized_revenue_usd": 4778726.0,
+            "fdv": 78393311,
+            "fdv_yield_pct": 6.095833865213321,
+            "liquidity": 235771.41,
             "liquidity_scope": "largest matching pool only",
-            "market_cap": 78750454,
-            "mc_yield_pct": 6.1309140727832085,
+            "market_cap": 78393311,
+            "mc_yield_pct": 6.095833865213321,
             "notification_eligible": false,
-            "observed_at": "2026-12-10T17:08:48.916643+00:00",
+            "observed_at": "2026-12-11T11:08:42.740553+00:00",
             "pair_address": "0x0A36952Fb8C8dc6daeFB2fADb07C5212f560880e",
             "source": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
             "timestamp_type": "retrieval_time_not_provider_quote_time",
-            "volume_24h": 12924.44,
+            "volume_24h": 12153.47,
             "volume_scope": "selected pool only"
           }
         },
@@ -2674,7 +2257,7 @@
       },
       "research_score": {
         "coverage_pct": 50,
-        "maximum_possible": 81.3,
+        "maximum_possible": 80.24,
         "missing": [
           "mechanism",
           "evidence",
@@ -2683,12 +2266,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 31.3
+        "score": 30.24
       },
       "rolling": {
-        "total24h": 9010.0,
-        "total30d": 396832.0,
-        "total7d": 144577.0
+        "total24h": 9312.0,
+        "total30d": 392772.0,
+        "total7d": 124271.0
       },
       "tier": "watch"
     },
@@ -2696,17 +2279,20 @@
       "chains": [
         "Starknet",
         "Ethereum",
-        "Robinhood Chain"
+        "Robinhood Chain",
+        "Arbitrum",
+        "Base",
+        "BSC"
       ],
-      "closed_daily_usd": 1398.0,
-      "current_7d_usd": 25330.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 1436.0,
+      "current_7d_usd": 22240.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "3499",
       "name": "Ekubo",
       "notification_eligible": false,
-      "previous_7d_usd": 3855.23,
-      "prior_closed_daily_usd": 1596.0,
+      "previous_7d_usd": 8374.0,
+      "prior_closed_daily_usd": 1398.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -2757,88 +2343,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 1398.0,
-        "total30d": 38242.25,
-        "total7d": 25330.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Arbitrum",
-        "OP Mainnet",
-        "Scroll",
-        "Gnosis",
-        "Avalanche",
-        "Linea",
-        "Polygon",
-        "BSC"
-      ],
-      "closed_daily_usd": 133.0,
-      "current_7d_usd": 1376.35,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "3602",
-      "name": "Contango V2",
-      "notification_eligible": false,
-      "previous_7d_usd": 333.55,
-      "prior_closed_daily_usd": 142.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 20.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Gnosis, Linea, Scroll"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Gnosis",
-            "Linea",
-            "Scroll"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "3602"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 20.0
-      },
-      "rolling": {
-        "total24h": 78.29,
-        "total30d": 2285.76,
-        "total7d": 1376.35
+        "total24h": 1436.0,
+        "total30d": 38270.25,
+        "total7d": 22240.0
       },
       "tier": "watch"
     },
@@ -2846,15 +2353,15 @@
       "chains": [
         "Mayachain"
       ],
-      "closed_daily_usd": 34.0,
-      "current_7d_usd": 3156.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 76.0,
+      "current_7d_usd": 2924.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "3791",
       "name": "Maya Protocol",
       "notification_eligible": false,
-      "previous_7d_usd": 1093.0,
-      "prior_closed_daily_usd": 72.0,
+      "previous_7d_usd": 1132.0,
+      "prior_closed_daily_usd": 34.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -2904,32 +2411,35 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 34.0,
-        "total30d": 11029.0,
-        "total7d": 3156.0
+        "total24h": 76.0,
+        "total30d": 11008.0,
+        "total7d": 2924.0
       },
       "tier": "watch"
     },
     {
       "chains": [
-        "TON"
+        "Ethereum"
       ],
-      "closed_daily_usd": 539.0,
-      "current_7d_usd": 3594.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "3883",
-      "name": "Storm Trade",
+      "closed_daily_usd": 1112590.0,
+      "current_7d_usd": 1112590.0,
+      "day": "2026-12-10",
+      "flags": [
+        "concentrated_latest_day"
+      ],
+      "id": "3905",
+      "name": "Chainlink Staking",
       "notification_eligible": false,
-      "previous_7d_usd": 2129.0,
-      "prior_closed_daily_usd": 202.0,
+      "previous_7d_usd": 1144712.0,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
-        "weekly_momentum"
+        "daily_threshold",
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 93.76,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -2940,25 +2450,23 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 13.76
+          "score": 0.0
         },
         "details": {},
         "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: TON"
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
         },
         "market_coverage": {
           "assessed_chain": null,
           "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "TON"
-          ]
+          "unsupported_chains": []
         },
         "notification_eligible": false,
-        "protocol_id": "3883"
+        "protocol_id": "3905"
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 93.76,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -2969,28 +2477,28 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 13.76
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 320.0,
-        "total30d": 12948.1,
-        "total7d": 3594.0
+        "total24h": 1112590.0,
+        "total30d": 5612653.0,
+        "total7d": 1112590.0
       },
-      "tier": "watch"
+      "tier": "very_strong"
     },
     {
       "chains": [
         "PulseChain"
       ],
-      "closed_daily_usd": 8.86,
-      "current_7d_usd": 1361.78,
-      "day": "2026-12-09",
+      "closed_daily_usd": 0.01,
+      "current_7d_usd": 1361.79,
+      "day": "2026-12-10",
       "flags": [],
       "id": "4043",
       "name": "LiquidLoans",
       "notification_eligible": false,
       "previous_7d_usd": 9.72,
-      "prior_closed_daily_usd": 4.3,
+      "prior_closed_daily_usd": 8.86,
       "reasons": [
         "weekly_momentum"
       ],
@@ -3040,9 +2548,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 7.3,
-        "total30d": 1411.9299999999998,
-        "total7d": 1361.7799999999997
+        "total24h": 0.01,
+        "total30d": 1411.7899999999997,
+        "total7d": 1361.7899999999997
       },
       "tier": "watch"
     },
@@ -3050,15 +2558,15 @@
       "chains": [
         "dYdX"
       ],
-      "closed_daily_usd": 12295.0,
-      "current_7d_usd": 65926.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 8326.0,
+      "current_7d_usd": 60935.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "4067",
       "name": "dYdX V4",
       "notification_eligible": false,
-      "previous_7d_usd": 18346.0,
-      "prior_closed_daily_usd": 9484.0,
+      "previous_7d_usd": 28721.0,
+      "prior_closed_daily_usd": 12295.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -3110,155 +2618,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 12295.0,
-        "total30d": 213928.0,
-        "total7d": 65926.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Base"
-      ],
-      "closed_daily_usd": 2357.0,
-      "current_7d_usd": 34973.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "4108",
-      "name": "Veranta",
-      "notification_eligible": false,
-      "previous_7d_usd": 12761.0,
-      "prior_closed_daily_usd": 1433.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 20.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "4108"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 20.0
-      },
-      "rolling": {
-        "total24h": 2357.0,
-        "total30d": 308346.0,
-        "total7d": 34973.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Ethereum",
-        "Base",
-        "OP Mainnet",
-        "Polygon",
-        "BSC",
-        "Arbitrum",
-        "Avalanche",
-        "Solana",
-        "Robinhood Chain",
-        "Ink",
-        "Arc"
-      ],
-      "closed_daily_usd": 1133.0,
-      "current_7d_usd": 6953.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "4257",
-      "name": "Definitive",
-      "notification_eligible": false,
-      "previous_7d_usd": 4633.0,
-      "prior_closed_daily_usd": 1161.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 90.02,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 10.02
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Arc, Ink, Robinhood Chain"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Arc",
-            "Ink",
-            "Robinhood Chain"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "4257"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 90.02,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 10.02
-      },
-      "rolling": {
-        "total24h": 1133.0,
-        "total30d": 20532.0,
-        "total7d": 6953.0
+        "total24h": 8326.0,
+        "total30d": 211457.0,
+        "total7d": 60935.0
       },
       "tier": "watch"
     },
@@ -3267,15 +2629,15 @@
         "Polygon",
         "Solana"
       ],
-      "closed_daily_usd": 21048.0,
-      "current_7d_usd": 138293.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 21682.0,
+      "current_7d_usd": 141023.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "4304",
       "name": "Geodnet",
       "notification_eligible": false,
-      "previous_7d_usd": 210905.0,
-      "prior_closed_daily_usd": 20564.0,
+      "previous_7d_usd": 204906.0,
+      "prior_closed_daily_usd": 21048.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -3324,9 +2686,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 21048.0,
-        "total30d": 724411.0,
-        "total7d": 138293.0
+        "total24h": 21682.0,
+        "total30d": 721219.0,
+        "total7d": 141023.0
       },
       "tier": "strong"
     },
@@ -3341,15 +2703,15 @@
         "Arbitrum",
         "Ethereum"
       ],
-      "closed_daily_usd": 1.06,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 4.05,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [],
       "id": "4411",
       "name": "River Omni-CDP",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
+      "prior_closed_daily_usd": 1.06,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -3404,7 +2766,7 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 0.0,
+        "total24h": 0.05,
         "total30d": 18.449999999999996,
         "total7d": 4.050000000000001
       },
@@ -3417,7 +2779,7 @@
       ],
       "closed_daily_usd": 0.0,
       "current_7d_usd": 15173.0,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [],
       "id": "4448",
       "name": "Superform",
@@ -3483,15 +2845,15 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 456910.0,
-      "current_7d_usd": 2902423.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 474333.0,
+      "current_7d_usd": 2935160.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "4449",
       "name": "pump.fun",
       "notification_eligible": false,
-      "previous_7d_usd": 3466750.0,
-      "prior_closed_daily_usd": 439612.0,
+      "previous_7d_usd": 3369651.0,
+      "prior_closed_daily_usd": 456910.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -3540,9 +2902,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 456910.0,
-        "total30d": 15201775.0,
-        "total7d": 2902423.0
+        "total24h": 474333.0,
+        "total30d": 15143432.0,
+        "total7d": 2935160.0
       },
       "tier": "very_strong"
     },
@@ -3551,24 +2913,22 @@
         "Ethereum",
         "Arbitrum"
       ],
-      "closed_daily_usd": 8659.0,
-      "current_7d_usd": 139831.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 4885.0,
+      "current_7d_usd": 121625.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "4822",
       "name": "Apex Omni",
       "notification_eligible": false,
-      "previous_7d_usd": 65920.0,
-      "prior_closed_daily_usd": 6205.0,
+      "previous_7d_usd": 79754.0,
+      "prior_closed_daily_usd": 8659.0,
       "reasons": [
-        "daily_threshold",
-        "weekly_momentum",
-        "rolling_watch"
+        "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 90.5,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -3579,7 +2939,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 10.5
         },
         "details": {},
         "errors": {
@@ -3595,7 +2955,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 90.5,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -3606,163 +2966,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 10.5
       },
       "rolling": {
-        "total24h": 8659.0,
-        "total30d": 338312.0,
-        "total7d": 139831.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Fantom",
-        "CORE",
-        "Kaia",
-        "Harmony",
-        "Aurora",
-        "Linea",
-        "Scroll",
-        "OP Mainnet",
-        "Avalanche",
-        "Polygon zkEVM",
-        "Arbitrum",
-        "Ethereum",
-        "Polygon",
-        "Base",
-        "BSC",
-        "Mantle",
-        "Celo",
-        "Blast",
-        "Fraxtal",
-        "X Layer",
-        "Bitlayer",
-        "Mode",
-        "Merlin",
-        "BOB",
-        "Taiko",
-        "zkLink Nova",
-        "Zircuit",
-        "Flare",
-        "Swellchain",
-        "Sonic",
-        "Ink",
-        "Sophon",
-        "Soneium",
-        "Abstract",
-        "Berachain",
-        "Unichain",
-        "Data Network",
-        "Hemi",
-        "Plume Mainnet",
-        "Katana",
-        "Monad",
-        "Plasma",
-        "MegaETH",
-        "Stable",
-        "Arc"
-      ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 133690.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "4867",
-      "name": "LayerZero V2",
-      "notification_eligible": false,
-      "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
-      "reasons": [
-        "positive_after_zero_window"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "momentum",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 0.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Abstract, Arc, Aurora, BOB, Berachain, Bitlayer, Blast, CORE, Celo, Data Network, Fantom, Flare, Fraxtal, Harmony, Hemi, Ink, Kaia, Katana, Linea, Mantle, MegaETH, Merlin, Mode, Monad, Plasma, Plume Mainnet, Polygon zkEVM, Scroll, Soneium, Sonic, Sophon, Stable, Swellchain, Taiko, Unichain, X Layer, Zircuit, zkLink Nova"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Abstract",
-            "Arc",
-            "Aurora",
-            "BOB",
-            "Berachain",
-            "Bitlayer",
-            "Blast",
-            "CORE",
-            "Celo",
-            "Data Network",
-            "Fantom",
-            "Flare",
-            "Fraxtal",
-            "Harmony",
-            "Hemi",
-            "Ink",
-            "Kaia",
-            "Katana",
-            "Linea",
-            "Mantle",
-            "MegaETH",
-            "Merlin",
-            "Mode",
-            "Monad",
-            "Plasma",
-            "Plume Mainnet",
-            "Polygon zkEVM",
-            "Scroll",
-            "Soneium",
-            "Sonic",
-            "Sophon",
-            "Stable",
-            "Swellchain",
-            "Taiko",
-            "Unichain",
-            "X Layer",
-            "Zircuit",
-            "zkLink Nova"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "4867"
-      },
-      "research_score": {
-        "coverage_pct": 0,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "momentum",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 0.0
-      },
-      "rolling": {
-        "total24h": 0.0,
-        "total30d": 133690.0,
-        "total7d": 133690.0
+        "total24h": 4885.0,
+        "total30d": 335823.0,
+        "total7d": 121625.0
       },
       "tier": "watch"
     },
@@ -3770,18 +2979,18 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 22.0,
-      "current_7d_usd": 281935.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 6911.0,
+      "current_7d_usd": 285126.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "4882",
       "name": "Usual USD0",
       "notification_eligible": false,
-      "previous_7d_usd": 43950.16,
-      "prior_closed_daily_usd": 20.0,
+      "previous_7d_usd": 47670.0,
+      "prior_closed_daily_usd": 22.0,
       "reasons": [
-        "weekly_momentum",
-        "rolling_watch"
+        "daily_threshold",
+        "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
@@ -3827,84 +3036,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 6911.0,
-        "total30d": 372943.4,
-        "total7d": 281935.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Base",
-        "OP Mainnet",
-        "Ethereum",
-        "Polygon",
-        "Arbitrum"
-      ],
-      "closed_daily_usd": null,
-      "current_7d_usd": null,
-      "day": "2026-12-09",
-      "flags": [
-        "incomplete_history",
-        "no_prior_coverage"
-      ],
-      "id": "5202",
-      "name": "Infinite Trading Protocol",
-      "notification_eligible": false,
-      "previous_7d_usd": null,
-      "prior_closed_daily_usd": null,
-      "reasons": [
-        "new_listing_unconfirmed"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "momentum",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 0.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "5202"
-      },
-      "research_score": {
-        "coverage_pct": 0,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "momentum",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 0.0
-      },
-      "rolling": {
-        "total24h": null,
-        "total30d": null,
-        "total7d": null
+        "total24h": 189.0,
+        "total30d": 379854.4,
+        "total7d": 285126.0
       },
       "tier": "watch"
     },
@@ -3913,22 +3047,22 @@
         "Ethereum",
         "Sonic"
       ],
-      "closed_daily_usd": 78.0,
-      "current_7d_usd": 5416.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 67.0,
+      "current_7d_usd": 3985.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "5280",
       "name": "Origin ARM",
       "notification_eligible": false,
-      "previous_7d_usd": 1271.48,
-      "prior_closed_daily_usd": 19.0,
+      "previous_7d_usd": 2760.0,
+      "prior_closed_daily_usd": 78.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 88.88,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -3939,7 +3073,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 8.88
         },
         "details": {},
         "errors": {
@@ -3957,7 +3091,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 88.88,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -3968,80 +3102,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 8.88
       },
       "rolling": {
-        "total24h": 78.0,
-        "total30d": 9953.130000000001,
-        "total7d": 5416.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Sui"
-      ],
-      "closed_daily_usd": 44.0,
-      "current_7d_usd": 3187.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "5296",
-      "name": "DeepBook V3",
-      "notification_eligible": false,
-      "previous_7d_usd": 1312.0,
-      "prior_closed_daily_usd": null,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 20.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Sui"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Sui"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "5296"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 20.0
-      },
-      "rolling": {
-        "total24h": 44.0,
-        "total30d": 8535.0,
-        "total7d": 3187.0
+        "total24h": 67.0,
+        "total30d": 9818.130000000001,
+        "total7d": 3985.0
       },
       "tier": "watch"
     },
@@ -4049,24 +3115,23 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 3243925.0,
-      "current_7d_usd": 32764740.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 2306357.0,
+      "current_7d_usd": 26123550.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "5507",
       "name": "Hyperliquid Perps",
       "notification_eligible": false,
-      "previous_7d_usd": 15719877.0,
-      "prior_closed_daily_usd": 2134591.0,
+      "previous_7d_usd": 22872385.0,
+      "prior_closed_daily_usd": 3243925.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 82.84,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4077,7 +3142,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 2.84
         },
         "details": {},
         "errors": {
@@ -4095,7 +3160,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 82.84,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4106,12 +3171,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 2.84
       },
       "rolling": {
-        "total24h": 3243925.0,
-        "total30d": 97138529.0,
-        "total7d": 32764740.0
+        "total24h": 2306357.0,
+        "total30d": 96424376.0,
+        "total7d": 26123550.0
       },
       "tier": "very_strong"
     },
@@ -4119,22 +3184,22 @@
       "chains": [
         "Sonic"
       ],
-      "closed_daily_usd": 816.0,
-      "current_7d_usd": 10038.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 718.0,
+      "current_7d_usd": 8760.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "5570",
       "name": "Shadow Exchange CLMM",
       "notification_eligible": false,
-      "previous_7d_usd": 4231.0,
-      "prior_closed_daily_usd": 552.0,
+      "previous_7d_usd": 5686.0,
+      "prior_closed_daily_usd": 816.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 90.81,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4145,7 +3210,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 10.81
         },
         "details": {},
         "errors": {
@@ -4163,7 +3228,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 90.81,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4174,12 +3239,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 10.81
       },
       "rolling": {
-        "total24h": 774.0,
-        "total30d": 31066.0,
-        "total7d": 10038.0
+        "total24h": 690.0,
+        "total30d": 31038.0,
+        "total7d": 8760.0
       },
       "tier": "watch"
     },
@@ -4207,15 +3272,15 @@
         "Arc",
         "Elysium"
       ],
-      "closed_daily_usd": 28165.0,
-      "current_7d_usd": 375014.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 21269.0,
+      "current_7d_usd": 311885.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "5690",
       "name": "Uniswap V4",
       "notification_eligible": false,
-      "previous_7d_usd": 128817.0,
-      "prior_closed_daily_usd": 21263.0,
+      "previous_7d_usd": 199741.0,
+      "prior_closed_daily_usd": 28165.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -4224,7 +3289,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 91.23,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4235,7 +3300,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 11.23
         },
         "details": {},
         "errors": {
@@ -4266,7 +3331,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 91.23,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4277,105 +3342,36 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 11.23
       },
       "rolling": {
-        "total24h": 29654.0,
-        "total30d": 1095391.0,
-        "total7d": 375014.0
+        "total24h": 16212.0,
+        "total30d": 1069852.0,
+        "total7d": 311885.0
       },
       "tier": "strong"
     },
     {
       "chains": [
-        "Berachain"
-      ],
-      "closed_daily_usd": 196.0,
-      "current_7d_usd": 2403.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "5744",
-      "name": "Kodiak V3",
-      "notification_eligible": false,
-      "previous_7d_usd": 1170.84,
-      "prior_closed_daily_usd": 139.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 20.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Berachain"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Berachain"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "5744"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 20.0
-      },
-      "rolling": {
-        "total24h": 456.0,
-        "total30d": 8030.84,
-        "total7d": 2403.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 72123.0,
-      "current_7d_usd": 937850.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 41063.0,
+      "current_7d_usd": 722273.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "5761",
       "name": "Hyperliquid Spot Orderbook",
       "notification_eligible": false,
-      "previous_7d_usd": 401050.0,
-      "prior_closed_daily_usd": 31606.0,
+      "previous_7d_usd": 621454.0,
+      "prior_closed_daily_usd": 72123.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 83.24,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4386,7 +3382,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 3.24
         },
         "details": {},
         "errors": {
@@ -4404,7 +3400,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 83.24,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4415,96 +3411,28 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 3.24
       },
       "rolling": {
-        "total24h": 72123.0,
-        "total30d": 2770117.0,
-        "total7d": 937850.0
+        "total24h": 41063.0,
+        "total30d": 2655438.0,
+        "total7d": 722273.0
       },
       "tier": "very_strong"
     },
     {
       "chains": [
-        "Hyperliquid L1"
-      ],
-      "closed_daily_usd": 539.0,
-      "current_7d_usd": 7003.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "5837",
-      "name": "HyperSwap V3",
-      "notification_eligible": false,
-      "previous_7d_usd": 3544.0,
-      "prior_closed_daily_usd": 421.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 99.52,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 19.52
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Hyperliquid L1"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "5837"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 99.52,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 19.52
-      },
-      "rolling": {
-        "total24h": 539.0,
-        "total30d": 21288.0,
-        "total7d": 7003.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
         "Hedera"
       ],
-      "closed_daily_usd": 283.0,
-      "current_7d_usd": 3932.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 180.0,
+      "current_7d_usd": 3369.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "5966",
       "name": "SaucerSwap V2",
       "notification_eligible": false,
-      "previous_7d_usd": 1050.69,
-      "prior_closed_daily_usd": 187.0,
+      "previous_7d_usd": 1673.69,
+      "prior_closed_daily_usd": 283.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -4554,9 +3482,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 281.0,
-        "total30d": 7417.92,
-        "total7d": 3932.0
+        "total24h": 164.0,
+        "total30d": 7436.92,
+        "total7d": 3369.0
       },
       "tier": "watch"
     },
@@ -4567,22 +3495,22 @@
         "Arc",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 3302.0,
-      "current_7d_usd": 37742.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 3379.0,
+      "current_7d_usd": 37651.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6133",
       "name": "PancakeSwap Infinity",
       "notification_eligible": false,
-      "previous_7d_usd": 18332.0,
-      "prior_closed_daily_usd": 3572.0,
+      "previous_7d_usd": 20095.0,
+      "prior_closed_daily_usd": 3302.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 97.47,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4593,7 +3521,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 17.47
         },
         "details": {},
         "errors": {
@@ -4612,7 +3540,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 97.47,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4623,12 +3551,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 17.47
       },
       "rolling": {
-        "total24h": 3615.0,
-        "total30d": 98912.0,
-        "total7d": 37742.0
+        "total24h": 3662.0,
+        "total30d": 99300.0,
+        "total7d": 37651.0
       },
       "tier": "watch"
     },
@@ -4637,22 +3565,22 @@
         "Cardano",
         "Off Chain"
       ],
-      "closed_daily_usd": 1243.0,
-      "current_7d_usd": 14414.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 686.0,
+      "current_7d_usd": 12583.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6173",
       "name": "Strike Finance Perpetuals",
       "notification_eligible": false,
-      "previous_7d_usd": 8723.0,
-      "prior_closed_daily_usd": 796.0,
+      "previous_7d_usd": 9768.0,
+      "prior_closed_daily_usd": 1243.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 93.05,
+          "maximum_possible": 85.76,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4663,7 +3591,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 13.05
+          "score": 5.76
         },
         "details": {},
         "errors": {
@@ -4682,7 +3610,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 93.05,
+        "maximum_possible": 85.76,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4693,78 +3621,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 13.05
+        "score": 5.76
       },
       "rolling": {
-        "total24h": 1243.0,
-        "total30d": 51949.0,
-        "total7d": 14414.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "BSC"
-      ],
-      "closed_daily_usd": 1029.0,
-      "current_7d_usd": 17275.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "6179",
-      "name": "THENA INTEGRAL",
-      "notification_eligible": false,
-      "previous_7d_usd": 10025.0,
-      "prior_closed_daily_usd": 856.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 94.46,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 14.46
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "6179"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 94.46,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 14.46
-      },
-      "rolling": {
-        "total24h": 1029.0,
-        "total30d": 50906.0,
-        "total7d": 17275.0
+        "total24h": 686.0,
+        "total30d": 50975.0,
+        "total7d": 12583.0
       },
       "tier": "watch"
     },
@@ -4772,15 +3634,15 @@
       "chains": [
         "Near"
       ],
-      "closed_daily_usd": 51304.0,
-      "current_7d_usd": 910755.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 56018.0,
+      "current_7d_usd": 727138.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6225",
       "name": "NEAR Intents",
       "notification_eligible": false,
-      "previous_7d_usd": 310783.0,
-      "prior_closed_daily_usd": 52201.0,
+      "previous_7d_usd": 516324.0,
+      "prior_closed_daily_usd": 51304.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -4789,7 +3651,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 88.17,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -4800,7 +3662,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 8.17
         },
         "details": {},
         "errors": {
@@ -4818,7 +3680,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 88.17,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -4829,12 +3691,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 8.17
       },
       "rolling": {
-        "total24h": 51304.0,
-        "total30d": 2135926.0,
-        "total7d": 910755.0
+        "total24h": 56018.0,
+        "total30d": 2134111.0,
+        "total7d": 727138.0
       },
       "tier": "very_strong"
     },
@@ -4842,15 +3704,15 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 14995.0,
-      "current_7d_usd": 184579.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 16840.0,
+      "current_7d_usd": 137078.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6282",
       "name": "BONK.fun Launchpad",
       "notification_eligible": false,
-      "previous_7d_usd": 221778.0,
-      "prior_closed_daily_usd": 24304.0,
+      "previous_7d_usd": 270679.0,
+      "prior_closed_daily_usd": 14995.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -4899,27 +3761,28 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 16614.0,
-        "total30d": 784434.0,
-        "total7d": 184579.0
+        "total24h": 19172.0,
+        "total30d": 751035.0,
+        "total7d": 137078.0
       },
-      "tier": "watch"
+      "tier": "strong"
     },
     {
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 5979.0,
-      "current_7d_usd": 38893.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 5470.0,
+      "current_7d_usd": 39745.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6359",
       "name": "SSV Network",
       "notification_eligible": false,
-      "previous_7d_usd": 41147.0,
-      "prior_closed_daily_usd": 5023.0,
+      "previous_7d_usd": 39236.0,
+      "prior_closed_daily_usd": 5979.0,
       "reasons": [
-        "daily_threshold"
+        "daily_threshold",
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
@@ -4965,9 +3828,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 3280.0,
-        "total30d": 194176.0,
-        "total7d": 38893.0
+        "total24h": 6245.0,
+        "total30d": 191516.0,
+        "total7d": 39745.0
       },
       "tier": "watch"
     },
@@ -4986,14 +3849,14 @@
         "Citrea",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 4780.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 228.0,
+      "current_7d_usd": 4947.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6402",
       "name": "BIM Yield",
       "notification_eligible": false,
-      "previous_7d_usd": 679.0,
+      "previous_7d_usd": 740.0,
       "prior_closed_daily_usd": 0.0,
       "reasons": [
         "weekly_momentum"
@@ -5050,142 +3913,8 @@
       },
       "rolling": {
         "total24h": 228.0,
-        "total30d": 6201.0,
-        "total7d": 4780.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Avalanche"
-      ],
-      "closed_daily_usd": 853.0,
-      "current_7d_usd": 9068.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "6431",
-      "name": "Blackhole CLMM",
-      "notification_eligible": false,
-      "previous_7d_usd": 6077.0,
-      "prior_closed_daily_usd": 766.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 89.84,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 9.84
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "6431"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 89.84,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 9.84
-      },
-      "rolling": {
-        "total24h": 932.0,
-        "total30d": 43262.0,
-        "total7d": 9068.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Ethereum",
-        "Base",
-        "Solana"
-      ],
-      "closed_daily_usd": 4975.0,
-      "current_7d_usd": 39261.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "6515",
-      "name": "Tree News",
-      "notification_eligible": false,
-      "previous_7d_usd": 20373.0,
-      "prior_closed_daily_usd": 0.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 98.54,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 18.54
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "6515"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 98.54,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 18.54
-      },
-      "rolling": {
-        "total24h": 4975.0,
-        "total30d": 132429.0,
-        "total7d": 39261.0
+        "total30d": 6429.0,
+        "total7d": 4947.0
       },
       "tier": "watch"
     },
@@ -5193,15 +3922,15 @@
       "chains": [
         "BSC"
       ],
-      "closed_daily_usd": 9746.0,
-      "current_7d_usd": 69027.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 6861.0,
+      "current_7d_usd": 61995.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6643",
       "name": "PancakeSwap Prediction",
       "notification_eligible": false,
-      "previous_7d_usd": 59192.0,
-      "prior_closed_daily_usd": 10292.0,
+      "previous_7d_usd": 66651.0,
+      "prior_closed_daily_usd": 9746.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -5209,7 +3938,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 83.32,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -5220,7 +3949,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 3.32
+          "score": 0.0
         },
         "details": {},
         "errors": {
@@ -5236,7 +3965,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 83.32,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -5247,12 +3976,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 3.32
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 8200.0,
-        "total30d": 279798.0,
-        "total7d": 69027.0
+        "total24h": 7238.0,
+        "total30d": 272194.0,
+        "total7d": 61995.0
       },
       "tier": "watch"
     },
@@ -5263,15 +3992,15 @@
         "Robinhood Chain",
         "Arbitrum"
       ],
-      "closed_daily_usd": 1444.0,
-      "current_7d_usd": 18225.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 2423.0,
+      "current_7d_usd": 20648.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6675",
       "name": "Collector Crypt",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
+      "prior_closed_daily_usd": 1444.0,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -5323,9 +4052,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 2302.0,
-        "total30d": 137927.0,
-        "total7d": 18225.0
+        "total24h": 1548.0,
+        "total30d": 137553.0,
+        "total7d": 20648.0
       },
       "tier": "watch"
     },
@@ -5334,15 +4063,15 @@
         "BSC",
         "Aster"
       ],
-      "closed_daily_usd": 144377.0,
-      "current_7d_usd": 866388.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 172013.0,
+      "current_7d_usd": 980115.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6735",
       "name": "Aster Spot",
       "notification_eligible": false,
-      "previous_7d_usd": 664866.0,
-      "prior_closed_daily_usd": 188117.0,
+      "previous_7d_usd": 589551.0,
+      "prior_closed_daily_usd": 144377.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -5351,7 +4080,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 86.06,
+          "maximum_possible": 93.25,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -5362,7 +4091,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 6.06
+          "score": 13.25
         },
         "details": {},
         "errors": {
@@ -5380,7 +4109,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 86.06,
+        "maximum_possible": 93.25,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -5391,12 +4120,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 6.06
+        "score": 13.25
       },
       "rolling": {
-        "total24h": 153180.0,
-        "total30d": 3251396.0,
-        "total7d": 866388.0
+        "total24h": 177613.0,
+        "total30d": 3326514.0,
+        "total7d": 980115.0
       },
       "tier": "very_strong"
     },
@@ -5404,15 +4133,15 @@
       "chains": [
         "zkLighter"
       ],
-      "closed_daily_usd": 113246.0,
-      "current_7d_usd": 3568495.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 113226.0,
+      "current_7d_usd": 3423876.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6751",
       "name": "Lighter Perps",
       "notification_eligible": false,
-      "previous_7d_usd": 673727.0,
-      "prior_closed_daily_usd": 342562.0,
+      "previous_7d_usd": 834276.0,
+      "prior_closed_daily_usd": 113246.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -5464,9 +4193,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 113246.0,
-        "total30d": 6430315.0,
-        "total7d": 3568495.0
+        "total24h": 113226.0,
+        "total30d": 6393492.0,
+        "total7d": 3423876.0
       },
       "tier": "very_strong"
     },
@@ -5474,15 +4203,15 @@
       "chains": [
         "Avalanche"
       ],
-      "closed_daily_usd": 15556.0,
-      "current_7d_usd": 194038.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 13494.0,
+      "current_7d_usd": 164794.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6854",
       "name": "Pharaoh V3",
       "notification_eligible": false,
-      "previous_7d_usd": 78364.0,
-      "prior_closed_daily_usd": 14109.0,
+      "previous_7d_usd": 110550.0,
+      "prior_closed_daily_usd": 15556.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -5491,7 +4220,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 89.81,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -5502,7 +4231,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 9.81
         },
         "details": {},
         "errors": {
@@ -5518,7 +4247,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 89.81,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -5529,80 +4258,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 9.81
       },
       "rolling": {
-        "total24h": 16292.0,
-        "total30d": 637710.0,
-        "total7d": 194038.0
-      },
-      "tier": "strong"
-    },
-    {
-      "chains": [
-        "Hyperliquid L1"
-      ],
-      "closed_daily_usd": 246.0,
-      "current_7d_usd": 3130.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "6889",
-      "name": "Hybra V4",
-      "notification_eligible": false,
-      "previous_7d_usd": 1974.0,
-      "prior_closed_daily_usd": 188.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 91.71,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 11.71
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Hyperliquid L1"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "6889"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 91.71,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 11.71
-      },
-      "rolling": {
-        "total24h": 212.0,
-        "total30d": 12001.0,
-        "total7d": 3130.0
+        "total24h": 12996.0,
+        "total30d": 615977.0,
+        "total7d": 164794.0
       },
       "tier": "watch"
     },
@@ -5610,15 +4271,15 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 77433.0,
-      "current_7d_usd": 502459.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 73610.0,
+      "current_7d_usd": 509314.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6893",
       "name": "ORE Protocol",
       "notification_eligible": false,
-      "previous_7d_usd": 599264.0,
-      "prior_closed_daily_usd": 74247.0,
+      "previous_7d_usd": 575329.0,
+      "prior_closed_daily_usd": 77433.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -5667,9 +4328,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 77433.0,
-        "total30d": 2551726.0,
-        "total7d": 502459.0
+        "total24h": 73610.0,
+        "total30d": 2523572.0,
+        "total7d": 509314.0
       },
       "tier": "very_strong"
     },
@@ -5711,24 +4372,22 @@
         "Robinhood Chain",
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 9366.0,
-      "current_7d_usd": 134256.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 3689.0,
+      "current_7d_usd": 98734.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "6941",
       "name": "THORSwap",
       "notification_eligible": false,
-      "previous_7d_usd": 42925.0,
-      "prior_closed_daily_usd": 16055.0,
+      "previous_7d_usd": 78014.0,
+      "prior_closed_daily_usd": 9366.0,
       "reasons": [
-        "daily_threshold",
-        "weekly_momentum",
-        "rolling_watch"
+        "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 85.31,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -5739,7 +4398,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 5.31
         },
         "details": {},
         "errors": {
@@ -5783,7 +4442,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 85.31,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -5794,12 +4453,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 5.31
       },
       "rolling": {
-        "total24h": 9366.0,
-        "total30d": 363848.0,
-        "total7d": 134256.0
+        "total24h": 3689.0,
+        "total30d": 359989.0,
+        "total7d": 98734.0
       },
       "tier": "watch"
     },
@@ -5807,15 +4466,15 @@
       "chains": [
         "Monad"
       ],
-      "closed_daily_usd": 1401.0,
-      "current_7d_usd": 5883.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 379.0,
+      "current_7d_usd": 6050.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7005",
       "name": "Neverland",
       "notification_eligible": false,
-      "previous_7d_usd": 2845.73,
-      "prior_closed_daily_usd": 620.0,
+      "previous_7d_usd": 3022.0,
+      "prior_closed_daily_usd": 1401.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -5865,9 +4524,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 1268.0,
-        "total30d": 21902.73,
-        "total7d": 5883.0
+        "total24h": 389.0,
+        "total30d": 21039.73,
+        "total7d": 6050.0
       },
       "tier": "watch"
     },
@@ -5875,15 +4534,15 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 20595.0,
-      "current_7d_usd": 266892.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 15375.0,
+      "current_7d_usd": 207099.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7209",
       "name": "nest CL",
       "notification_eligible": false,
-      "previous_7d_usd": 275778.0,
-      "prior_closed_daily_usd": 13529.0,
+      "previous_7d_usd": 317575.0,
+      "prior_closed_daily_usd": 20595.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -5934,9 +4593,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 20595.0,
-        "total30d": 933520.0,
-        "total7d": 266892.0
+        "total24h": 15375.0,
+        "total30d": 921626.0,
+        "total7d": 207099.0
       },
       "tier": "strong"
     },
@@ -5944,15 +4603,15 @@
       "chains": [
         "TON"
       ],
-      "closed_daily_usd": 168.0,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 581.0,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [],
       "id": "7224",
       "name": "GroypFi",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 43.0,
+      "prior_closed_daily_usd": 168.0,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -6004,7 +4663,7 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 168.0,
+        "total24h": 0.0,
         "total30d": 581.0,
         "total7d": 581.0
       },
@@ -6014,15 +4673,15 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 42606.0,
-      "current_7d_usd": 617477.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 62115.0,
+      "current_7d_usd": 617839.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7297",
       "name": "GMX Solana",
       "notification_eligible": false,
-      "previous_7d_usd": 327620.0,
-      "prior_closed_daily_usd": 22100.0,
+      "previous_7d_usd": 368228.0,
+      "prior_closed_daily_usd": 42606.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -6031,7 +4690,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 97.69,
+          "maximum_possible": 93.56,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -6042,7 +4701,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 17.69
+          "score": 13.56
         },
         "details": {},
         "errors": {
@@ -6058,7 +4717,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 97.69,
+        "maximum_possible": 93.56,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -6069,12 +4728,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 17.69
+        "score": 13.56
       },
       "rolling": {
-        "total24h": 42606.0,
-        "total30d": 1974085.0,
-        "total7d": 617477.0
+        "total24h": 62115.0,
+        "total30d": 1970404.0,
+        "total7d": 617839.0
       },
       "tier": "very_strong"
     },
@@ -6082,15 +4741,15 @@
       "chains": [
         "Flare"
       ],
-      "closed_daily_usd": 243.0,
-      "current_7d_usd": 4400.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 122.0,
+      "current_7d_usd": 3903.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7360",
       "name": "SparkDEX V4",
       "notification_eligible": false,
-      "previous_7d_usd": 1240.0,
-      "prior_closed_daily_usd": 119.0,
+      "previous_7d_usd": 1665.0,
+      "prior_closed_daily_usd": 243.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -6140,9 +4799,80 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 243.0,
-        "total30d": 13149.0,
-        "total7d": 4400.0
+        "total24h": 122.0,
+        "total30d": 12736.0,
+        "total7d": 3903.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-10",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "7646",
+      "name": "Saturn",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "7646"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.0,
+        "total7d": 0.0
       },
       "tier": "watch"
     },
@@ -6150,22 +4880,22 @@
       "chains": [
         "THORChain"
       ],
-      "closed_daily_usd": 930.0,
-      "current_7d_usd": 19541.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 865.0,
+      "current_7d_usd": 18410.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7655",
       "name": "THORWallet",
       "notification_eligible": false,
-      "previous_7d_usd": 9923.0,
-      "prior_closed_daily_usd": 4896.0,
+      "previous_7d_usd": 9880.0,
+      "prior_closed_daily_usd": 930.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 99.39,
+          "maximum_possible": 97.27,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -6176,7 +4906,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 19.39
+          "score": 17.27
         },
         "details": {},
         "errors": {
@@ -6194,7 +4924,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 99.39,
+        "maximum_possible": 97.27,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -6205,12 +4935,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 19.39
+        "score": 17.27
       },
       "rolling": {
-        "total24h": 799.0,
-        "total30d": 115487.0,
-        "total7d": 19541.0
+        "total24h": 595.0,
+        "total30d": 115987.0,
+        "total7d": 18410.0
       },
       "tier": "watch"
     },
@@ -6222,22 +4952,22 @@
         "Base",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 762.0,
-      "current_7d_usd": 10806.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 711.0,
+      "current_7d_usd": 9501.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7882",
       "name": "Topaz CL",
       "notification_eligible": false,
-      "previous_7d_usd": 4583.0,
-      "prior_closed_daily_usd": 847.0,
+      "previous_7d_usd": 6043.0,
+      "prior_closed_daily_usd": 762.0,
       "reasons": [
         "weekly_momentum"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 91.44,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -6248,7 +4978,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 11.44
         },
         "details": {},
         "errors": {
@@ -6267,7 +4997,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 91.44,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -6278,12 +5008,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 11.44
       },
       "rolling": {
-        "total24h": 867.0,
-        "total30d": 34603.0,
-        "total7d": 10806.0
+        "total24h": 558.0,
+        "total30d": 33229.0,
+        "total7d": 9501.0
       },
       "tier": "watch"
     },
@@ -6291,15 +5021,15 @@
       "chains": [
         "Base"
       ],
-      "closed_daily_usd": 56994.0,
-      "current_7d_usd": 782058.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 53626.0,
+      "current_7d_usd": 808872.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7891",
       "name": "Venice",
       "notification_eligible": false,
-      "previous_7d_usd": 190627.0,
-      "prior_closed_daily_usd": 46841.0,
+      "previous_7d_usd": 193057.0,
+      "prior_closed_daily_usd": 56994.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -6349,9 +5079,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 53754.0,
-        "total30d": 1356812.0,
-        "total7d": 782058.0
+        "total24h": 53893.0,
+        "total30d": 1387922.0,
+        "total7d": 808872.0
       },
       "tier": "very_strong"
     },
@@ -6359,15 +5089,15 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 44981.0,
-      "current_7d_usd": 191862.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 28330.0,
+      "current_7d_usd": 196460.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "7966",
       "name": "Render Network BME",
       "notification_eligible": false,
-      "previous_7d_usd": 43182.0,
-      "prior_closed_daily_usd": 6504.0,
+      "previous_7d_usd": 63177.0,
+      "prior_closed_daily_usd": 44981.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -6417,25 +5147,25 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 55316.0,
-        "total30d": 381001.0,
-        "total7d": 191862.0
+        "total24h": 31336.0,
+        "total30d": 405019.0,
+        "total7d": 196460.0
       },
-      "tier": "very_strong"
+      "tier": "strong"
     },
     {
       "chains": [
         "Avalanche"
       ],
-      "closed_daily_usd": 2753.0,
-      "current_7d_usd": 51398.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 2980.0,
+      "current_7d_usd": 48146.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "8022",
       "name": "Pharaoh DLMM",
       "notification_eligible": false,
-      "previous_7d_usd": 14839.0,
-      "prior_closed_daily_usd": 2513.0,
+      "previous_7d_usd": 19084.0,
+      "prior_closed_daily_usd": 2753.0,
       "reasons": [
         "weekly_momentum"
       ],
@@ -6483,9 +5213,9 @@
         "score": 20.0
       },
       "rolling": {
-        "total24h": 2974.0,
-        "total30d": 129909.0,
-        "total7d": 51398.0
+        "total24h": 2966.0,
+        "total30d": 126026.0,
+        "total7d": 48146.0
       },
       "tier": "watch"
     },
@@ -6493,15 +5223,15 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 0.8,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 3.3,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [],
       "id": "8044",
       "name": "Sendfun DEX",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
+      "prior_closed_daily_usd": 0.8,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -6551,7 +5281,7 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 0.8,
+        "total24h": 0.0,
         "total30d": 1237.97,
         "total7d": 3.3
       },
@@ -6565,15 +5295,15 @@
         "Robinhood Chain",
         "Elysium"
       ],
-      "closed_daily_usd": 8384.0,
-      "current_7d_usd": 59322.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 7575.0,
+      "current_7d_usd": 51432.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "8058",
       "name": "Ramses CL V2",
       "notification_eligible": false,
-      "previous_7d_usd": 68767.0,
-      "prior_closed_daily_usd": 4358.0,
+      "previous_7d_usd": 76349.0,
+      "prior_closed_daily_usd": 8384.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -6626,81 +5356,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 8290.0,
-        "total30d": 261378.0,
-        "total7d": 59322.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Robinhood Chain"
-      ],
-      "closed_daily_usd": null,
-      "current_7d_usd": null,
-      "day": "2026-12-09",
-      "flags": [
-        "incomplete_history"
-      ],
-      "id": "8237",
-      "name": "Pons V1",
-      "notification_eligible": false,
-      "previous_7d_usd": null,
-      "prior_closed_daily_usd": null,
-      "reasons": [
-        "rolling_watch"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "momentum",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 0.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Robinhood Chain"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Robinhood Chain"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "8237"
-      },
-      "research_score": {
-        "coverage_pct": 0,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "momentum",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 0.0
-      },
-      "rolling": {
-        "total24h": 12399.0,
-        "total30d": 388119.0,
-        "total7d": 73733.0
+        "total24h": 6909.0,
+        "total30d": 257917.0,
+        "total7d": 51432.0
       },
       "tier": "watch"
     },
@@ -6708,15 +5366,15 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 3.16,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 9.73,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [],
       "id": "8292",
       "name": "Fake World Assets V1",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
+      "prior_closed_daily_usd": 3.16,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -6778,7 +5436,7 @@
       ],
       "closed_daily_usd": null,
       "current_7d_usd": null,
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "flags": [
         "incomplete_history"
       ],
@@ -6837,78 +5495,8 @@
       },
       "rolling": {
         "total24h": 14990.0,
-        "total30d": 706268.0,
-        "total7d": 266791.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Ethereum"
-      ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 0.0,
-      "day": "2026-12-09",
-      "flags": [
-        "no_prior_coverage"
-      ],
-      "id": "8590",
-      "name": "Mt Pelerin",
-      "notification_eligible": false,
-      "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": null,
-      "reasons": [
-        "new_listing_unconfirmed"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "momentum",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 0.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "8590"
-      },
-      "research_score": {
-        "coverage_pct": 0,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "momentum",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 0.0
-      },
-      "rolling": {
-        "total24h": 0.0,
-        "total30d": 0.0,
-        "total7d": 0.0
+        "total30d": 685032.0,
+        "total7d": 149401.0
       },
       "tier": "watch"
     },
@@ -6923,24 +5511,23 @@
         "Base",
         "Elysium"
       ],
-      "closed_daily_usd": 264718.0,
-      "current_7d_usd": 2185729.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 232865.0,
+      "current_7d_usd": 1934408.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "8691",
       "name": "Aero Slipstream",
       "notification_eligible": false,
-      "previous_7d_usd": 1704169.0,
-      "prior_closed_daily_usd": 198027.0,
+      "previous_7d_usd": 1933516.0,
+      "prior_closed_daily_usd": 264718.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 85.65,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -6951,7 +5538,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 5.65
+          "score": 0.0
         },
         "details": {},
         "errors": {
@@ -6972,7 +5559,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 85.65,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -6983,41 +5570,38 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 5.65
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 270477.0,
-        "total30d": 8364337.0,
-        "total7d": 2185729.0
+        "total24h": 238564.0,
+        "total30d": 8310655.0,
+        "total7d": 1934408.0
       },
       "tier": "very_strong"
     },
     {
       "chains": [
-        "Ethereum"
+        "Derive V3"
       ],
       "closed_daily_usd": 0.0,
-      "current_7d_usd": 0.0,
-      "day": "2026-12-09",
-      "flags": [
-        "no_prior_coverage"
-      ],
-      "id": "8764",
-      "name": "Hub Capital",
+      "current_7d_usd": 79480.0,
+      "day": "2026-12-10",
+      "flags": [],
+      "id": "8931",
+      "name": "Derive V3 Options",
       "notification_eligible": false,
-      "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": null,
+      "previous_7d_usd": 131112.0,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
-        "new_listing_unconfirmed"
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
-            "momentum",
             "evidence",
             "liquidity",
             "tokenomics"
@@ -7029,23 +5613,24 @@
         },
         "details": {},
         "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Derive V3"
         },
         "market_coverage": {
           "assessed_chain": null,
           "protocol_wide_verified": false,
-          "unsupported_chains": []
+          "unsupported_chains": [
+            "Derive V3"
+          ]
         },
         "notification_eligible": false,
-        "protocol_id": "8764"
+        "protocol_id": "8931"
       },
       "research_score": {
-        "coverage_pct": 0,
-        "maximum_possible": 100.0,
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
         "missing": [
           "mechanism",
           "valuation_yield",
-          "momentum",
           "evidence",
           "liquidity",
           "tokenomics"
@@ -7056,9 +5641,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 0.0,
-        "total30d": 0.0,
-        "total7d": 0.0
+        "total24h": 74723.0,
+        "total30d": 394953.0,
+        "total7d": 79480.0
       },
       "tier": "watch"
     },
@@ -7066,15 +5651,15 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 6041.0,
-      "current_7d_usd": 43186.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 7302.0,
+      "current_7d_usd": 44008.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "8941",
       "name": "Hyperliquid Outcomes",
       "notification_eligible": false,
-      "previous_7d_usd": 56689.0,
-      "prior_closed_daily_usd": 6209.0,
+      "previous_7d_usd": 54146.0,
+      "prior_closed_daily_usd": 6041.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -7125,9 +5710,9 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 6041.0,
-        "total30d": 218279.0,
-        "total7d": 43186.0
+        "total24h": 7302.0,
+        "total30d": 219992.0,
+        "total7d": 44008.0
       },
       "tier": "watch"
     },
@@ -7135,24 +5720,23 @@
       "chains": [
         "Off Chain"
       ],
-      "closed_daily_usd": 33407.0,
-      "current_7d_usd": 1801034.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 305405.0,
+      "current_7d_usd": 1811447.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "9065",
       "name": "Papertrade",
       "notification_eligible": false,
-      "previous_7d_usd": 1348447.0,
-      "prior_closed_daily_usd": 794775.0,
+      "previous_7d_usd": 1575162.0,
+      "prior_closed_daily_usd": 33407.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 86.71,
+          "maximum_possible": 83.0,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -7163,7 +5747,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 6.71
+          "score": 3.0
         },
         "details": {},
         "errors": {
@@ -7181,7 +5765,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 86.71,
+        "maximum_possible": 83.0,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -7192,14 +5776,82 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 6.71
+        "score": 3.0
       },
       "rolling": {
-        "total24h": 33370.0,
-        "total30d": 8782264.0,
-        "total7d": 1801034.0
+        "total24h": 464974.0,
+        "total30d": 8115468.0,
+        "total7d": 1811447.0
       },
-      "tier": "strong"
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 35229.0,
+      "day": "2026-12-10",
+      "flags": [],
+      "id": "9163",
+      "name": "PaperStrategy PSTR",
+      "notification_eligible": false,
+      "previous_7d_usd": 21186.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 93.26,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 13.26
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Hyperliquid L1"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "9163"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 93.26,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 13.26
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 159931.0,
+        "total7d": 35229.0
+      },
+      "tier": "watch"
     },
     {
       "chains": [
@@ -7212,15 +5864,15 @@
         "Base",
         "Elysium"
       ],
-      "closed_daily_usd": 11879.0,
-      "current_7d_usd": 137672.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 6643.0,
+      "current_7d_usd": 117393.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "9172",
       "name": "Aero Basic",
       "notification_eligible": false,
-      "previous_7d_usd": 61456.0,
-      "prior_closed_daily_usd": 8566.0,
+      "previous_7d_usd": 75708.0,
+      "prior_closed_daily_usd": 11879.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
@@ -7229,7 +5881,7 @@
       "research_evidence": {
         "assessment": {
           "coverage_pct": 20,
-          "maximum_possible": 100.0,
+          "maximum_possible": 91.01,
           "missing": [
             "mechanism",
             "valuation_yield",
@@ -7240,7 +5892,7 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 20.0
+          "score": 11.01
         },
         "details": {},
         "errors": {
@@ -7261,7 +5913,7 @@
       },
       "research_score": {
         "coverage_pct": 20,
-        "maximum_possible": 100.0,
+        "maximum_possible": 91.01,
         "missing": [
           "mechanism",
           "valuation_yield",
@@ -7272,81 +5924,12 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 20.0
+        "score": 11.01
       },
       "rolling": {
-        "total24h": 7874.0,
-        "total30d": 417883.0,
-        "total7d": 137672.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Robinhood Chain"
-      ],
-      "closed_daily_usd": 9241.0,
-      "current_7d_usd": 70422.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "9296",
-      "name": "The Standard Reserve",
-      "notification_eligible": false,
-      "previous_7d_usd": 61082.0,
-      "prior_closed_daily_usd": 3640.0,
-      "reasons": [
-        "daily_threshold",
-        "rolling_watch"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 83.06,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 3.06
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Robinhood Chain"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": [
-            "Robinhood Chain"
-          ]
-        },
-        "notification_eligible": false,
-        "protocol_id": "9296"
-      },
-      "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 83.06,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 3.06
-      },
-      "rolling": {
-        "total24h": 5536.0,
-        "total30d": 455235.0,
-        "total7d": 70422.0
+        "total24h": 8237.0,
+        "total30d": 411332.0,
+        "total7d": 117393.0
       },
       "tier": "watch"
     },
@@ -7354,15 +5937,15 @@
       "chains": [
         "Elysium"
       ],
-      "closed_daily_usd": 17137.0,
-      "current_7d_usd": 169069.0,
-      "day": "2026-12-09",
+      "closed_daily_usd": 9461.0,
+      "current_7d_usd": 133208.0,
+      "day": "2026-12-10",
       "flags": [],
       "id": "9388",
       "name": "Montra",
       "notification_eligible": false,
-      "previous_7d_usd": 559792.0,
-      "prior_closed_daily_usd": 21493.0,
+      "previous_7d_usd": 570348.0,
+      "prior_closed_daily_usd": 17137.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
@@ -7413,110 +5996,37 @@
         "score": 0.0
       },
       "rolling": {
-        "total24h": 13184.0,
-        "total30d": 860434.0,
-        "total7d": 169069.0
-      },
-      "tier": "strong"
-    },
-    {
-      "chains": [
-        "Solana"
-      ],
-      "closed_daily_usd": null,
-      "current_7d_usd": null,
-      "day": "2026-12-09",
-      "flags": [
-        "incomplete_history",
-        "no_prior_coverage"
-      ],
-      "id": "9463",
-      "name": "Nyraa",
-      "notification_eligible": false,
-      "previous_7d_usd": null,
-      "prior_closed_daily_usd": null,
-      "reasons": [
-        "new_listing_unconfirmed"
-      ],
-      "research_evidence": {
-        "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
-          "missing": [
-            "mechanism",
-            "valuation_yield",
-            "momentum",
-            "evidence",
-            "liquidity",
-            "tokenomics"
-          ],
-          "model": "preview_v1",
-          "notification_eligible": false,
-          "priority": "low_or_incomplete",
-          "score": 0.0
-        },
-        "details": {},
-        "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown"
-        },
-        "market_coverage": {
-          "assessed_chain": null,
-          "protocol_wide_verified": false,
-          "unsupported_chains": []
-        },
-        "notification_eligible": false,
-        "protocol_id": "9463"
-      },
-      "research_score": {
-        "coverage_pct": 0,
-        "maximum_possible": 100.0,
-        "missing": [
-          "mechanism",
-          "valuation_yield",
-          "momentum",
-          "evidence",
-          "liquidity",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 0.0
-      },
-      "rolling": {
-        "total24h": 0.0,
-        "total30d": 0.0,
-        "total7d": 0.0
+        "total24h": 8300.0,
+        "total30d": 832129.0,
+        "total7d": 133208.0
       },
       "tier": "watch"
     },
     {
       "chains": [
+        "Base",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": null,
-      "day": "2026-12-09",
-      "flags": [
-        "incomplete_history",
-        "no_prior_coverage"
-      ],
-      "id": "9614",
-      "name": "FOBO",
+      "closed_daily_usd": 8616.0,
+      "current_7d_usd": 23243.0,
+      "day": "2026-12-10",
+      "flags": [],
+      "id": "9425",
+      "name": "wstO Vault",
       "notification_eligible": false,
-      "previous_7d_usd": null,
-      "prior_closed_daily_usd": null,
+      "previous_7d_usd": 24291.0,
+      "prior_closed_daily_usd": 2566.0,
       "reasons": [
-        "new_listing_unconfirmed"
+        "daily_threshold",
+        "rolling_watch"
       ],
       "research_evidence": {
         "assessment": {
-          "coverage_pct": 0,
-          "maximum_possible": 100.0,
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
           "missing": [
             "mechanism",
             "valuation_yield",
-            "momentum",
             "evidence",
             "liquidity",
             "tokenomics"
@@ -7538,7 +6048,79 @@
           ]
         },
         "notification_eligible": false,
-        "protocol_id": "9614"
+        "protocol_id": "9425"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 9050.0,
+        "total30d": 53998.59,
+        "total7d": 23243.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Starknet"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": null,
+      "day": "2026-12-10",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "9619",
+      "name": "Qubyt Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Starknet"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Starknet"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "9619"
       },
       "research_score": {
         "coverage_pct": 0,
@@ -7565,27 +6147,31 @@
     },
     {
       "chains": [
-        "XRPL"
+        "Starknet"
       ],
-      "closed_daily_usd": 771.0,
-      "current_7d_usd": 6936.0,
-      "day": "2026-12-09",
-      "flags": [],
-      "id": "chain#xrpl",
-      "name": "XRPL",
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-10",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "9620",
+      "name": "Qubyt Pools",
       "notification_eligible": false,
-      "previous_7d_usd": 5385.0,
-      "prior_closed_daily_usd": 646.0,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
       "reasons": [
-        "weekly_momentum"
+        "new_listing_unconfirmed"
       ],
       "research_evidence": {
         "assessment": {
-          "coverage_pct": 20,
-          "maximum_possible": 85.76,
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
           "missing": [
             "mechanism",
             "valuation_yield",
+            "momentum",
             "evidence",
             "liquidity",
             "tokenomics"
@@ -7593,28 +6179,29 @@
           "model": "preview_v1",
           "notification_eligible": false,
           "priority": "low_or_incomplete",
-          "score": 5.76
+          "score": 0.0
         },
         "details": {},
         "errors": {
-          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: XRPL"
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Starknet"
         },
         "market_coverage": {
           "assessed_chain": null,
           "protocol_wide_verified": false,
           "unsupported_chains": [
-            "XRPL"
+            "Starknet"
           ]
         },
         "notification_eligible": false,
-        "protocol_id": "chain#xrpl"
+        "protocol_id": "9620"
       },
       "research_score": {
-        "coverage_pct": 20,
-        "maximum_possible": 85.76,
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
         "missing": [
           "mechanism",
           "valuation_yield",
+          "momentum",
           "evidence",
           "liquidity",
           "tokenomics"
@@ -7622,27 +6209,173 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 5.76
+        "score": 0.0
       },
       "rolling": {
-        "total24h": 588.0,
-        "total30d": 36545.0,
-        "total7d": 6936.0
+        "total24h": 15.82,
+        "total30d": 35.87,
+        "total7d": 35.87
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Starknet"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": null,
+      "day": "2026-12-10",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "9622",
+      "name": "STARKPad Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Starknet"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Starknet"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "9622"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.0,
+        "total7d": 0.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Starknet"
+      ],
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-10",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "9623",
+      "name": "STARKPad Pools",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Starknet"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Starknet"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "9623"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.0,
+        "total7d": 0.0
       },
       "tier": "watch"
     }
   ],
   "coverage": {
-    "complete_14d_protocols": 994,
-    "daily_window_end": "2026-12-09",
-    "daily_window_start": "2026-11-10",
-    "incomplete_14d_protocols": 359,
-    "metadata_protocols": 1411,
-    "product_protocols": 1353,
+    "complete_14d_protocols": 980,
+    "daily_window_end": "2026-12-10",
+    "daily_window_start": "2026-11-11",
+    "incomplete_14d_protocols": 378,
+    "metadata_protocols": 1416,
+    "product_protocols": 1358,
     "scope": "Source metadata and observed daily history; missing protocol days are unknown",
     "with_recent_daily_observation": 1050
   },
-  "day": "2026-12-09",
+  "day": "2026-12-10",
   "mode": "preview",
   "observations": {
     "1028": {
@@ -7651,7 +6384,7 @@
     },
     "1044": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "1053": {
       "positive_after_zero_window": false,
@@ -7711,7 +6444,7 @@
     },
     "122": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "1229": {
       "positive_after_zero_window": false,
@@ -7955,7 +6688,7 @@
     },
     "214": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "2169": {
       "positive_after_zero_window": false,
@@ -7991,7 +6724,7 @@
     },
     "2239": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "225": {
       "positive_after_zero_window": false,
@@ -8167,7 +6900,7 @@
     },
     "270": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "2706": {
       "positive_after_zero_window": false,
@@ -8187,7 +6920,7 @@
     },
     "2769": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "277": {
       "positive_after_zero_window": false,
@@ -8198,10 +6931,6 @@
       "weekly_momentum": false
     },
     "278": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "2797": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -8311,13 +7040,9 @@
     },
     "2995": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "3": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": true
-    },
-    "3005": {
       "positive_after_zero_window": false,
       "weekly_momentum": true
     },
@@ -8463,7 +7188,7 @@
     },
     "3354": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "3355": {
       "positive_after_zero_window": false,
@@ -8567,7 +7292,7 @@
     },
     "3602": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "3620": {
       "positive_after_zero_window": false,
@@ -8601,10 +7326,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "3770": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "3790": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -8635,7 +7356,7 @@
     },
     "3883": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "3888": {
       "positive_after_zero_window": false,
@@ -8739,7 +7460,7 @@
     },
     "4108": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "4116": {
       "positive_after_zero_window": false,
@@ -8757,15 +7478,7 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "4148": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "4154": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "4167": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -8787,7 +7500,7 @@
     },
     "4257": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "427": {
       "positive_after_zero_window": false,
@@ -9046,7 +7759,7 @@
       "weekly_momentum": false
     },
     "4867": {
-      "positive_after_zero_window": true,
+      "positive_after_zero_window": false,
       "weekly_momentum": false
     },
     "4871": {
@@ -9209,10 +7922,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "5296": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": true
-    },
     "5298": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -9319,7 +8028,7 @@
     },
     "5507": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "5535": {
       "positive_after_zero_window": false,
@@ -9415,7 +8124,7 @@
     },
     "5744": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "5751": {
       "positive_after_zero_window": false,
@@ -9431,7 +8140,7 @@
     },
     "5761": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "5766": {
       "positive_after_zero_window": false,
@@ -9471,7 +8180,7 @@
     },
     "5837": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "5865": {
       "positive_after_zero_window": false,
@@ -9663,7 +8372,7 @@
     },
     "6179": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "6184": {
       "positive_after_zero_window": false,
@@ -9811,7 +8520,7 @@
     },
     "6431": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "6441": {
       "positive_after_zero_window": false,
@@ -9843,7 +8552,7 @@
     },
     "6515": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "6522": {
       "positive_after_zero_window": false,
@@ -9873,10 +8582,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "6571": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "6576": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -9902,10 +8607,6 @@
       "weekly_momentum": false
     },
     "6592": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "6600": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -10099,7 +8800,7 @@
     },
     "6889": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "6892": {
       "positive_after_zero_window": false,
@@ -10302,14 +9003,6 @@
       "weekly_momentum": false
     },
     "7319": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "7325": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "7326": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -10897,10 +9590,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "8404": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "8405": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -10967,7 +9656,7 @@
     },
     "854": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "8559": {
       "positive_after_zero_window": false,
@@ -10998,6 +9687,10 @@
       "weekly_momentum": false
     },
     "8586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8590": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -11037,10 +9730,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "8664": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "8670": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -11059,7 +9748,7 @@
     },
     "8691": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "8700": {
       "positive_after_zero_window": false,
@@ -11126,6 +9815,10 @@
       "weekly_momentum": false
     },
     "8762": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8764": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -11259,7 +9952,7 @@
     },
     "9065": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "9072": {
       "positive_after_zero_window": false,
@@ -11343,7 +10036,7 @@
     },
     "9163": {
       "positive_after_zero_window": false,
-      "weekly_momentum": false
+      "weekly_momentum": true
     },
     "9172": {
       "positive_after_zero_window": false,
@@ -11417,10 +10110,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "9298": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "9313": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -11486,10 +10175,6 @@
       "weekly_momentum": false
     },
     "9388": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "9392": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -11607,100 +10292,9 @@
     },
     "chain#xrpl": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     }
   },
-  "preview_events": [
-    {
-      "current_7d_usd": 1362.18,
-      "event_id": "4c49614b52570c6887e3e84796a425e8eb2d5027559c7c597ee824ed3375dcdb",
-      "first_period": "2026-12-09",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "2239",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 871.0,
-      "event_id": "9cec8dc7edc6f0f91d8ebec4ee7268f1d84c0ba5865eed89fc421848d1f07ca0",
-      "first_period": "2026-12-09",
-      "kind": "positive_after_zero_window",
-      "notification_eligible": false,
-      "protocol_id": "2901",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 0.33,
-      "event_id": "5da805031b931a8d165ce94b2a5a5fd80dd1bc5201067da4c3ef235d6d39d858",
-      "first_period": "2026-12-09",
-      "kind": "positive_after_zero_window",
-      "notification_eligible": false,
-      "protocol_id": "3083",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 1376.35,
-      "event_id": "ee40fda8b74e4eb3ff58965b1f5649d61ac16f3408cc47daed9dfdb8b35f07fd",
-      "first_period": "2026-12-09",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "3602",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 34973.0,
-      "event_id": "65d47c04cdf0f6b56a66b731e8411fd15e8fcd692cf3b977f036b7dec8a2f289",
-      "first_period": "2026-12-09",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "4108",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 4.05,
-      "event_id": "31c88df3843d5e34b054c0cbcd319d19e81687557e227c6a10b6ddde105909e2",
-      "first_period": "2026-12-09",
-      "kind": "positive_after_zero_window",
-      "notification_eligible": false,
-      "protocol_id": "4411",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 3187.0,
-      "event_id": "efed006adbe0bdfc1d64f2948f70c20e27482e1e93f10ac1ab55d97ec81f1a53",
-      "first_period": "2026-12-09",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "5296",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 3.3,
-      "event_id": "b76a890e24f8646f56e86f1162f96170d5e28f2f04825a630adad4ef41ef87fc",
-      "first_period": "2026-12-09",
-      "kind": "positive_after_zero_window",
-      "notification_eligible": false,
-      "protocol_id": "8044",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 2185729.0,
-      "event_id": "fad3c85490aea276052280eee2e01ace538367e94f0b1425bcf9fe36533bb4aa",
-      "first_period": "2026-12-09",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "8691",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 6936.0,
-      "event_id": "1bc73e4538510df6a775d4975568dc1b04271653e1833ef88c82a8614d59a20f",
-      "first_period": "2026-12-09",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "chain#xrpl",
-      "status": "preview_unverified"
-    }
-  ],
+  "preview_events": [],
   "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue"
 }
