@@ -1,5 +1,5 @@
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from radar.holders_preview import scan
 
 NOW = datetime(2026,12,1,12,tzinfo=timezone.utc)
@@ -10,7 +10,9 @@ def doc(stamp="2026-12-01T10:00:00+00:00", day="2026-11-30", rows=None):
       "fetched_at_utc":stamp,"last_completed_utc_day":day,
       "coverage":{"product_protocols":len(rows)},"protocols":rows}}}
 def row(value=5000, a=10000, b=0):
-    return {"id":"1","name":"Test","chains":["Test"],"daily_completed_utc":{"2026-11-30":value},
+    series={(NOW.date()-timedelta(days=i+1)).isoformat(): (a if i<7 else b) for i in range(14)}
+    series['2026-11-30']=value
+    return {"id":"1","name":"Test","chains":["Test"],"daily_completed_utc":series,
       "rolling_at_fetch":{"total24h":value},"current_7d_usd":a,"previous_7d_usd":b,"complete_14d":b is not None}
 def old(rows=None):
     return doc("2026-11-30T10:00:00+00:00","2026-11-29",rows)

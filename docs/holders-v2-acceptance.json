@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-14T17:18:55.030423+00:00",
+  "release_accepted": false,
+  "production_alerts_enabled": false,
+  "baseline_code_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
+  "baseline_state_sha": "9f16c5b3008a39e4fc19816eac1c97d4d9889587",
+  "tasks": [
+    {
+      "task_id": "ID-001",
+      "priority": 1,
+      "status": "implemented_pending_ci",
+      "dependencies": [],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Only eight hand-maintained mappings and no persistent universe queue.",
+      "change": "Added exact-ID discovery, seven explicit states, bounded provider research, source pins, migration history and cache.",
+      "test_result": "210 offline tests; real local classification 1368 protocols, 17 verified mappings / 6 tokens.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Most candidates still need reviewed official bindings; RPC access prevents current GMX revalidation."
+    },
+    {
+      "task_id": "MARKET-001",
+      "priority": 2,
+      "status": "implemented_pending_ci",
+      "dependencies": [
+        "ID-001"
+      ],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Price/supply/fallback absent; market failure could prevent revenue state push.",
+      "change": "Added exact-contract CoinGecko, field provenance, pool/aggregate scopes, provider breaker; durable revenue independent of enrichment.",
+      "test_result": "Real 14-mapping core market check passed; five mappings had missing supply fields. New 17-mapping run pending.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Supply coverage and full-universe identities incomplete; optional provider errors remain explicit."
+    },
+    {
+      "task_id": "NET-001",
+      "priority": 3,
+      "status": "implemented_pending_ci",
+      "dependencies": [],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "No persisted runtime capability registry.",
+      "change": "Probe explicit RPC chain identity per run; Solana full genesis regression; unsupported networks remain unsupported.",
+      "test_result": "Real RPC and offline wrong-chain/mint cases.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Robinhood/Elysium market unsupported; Elysium RPC access; Arbitrum historical state unavailable on observed provider."
+    },
+    {
+      "task_id": "MECH-001",
+      "priority": 4,
+      "status": "partial",
+      "dependencies": [
+        "ID-001",
+        "NET-001"
+      ],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Official claim and full funding trace not established across protocols.",
+      "change": "Added official-document fingerprint watch and idempotent evidence queue; typed mechanism kinds.",
+      "test_result": "Offline claim-versus-execution test; existing bounded real Raydium swap proof retained.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Full funding, burn and distribution execution proofs outstanding; watch currently covers Raydium documents."
+    },
+    {
+      "task_id": "HISTORY-001",
+      "priority": 5,
+      "status": "implemented_pending_ci",
+      "dependencies": [],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Old gap reviews were overwritten and retained only in Git history.",
+      "change": "Full-history preview workflow recovers each immutable review with commit provenance and no delivery import.",
+      "test_result": "Offline two-commit recovery and repeat idempotency passed.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Actual authorized workflow recovery pending; revised histories do not prove missed delivery."
+    },
+    {
+      "task_id": "DELIVERY-HISTORY-001",
+      "priority": 5,
+      "status": "externally_blocked",
+      "dependencies": [],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "No observable real historical ChatGPT receipts.",
+      "change": "Preserve verified-history gates; never import GitHub dailyRevenue as holders deliveries.",
+      "test_result": "Existing 175-test baseline plus no new delivery claim.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Automation history partial/empty; no delivery receipt endpoint available."
+    },
+    {
+      "task_id": "STATE-001",
+      "priority": 6,
+      "status": "implemented_pending_ci",
+      "dependencies": [],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Redo journal lacked checksum; incomplete daily windows could be marked complete by upstream flag.",
+      "change": "Checksummed redo journal with semantic prevalidation; strict 14-day observation gate; independent process restart.",
+      "test_result": "Offline checksum, legacy journal, corruption, missing/negative daily windows and provider outage event preservation passed.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Current implementation actual state write/restart pending CI."
+    },
+    {
+      "task_id": "HEALTH-001",
+      "priority": 7,
+      "status": "implemented_pending_ci",
+      "dependencies": [
+        "STATE-001"
+      ],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "No unified preflight health report or run manifest.",
+      "change": "Coverage-drop gates, cache-only repair, persistent retry breakers, current health and run history.",
+      "test_result": "Offline universe-drop blocking, provider outage and cache restart tests passed.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "No unconditional ledger rollback or autonomous source-code editor; those require validated evidence/CI workflow."
+    },
+    {
+      "task_id": "REPAIR-001",
+      "priority": 7,
+      "status": "partial",
+      "dependencies": [
+        "HEALTH-001"
+      ],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "No single durable acceptance/development checkpoint.",
+      "change": "This matrix plus documented reproduce-fix-regress-CI-proof workflow; deterministic cache/journal recovery implemented.",
+      "test_result": "Each completed unit of work references code/tests and actual CI when available.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Arbitrary code generation/fix executor is not installed; health findings do not autonomously patch production."
+    },
+    {
+      "task_id": "SHADOW-001",
+      "priority": 8,
+      "status": "implemented_pending_ci",
+      "dependencies": [
+        "STATE-001",
+        "HEALTH-001"
+      ],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Manual dispatch alone is not independent scheduling proof.",
+      "change": "Existing six-hour V2 task preserved; state-writing workflow now runs research/health/history and emits exact commit receipt.",
+      "test_result": "Scheduled task message triggered actual successful run 49343763792 on preceding 7d55657 code; not proof of new implementation scheduling yet.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "Current implementation needs actual CI and next independently scheduled execution."
+    },
+    {
+      "task_id": "CHATGPT-001",
+      "priority": 9,
+      "status": "externally_blocked",
+      "dependencies": [
+        "STATE-001"
+      ],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Canary reservation cannot prove result or device delivery.",
+      "change": "Existing marker preserved, no resend; separate event/delivery identities remain explicit in manifests.",
+      "test_result": "automations.peek on 14 December: run_history empty/partial, delivery_status unknown.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "No API/tool exposing device receipt; existing canary reserved_before_result must not be replayed."
+    },
+    {
+      "task_id": "PROTECTED-001",
+      "priority": 0,
+      "status": "implemented_pending_ci",
+      "dependencies": [],
+      "last_attempt": "2026-12-14T17:18:55.030423+00:00",
+      "root_cause": "Main/live preservation is mandatory.",
+      "change": "All edits limited to holders preview files and isolated workflow; PR remains draft.",
+      "test_result": "Protected path diff and main SHA checks required before push/final.",
+      "commit_urls": [],
+      "ci_urls": [],
+      "acceptance_evidence": [],
+      "remaining_blocker": "No merge or deployment authorization."
+    }
+  ],
+  "resume_from": "ID-001 current implementation CI, then next unclosed acceptance gate; do not repeat unchanged accepted work."
+}

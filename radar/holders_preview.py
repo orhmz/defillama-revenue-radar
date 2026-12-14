@@ -36,6 +36,9 @@ def scan(current, previous, now):
         latest = series.get(day)
         rolling = row["rolling_at_fetch"]
         a, b = row.get("current_7d_usd"), row.get("previous_7d_usd")
+        closed_day = datetime.fromisoformat(day).date()
+        window_valid = row['complete_14d'] is True and all(number(series.get(
+            (closed_day - timedelta(days=offset)).isoformat())) for offset in range(14))
         reasons = []
         if prior is None:
             reasons.append("new_listing_unconfirmed")
@@ -47,12 +50,12 @@ def scan(current, previous, now):
             reasons.append("positive_after_zero_window")
         if number(rolling.get("total24h")) and rolling["total24h"] >= 5000:
             reasons.append("rolling_watch")
-        if prior is not None and row["complete_14d"] and number(a) and number(b) and p["last_completed_utc_day"] < day:
+        if prior is not None and window_valid and number(a) and number(b) and p["last_completed_utc_day"] < day:
             observations[ident] = {"weekly_momentum": "weekly_momentum" in reasons, "positive_after_zero_window": "positive_after_zero_window" in reasons}
         if not reasons:
             continue
         flags = []
-        if not row["complete_14d"]:
+        if not window_valid:
             flags.append("incomplete_history")
         if number(a) and a > 0 and number(latest) and latest/a > .7:
             flags.append("concentrated_latest_day")

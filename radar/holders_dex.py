@@ -50,6 +50,14 @@ def market(expected,revenue_30d,fetcher=fetch,clock=lambda:datetime.now(timezone
               "observed_at":now.isoformat(),"market_cap":pair.get("marketCap"),
               "fdv":pair.get("fdv"),"liquidity":liquidity,
               "volume_24h":volume.get("h24")}
+    price = pair.get('priceUsd')
+    try:
+        price = float(price) if isinstance(price, str) else price
+    except ValueError:
+        price = None
+    observed.update({'price_usd': price if number(price) and price > 0 else None,
+                     'circulating_supply': None, 'max_supply': None,
+                     'supply_status': 'not_provided_by_dexscreener; not inferred from valuation'})
     observed.update({"pair_address":pair.get("pairAddress"),"liquidity_scope":"largest matching pool only",
                    "volume_scope":"selected pool only","timestamp_type":"retrieval_time_not_provider_quote_time"})
     if raw:

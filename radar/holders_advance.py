@@ -19,11 +19,11 @@ def _persist(directory, records):
     if records:
         commit(directory, records)
 
-def advance(incoming, directory, now):
+def advance(incoming, directory, now, *, enrichment_enabled=True):
     with locked(directory):
-        return _advance(incoming, directory, now)
+        return _advance(incoming, directory, now, enrichment_enabled=enrichment_enabled)
 
-def _advance(incoming, directory, now):
+def _advance(incoming, directory, now, *, enrichment_enabled=True):
     current=directory/"holders-current.json"
     ledger=directory/"holders-preview.json"
     if not current.is_file() or not ledger.is_file():
@@ -78,11 +78,19 @@ def _advance(incoming, directory, now):
     report=scan(incoming,old,now)
     state=load(ledger)
     updated,events=reconcile(report,state)
-    registry_path=directory/"holders-identity-registry.json"
-    registry=json.loads(registry_path.read_text()) if registry_path.is_file() else {}
+    registry_path=directory/"holders-research-registry.json"
+    if registry_path.exists():
+        from .holders_research import active_registry
+        registry = active_registry(directory, now)
+    else:
+        registry_path=directory/"holders-identity-registry.json"
+        registry=json.loads(registry_path.read_text()) if registry_path.is_file() else {}
     if not isinstance(registry,dict):
         raise ValueError("Invalid identity registry")
     for row in report["candidates"]:
+        if not enrichment_enabled:
+            row['enrichment_status'] = 'separate_market_audit; revenue_event_preserved'
+            continue
         assessment=enrich(row,registry,now)
         row["research_score"]=assessment["assessment"]
         row["research_evidence"]=assessment

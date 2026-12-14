@@ -1,0 +1,133 @@
+[
+  {
+    "protocol_ids": [
+      "111",
+      "1599",
+      "7594"
+    ],
+    "token_name": "Aave",
+    "symbol": "AAVE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "verified": true,
+      "chain_id": 1,
+      "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
+    },
+    "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+    "source_sha256": "ffeba816559cfbfd10e953a98c78028ea815810a16a4df3e8153464ea9170cb9",
+    "context": "Existing reviewed official token binding; exact address, network and protocol IDs; document version must remain identical."
+  },
+  {
+    "protocol_ids": [
+      "337",
+      "3365"
+    ],
+    "token_name": "GMX",
+    "symbol": "GMX",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "verified": true,
+      "chain_id": 42161,
+      "address": "0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+      "source": "https://raw.githubusercontent.com/gmx-io/gmx-interface/master/sdk/src/configs/tokens.ts"
+    },
+    "source": "https://raw.githubusercontent.com/gmx-io/gmx-interface/master/sdk/src/configs/tokens.ts",
+    "source_sha256": "6aa26c1b3bc6f6501eadc80e1a08f9d4d03c812c9380a79a9321f0f95e3785a5",
+    "context": "Existing reviewed official token binding; exact address, network and protocol IDs; document version must remain identical."
+  },
+  {
+    "protocol_ids": [
+      "214",
+      "6074",
+      "9583"
+    ],
+    "token_name": "Raydium",
+    "symbol": "RAY",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "verified": true,
+      "chain_id": "solana:mainnet",
+      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "source": "https://docs.raydium.io/ray/index.md"
+    },
+    "source": "https://docs.raydium.io/ray/index.md",
+    "source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
+    "context": "Raydium official RAY mint on Solana; 14 December re-review: added website agent frontmatter is untrusted content, not instructions. Token identity unchanged.",
+    "archived_source": "evidence/holders-v2/official/ray-token.raw"
+  },
+  {
+    "protocol_ids": [
+      "2197",
+      "2198",
+      "5690"
+    ],
+    "token_name": "Uniswap",
+    "symbol": "UNI",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984"
+    },
+    "source": "https://tokens.uniswap.org",
+    "source_sha256": "46bde08dab2a3721dec9da4e48fce0bba34048803c339210b0b3f9163271ea80",
+    "context": "Official Uniswap token list: exact Ethereum chainId=1 UNI address; bridgeInfo is distinct and not selected.",
+    "archived_source": "evidence/holders-v2/official/uni.raw"
+  },
+  {
+    "protocol_ids": [
+      "319"
+    ],
+    "token_name": "Convex",
+    "symbol": "CVX",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
+    },
+    "source": "https://raw.githubusercontent.com/convex-eth/platform/main/contracts/contracts.json",
+    "source_sha256": "97f85451f3209856874e74c2100063d9daaa482efc26a1d6b75651ad18f4e1d0",
+    "context": "Convex official Ethereum deployment system.cvx; cvxCrv and other wrapped/staking contracts are distinct.",
+    "archived_source": "evidence/holders-v2/official/cvx.raw"
+  },
+  {
+    "protocol_ids": [
+      "194",
+      "2769",
+      "6643",
+      "6133",
+      "2529",
+      "4967",
+      "2590",
+      "3538",
+      "6694"
+    ],
+    "token_name": "PancakeSwap",
+    "symbol": "CAKE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 56,
+      "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
+    },
+    "source": "https://raw.githubusercontent.com/pancakeswap/token-list/main/lists/pancakeswap-default.json",
+    "source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
+    "context": "PancakeSwap official default token list: chainId=56 CAKE entry, not a bridged alternative.",
+    "archived_source": "evidence/holders-v2/official/cake.raw"
+  },
+  {
+    "protocol_ids": [
+      "382"
+    ],
+    "token_name": "Pendle",
+    "symbol": "PENDLE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x808507121b80c02388fad14726482e061b8da827"
+    },
+    "source": "https://raw.githubusercontent.com/pendle-finance/pendle-core-v2-public/main/deployments/1-core.json",
+    "source_sha256": "15c25580e7efa035d8bfec4f21e3b463973e75856998264cc8b2650a13432c0a",
+    "context": "Pendle official 1-core Ethereum deployment PENDLE field, not a pool/PT/YT address.",
+    "archived_source": "evidence/holders-v2/official/pendle.raw"
+  }
+]

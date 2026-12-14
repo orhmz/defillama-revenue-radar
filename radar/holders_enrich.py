@@ -1,5 +1,6 @@
 """Enrich only explicitly reviewed protocol identities; never infer by ticker."""
-from .holders_dex import market, CHAINS
+from .holders_dex import CHAINS
+from .holders_providers import market
 from .holders_identity import token_address, SOLANA
 
 # Explicit DeFiLlama labels; no inferred chain aliases.
