@@ -2,6 +2,12 @@
 
 V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otomasyonlar değiştirilmez. Bu dosya gerçek sağlayıcı kanıtını offline/fixture testinden ayırır. Kritik kriterlerin tamamı henüz geçmedi; canlıya alma onayı istenmiyor.
 
+**En güncel geliştirme checkpoint'i:** [Otomatik araştırma/bakım raporu](holders-v2-development-2026-12-14.md),
+[tek kabul matrisi](holders-v2-acceptance.json), [gerçek kanıt](../evidence/holders-v2/automation-development-2026-12-14.json).
+Uygulama `72115dc`: **215 test**, gerçek state write/restart başarılı; **1.368 sınıflandırılmış protokol,
+21 güncel doğrulanmış eşleşme / 7 token**, 117 değişmemiş preview olay. Arz/kimlik/mekanizma/teslimat
+kapıları açık. Aşağıdaki 175 test ve 8 eşleşmeli bölümler daha eski checkpoint'lerdir.
+
 ## Güncel durum — 14 Aralık 2026 UTC
 
 **Son derin kontrol:** [bulgular, düzeltmeler ve yapılacak işler](holders-v2-deep-audit-2026-12-14.md). [9c72807](https://github.com/orhmz/defillama-revenue-radar/commit/9c7280733b7a3654c964945344992fcf48982dc2) ve [6022c56](https://github.com/orhmz/defillama-revenue-radar/commit/6022c56e5a4402234ce4521a7f0c424b128bda4d) ile ledger doğrulama, eksik retrospective kapsamı ve eksik piyasa verisinin yanlış başarı sayılması düzeltildi. **175 test ve tüm CI geçti**; [gerçek son capture](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306741588), [state 9f16c5b](https://github.com/orhmz/defillama-revenue-radar/commit/9f16c5b3008a39e4fc19816eac1c97d4d9889587), veri günü 13 Aralık, 117 olay / 0 bildirim uygunluğu. Güncel kapsam **8 protokol eşleşmesi / 3 farklı token**, 1.367 protokolde **1.359 incelenmemiş kimlik**. Bu bölüm altındaki 161 test ve 1.339 eski kuyruk sayısı önceki aşamanın durumudur. [Yapılandırılmış son kontrol kanıtı](../evidence/holders-v2/deep-audit-2026-12-14.json).
