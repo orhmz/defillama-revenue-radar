@@ -4,6 +4,8 @@ V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otom
 
 ## Güncel durum — 14 Aralık 2026 UTC
 
+**Son derin kontrol:** [bulgular, düzeltmeler ve yapılacak işler](holders-v2-deep-audit-2026-12-14.md). [9c72807](https://github.com/orhmz/defillama-revenue-radar/commit/9c7280733b7a3654c964945344992fcf48982dc2) ve [6022c56](https://github.com/orhmz/defillama-revenue-radar/commit/6022c56e5a4402234ce4521a7f0c424b128bda4d) ile ledger doğrulama, eksik retrospective kapsamı ve eksik piyasa verisinin yanlış başarı sayılması düzeltildi. **175 test ve tüm CI geçti**; [gerçek son capture](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306741588), [state 9f16c5b](https://github.com/orhmz/defillama-revenue-radar/commit/9f16c5b3008a39e4fc19816eac1c97d4d9889587), veri günü 13 Aralık, 117 olay / 0 bildirim uygunluğu. Güncel kapsam **8 protokol eşleşmesi / 3 farklı token**, 1.367 protokolde **1.359 incelenmemiş kimlik**. Bu bölüm altındaki 161 test ve 1.339 eski kuyruk sayısı önceki aşamanın durumudur. [Yapılandırılmış son kontrol kanıtı](../evidence/holders-v2/deep-audit-2026-12-14.json).
+
 “Altı gündür geliştirme yapılmadı” uyarısı doğruydu: önceki kod dalı commit'i [c230c6e](https://github.com/orhmz/defillama-revenue-radar/commit/c230c6ea7f0c2fc16e81c6514faf9f19c652349d), 8 Aralık 19:49 UTC tarihliydi. Sonraki planlı görevler yalnız preview workflow dispatch ve kontrolü yaptı; bunlar yeni kod geliştirmesi değildir. Görev talimatı da geliştirme yapmasını istemiyor. Cloud başlangıç/erişim hataları bazı taramaları engelledi; engellenen denemeler başarılı tarama sayılmadı. Bu günlüğün önceki bölümleri 8 Aralık'taki tarihsel durumdur.
 
 ### Yeni geliştirme ve doğrulama
