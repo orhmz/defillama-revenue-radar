@@ -2,6 +2,24 @@
 
 V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otomasyonlar değiştirilmez. Bu dosya gerçek sağlayıcı kanıtını offline/fixture testinden ayırır. Kritik kriterlerin tamamı henüz geçmedi; canlıya alma onayı istenmiyor.
 
+## Güncel durum — 14 Aralık 2026 UTC
+
+“Altı gündür geliştirme yapılmadı” uyarısı doğruydu: önceki kod dalı commit'i [c230c6e](https://github.com/orhmz/defillama-revenue-radar/commit/c230c6ea7f0c2fc16e81c6514faf9f19c652349d), 8 Aralık 19:49 UTC tarihliydi. Sonraki planlı görevler yalnız preview workflow dispatch ve kontrolü yaptı; bunlar yeni kod geliştirmesi değildir. Görev talimatı da geliştirme yapmasını istemiyor. Cloud başlangıç/erişim hataları bazı taramaları engelledi; engellenen denemeler başarılı tarama sayılmadı. Bu günlüğün önceki bölümleri 8 Aralık'taki tarihsel durumdur.
+
+### Yeni geliştirme ve doğrulama
+
+- [b5b0c37](https://github.com/orhmz/defillama-revenue-radar/commit/b5b0c3706ffff00bd73358da975c8e40b302d052): ikinci bir kesintide `holders-gap-review.json` önceki incelemeyi son dosyadan kaldırıyordu. Yeni `holders-gap-history.json` incelemeleri içerik SHA256 kimliğiyle biriktirir, aynı incelemeyi tekrarlamaz ve checkpoint ile aynı redo transaction içinde saklar. Eski son inceleme ilk geçerli çalışmada aktarılır; mevcut olmayan recovery metadata'sı `null` kalır. Bozuk arşiv sessizce sıfırlanmaz.
+- **161 offline test** (7 yeni test): iki kesinti, yeniden başlatma/idempotency, eski dosyadan aktarım, bozuk/uygunsuz arşivi reddetme ve yedi transaction yazım sınırının her birinde kesinti sonrası kurtarma. Bunlar gerçek kesinti veya kaçırılmış bildirim kanıtı değildir.
+- Yeni commit için gerçek GitHub CI: [161 regresyon](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775820), [market/on-chain](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775857), [preview](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775898), [read-only](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775823), [retrospective replay](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775922): **success**.
+- [Gerçek state yazan preview çalıştırması 49303854928](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303854928): **success**, kod `b5b0c37`, [state dd69961](https://github.com/orhmz/defillama-revenue-radar/commit/dd6996193c01077d453110425431228456e13979), veri günü **13 Aralık**. Ledger içerik olarak aynı kaldı: **117 olay, sıfır bildirim uygunluğu**. İki advance çağrısı `same_period_preserved`; mevcut son kesinti incelemesi arşive aynen aktarıldı. Gerçek sağlayıcı kontrolü **8/8**, `alerts_enabled=false`.
+- [Arşiv dosyası](https://github.com/orhmz/defillama-revenue-radar/blob/dd6996193c01077d453110425431228456e13979/state/holders-gap-history.json), [CI artefaktı](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303854928/artifacts/16760880117), [yapılandırılmış kanıt](../evidence/holders-v2/gap-archive-validation-2026-12-14.json). Gerçek çalışma eski incelemenin aktarımını doğrular; birden fazla yeni kesinti ve güç kaybı senaryoları offline test edildi. Bu değişiklikten önce üzerine yazılmış daha eski incelemeler Git geçmişindedir; bu çalışmada yeniden oluşturulmadı.
+
+### Açık işler
+
+Proje tamamlanmadı. Reviewed registry halen 8 protokol içeriyor; önceki kapsam kuyruğundaki 1.339 kimlik için doğrulama tamamlanmadı. Gelir fonlarının uçtan uca kökeni, buyback/burn/dağıtım mekanizmalarının geniş kapsamlı bağımsız kanıtları, geçmiş ChatGPT teslimatlarının doğrulanmış aktarımı ve Robinhood/Elysium piyasa kapsamı açık. Elysium RPC erişimi de doğrulanmış değil.
+
+Canary marker'ı halen `reserved_before_result`; bu teslimat kanıtı değildir. `automations.peek(include_recent_runs=true)` kısmi/boş geçmiş döndürüyor ve cihaz teslimatı bilinmiyor. Marker nedeniyle test çıktısı yeniden üretilmedi. Yeşil CI bu açık kriterleri kapatmaz. PR draft; merge/deploy yapılmadı. Altı saatlik görev gölge tarama görevidir; otonom geliştirme görevi olarak sunulmamalıdır.
+
 ## Başlangıç (8 Aralık 2026 UTC)
 
 - [PR #35](https://github.com/orhmz/defillama-revenue-radar/pull/35), başlangıç commit'i [341eadd](https://github.com/orhmz/defillama-revenue-radar/commit/341eadd9c7a1891fcfc76f1e99b6679893e8331a).

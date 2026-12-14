@@ -1,0 +1,106 @@
+{
+  "verified_at_utc": "2026-12-14T14:02:58.913177+00:00",
+  "implementation_commit": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+  "shadow": {
+    "run_id": 49303854928,
+    "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303854928",
+    "code_sha": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 151702963583,
+        "name": "capture",
+        "conclusion": "success",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303854928/job/151702963583"
+      }
+    ],
+    "state_sha": "dd6996193c01077d453110425431228456e13979",
+    "previous_state_sha": "3ab36bc0e29db8f0a75bfa930e29cbe3089e71bd",
+    "files_changed": [
+      "state/holders-gap-history.json",
+      "state/holders-market-audit.json",
+      "state/holders-revision.json"
+    ],
+    "last_day": "2026-12-13",
+    "event_count": 117,
+    "notification_eligible_count": 0,
+    "ledger_unchanged": true,
+    "gap_archive_records": 1,
+    "legacy_review_preserved_exactly": true,
+    "legacy_recovery_metadata": null,
+    "advance_results": [
+      "same_period_preserved",
+      "same_period_preserved"
+    ],
+    "regression_tests_passed": 161,
+    "market_audit": {
+      "status": "passed",
+      "reviewed_count": 8,
+      "failed_protocols": [],
+      "alerts_enabled": false,
+      "source_day": "2026-12-13",
+      "observed_at": "2026-12-14T14:02:19.590068+00:00"
+    },
+    "artifacts": [
+      {
+        "id": 16760880117,
+        "name": "holders-v2-shadow-evidence",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303854928/artifacts/16760880117"
+      }
+    ]
+  },
+  "limitations": [
+    "Synthetic outage and crash tests are offline; real run verifies existing legacy review migration only.",
+    "Earlier gap reviews already replaced before this change remain in Git history; they were not reconstructed or imported by this run.",
+    "Retrospective candidates are not verified missed notifications or ChatGPT deliveries."
+  ],
+  "ci": [
+    {
+      "run_id": 49303775823,
+      "workflow": ".github/workflows/holders-live-readonly.yml",
+      "code_sha": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775823"
+    },
+    {
+      "run_id": 49303775922,
+      "workflow": ".github/workflows/holders-backtest-preview.yml",
+      "code_sha": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775922"
+    },
+    {
+      "run_id": 49303775857,
+      "workflow": ".github/workflows/holders-market-validation.yml",
+      "code_sha": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775857"
+    },
+    {
+      "run_id": 49303775898,
+      "workflow": ".github/workflows/holders-preview.yml",
+      "code_sha": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775898"
+    },
+    {
+      "run_id": 49303775820,
+      "workflow": ".github/workflows/test.yml",
+      "code_sha": "b5b0c3706ffff00bd73358da975c8e40b302d052",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49303775820"
+    }
+  ],
+  "canary": {
+    "event_id": "944e41d7-ff87-4de5-b9b5-7319eb8751e6",
+    "reservation_status": "reserved_before_result",
+    "repeated_result_emitted": false,
+    "device_delivery_verified": false
+  },
+  "main_sha": "f9517f09b26f7c6147bd4592c86aaf007135ce3f"
+}
