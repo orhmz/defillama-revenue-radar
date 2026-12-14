@@ -9,6 +9,7 @@ from unittest.mock import patch
 from radar.holders_advance import advance
 from radar.holders_gap_history import FILENAME
 from radar import holders_transaction as tx
+from radar.holders_ledger import event_key
 from test_holders_preview import doc, row
 
 
@@ -30,7 +31,10 @@ class GapHistoryTests(unittest.TestCase):
         self.current = self.directory / "holders-current.json"
         self.ledger = self.directory / "holders-preview.json"
         self.current.write_text(json.dumps(snapshot("2026-11-25")[0]))
-        self.original_events = {"previous": {"notification_eligible": False}}
+        key = event_key("123", "weekly_momentum", "2026-11-25")
+        self.original_events = {key: {"event_id": key, "protocol_id": "123", "kind": "weekly_momentum",
+                                      "first_period": "2026-11-25", "status": "preview_unverified",
+                                      "notification_eligible": False}}
         self.ledger.write_text(json.dumps({"version": 1, "last_day": "2026-11-25",
                                           "events": self.original_events, "quiet": {}}))
 

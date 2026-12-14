@@ -69,7 +69,8 @@ def _advance(incoming, directory, now):
         review["warning"]="Revised history only; not point-in-time signals or missed deliveries. Not merged into ledger."
         review["requested_from_day"]=(prior+timedelta(days=1)).isoformat()
         review["uncovered_days"]=[(prior+timedelta(days=i)).isoformat() for i in range(1,(day-prior).days+1)
-                                  if (prior+timedelta(days=i)).isoformat() not in {d["day"] for d in review["days"]}]
+                                  if (prior+timedelta(days=i)).isoformat() not in {d["day"] for d in review["days"] if d["complete_protocols"] > 0}]
+        review["partially_covered_days"]=[d["day"] for d in review["days"] if d["coverage_status"]=="partial"]
         _persist(directory,{"holders-previous.json":old,"holders-report.json":recovery,
                           "holders-preview.json":{**state,"last_day":day.isoformat(),"quiet":{}},
                           "holders-current.json":incoming,"holders-gap-review.json":review})

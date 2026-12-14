@@ -2,13 +2,11 @@
 import argparse,json
 from datetime import date,timedelta
 from pathlib import Path
-from .holders_preview import number
+from .holders_preview import feed, number
 from .holders_ledger import reconcile
 
 def backtest(snapshot):
-    f=snapshot["feeds"]["holders_global"]
-    if snapshot.get("status")!="source_validated" or snapshot.get("alerts_enabled") is not False:
-        raise ValueError("Unvalidated source")
+    f, protocols = feed(snapshot, None, fresh=False)
     end=date.fromisoformat(f["last_completed_utc_day"])
     start=date.fromisoformat(f["coverage"]["daily_window_start"])
     state={"version":1,"last_day":None,"events":{}}
@@ -18,10 +16,12 @@ def backtest(snapshot):
         period=day.isoformat()
         rows=[]
         observations={}
+        incomplete=[]
         for p in f["protocols"]:
             series=p["daily_completed_utc"]
             values=[series.get((day-timedelta(days=i)).isoformat()) for i in range(14)]
             if not all(number(v) for v in values):
+                incomplete.append(str(p["id"]))
                 continue
             a,b=sum(values[:7]),sum(values[7:])
             momentum=b>0 and a-b>=1000 and a>=1.25*b
@@ -35,7 +35,10 @@ def backtest(snapshot):
         state,events=reconcile(report,state)
         _,repeat=reconcile(report,state)
         if repeat: raise AssertionError("Repeated event")
-        results.append({"day":period,"complete_protocols":len(observations),"candidate_events":sum(len(r["reasons"]) for r in rows),"new_preview_events":len(events),"repeat_events":len(repeat)})
+        results.append({"day":period,"complete_protocols":len(observations),
+                        "expected_protocols":len(protocols),"incomplete_protocol_ids":sorted(incomplete),
+                        "coverage_status":"unavailable" if not observations else "partial" if incomplete else "complete",
+                        "candidate_events":sum(len(r["reasons"]) for r in rows),"new_preview_events":len(events),"repeat_events":len(repeat)})
     return {"mode":"retrospective_revised_history","alerts_enabled":False,"days":results,"events":list(state["events"].values())}
 
 def main():

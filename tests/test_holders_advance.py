@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 from test_holders_preview import doc, row, old, NOW
 from radar.holders_advance import advance
+from radar.holders_ledger import event_key
 
 class AdvanceTests(unittest.TestCase):
     def setUp(self):
@@ -54,7 +55,9 @@ class AdvanceTests(unittest.TestCase):
     def test_gap_recovery_preserves_history(self):
         self.current.write_text(json.dumps(doc("2026-11-28T10:00:00+00:00","2026-11-27",[row()])))
         self.incoming["feeds"]["holders_global"]["coverage"]["daily_window_start"]="2026-11-01"
-        state={"version":1,"last_day":"2026-11-27","events":{"existing":{"notification_eligible":False}},"quiet":{"123":{"weekly_momentum":6}}}
+        key=event_key("123","weekly_momentum","2026-11-27")
+        event={"event_id":key,"protocol_id":"123","kind":"weekly_momentum","first_period":"2026-11-27","status":"preview_unverified","notification_eligible":False}
+        state={"version":1,"last_day":"2026-11-27","events":{key:event},"quiet":{"123":{"weekly_momentum":6}}}
         self.ledger.write_text(json.dumps(state))
         self.assertEqual(advance(self.incoming,self.p,NOW),"gap_rebaseline")
         recovered=json.loads(self.ledger.read_text())

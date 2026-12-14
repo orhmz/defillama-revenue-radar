@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from .holders_capture import capture
 from .holders_enrich import enrich
-from .holders_preview import feed
+from .holders_preview import feed, number
 from .holders_ledger import save
 
 
@@ -17,10 +17,17 @@ def validate(snapshot, registry, now):
             raise ValueError(f"Reviewed protocol absent from feed: {ident}")
         row = {**rows[ident], "rolling": rows[ident]["rolling_at_fetch"]}
         results.append(enrich(row, registry, now))
-    failed = [r['protocol_id'] for r in results if r['errors'] or 'market' not in r['details']]
+    incomplete = {}
+    for result in results:
+        market = result['details'].get('market', {})
+        missing = [key for key in ('market_cap', 'fdv', 'liquidity', 'volume_24h')
+                   if not number(market.get(key)) or (key != 'volume_24h' and market[key] <= 0)]
+        if missing:
+            incomplete[result['protocol_id']] = missing
+    failed = [r['protocol_id'] for r in results if r['errors'] or r['protocol_id'] in incomplete]
     return {'mode':'live_provider_read_only','observed_at':now.isoformat(),
             'source_day':snapshot['feeds']['holders_global']['last_completed_utc_day'],
-            'reviewed_count':len(registry),'failed_protocols':failed,'results':results,
+            'reviewed_count':len(registry),'failed_protocols':failed,'incomplete_market_fields':incomplete,'results':results,
             'alerts_enabled':False,'status':'passed' if registry and not failed else 'incomplete'}
 
 

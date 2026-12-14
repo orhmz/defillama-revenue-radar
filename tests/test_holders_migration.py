@@ -42,3 +42,12 @@ class MigrationTests(unittest.TestCase):
         state,pending=import_history(empty(),[self.record,None,{},'bad'])
         self.assertEqual(len(pending),4)
         self.assertFalse(state['notification_history'])
+
+    def test_invalid_provenance_and_noncanonical_period_stay_pending(self):
+        for field, value in (("source", " "), ("source", True), ("chain", ["Ethereum"]),
+                             ("protocol_id", 123), ("period", "20261130")):
+            with self.subTest(field=field, value=value):
+                record = {**self.record, field: value}
+                state, pending = import_history(empty(), [record])
+                self.assertEqual(pending, [record])
+                self.assertEqual(state["notification_history"], {})
