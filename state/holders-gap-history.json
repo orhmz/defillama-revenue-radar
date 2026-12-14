@@ -1,0 +1,97 @@
+{
+  "alerts_enabled": false,
+  "reviews": {
+    "f8a678b3d01588d19678a9f3d05b2355ec94ef98dc52abb44be96ce360cd355a": {
+      "recovery": null,
+      "review": {
+        "alerts_enabled": false,
+        "days": [
+          {
+            "candidate_events": 30,
+            "complete_protocols": 992,
+            "day": "2026-12-11",
+            "new_preview_events": 7,
+            "repeat_events": 0
+          },
+          {
+            "candidate_events": 19,
+            "complete_protocols": 991,
+            "day": "2026-12-12",
+            "new_preview_events": 0,
+            "repeat_events": 0
+          }
+        ],
+        "events": [
+          {
+            "current_7d_usd": 13659.0,
+            "event_id": "a86c294553ce9643b5e8338d165406f38a8006d44c487b3f7be1837c6f550d51",
+            "first_period": "2026-12-11",
+            "kind": "weekly_momentum",
+            "notification_eligible": false,
+            "protocol_id": "122",
+            "status": "preview_unverified"
+          },
+          {
+            "current_7d_usd": 30715.0,
+            "event_id": "0c8a28ccbceb669d8bebe73330cc58e023c22b00a57eb308f70c0f0e0076140b",
+            "first_period": "2026-12-11",
+            "kind": "positive_after_zero_window",
+            "notification_eligible": false,
+            "protocol_id": "2428",
+            "status": "preview_unverified"
+          },
+          {
+            "current_7d_usd": 39120.0,
+            "event_id": "936d70c1a00e49a1070db62736fdfdc3effe40636784fa97c78713b5ab0cc589",
+            "first_period": "2026-12-11",
+            "kind": "weekly_momentum",
+            "notification_eligible": false,
+            "protocol_id": "6133",
+            "status": "preview_unverified"
+          },
+          {
+            "current_7d_usd": 2874871.0,
+            "event_id": "ce48a3e4c31891833705e1b7939b75fc153fad300928033746d0af0cd5e0d813",
+            "first_period": "2026-12-11",
+            "kind": "weekly_momentum",
+            "notification_eligible": false,
+            "protocol_id": "6751",
+            "status": "preview_unverified"
+          },
+          {
+            "current_7d_usd": 541680.0,
+            "event_id": "31642b4727bf4b64aacb4a47825dd158a15237885bf7bc16553bb61eeaff076d",
+            "first_period": "2026-12-11",
+            "kind": "weekly_momentum",
+            "notification_eligible": false,
+            "protocol_id": "7297",
+            "status": "preview_unverified"
+          },
+          {
+            "current_7d_usd": 2631.0,
+            "event_id": "ac0d938b9fce6f505e398ff65f222a233c3930a1cf8d0b7be8033bac7ea0b4b2",
+            "first_period": "2026-12-11",
+            "kind": "weekly_momentum",
+            "notification_eligible": false,
+            "protocol_id": "8422",
+            "status": "preview_unverified"
+          },
+          {
+            "current_7d_usd": 242158.0,
+            "event_id": "d7ecafe02878106a8ca1d2a46478a04a10cd6e5b579bb22a65eb34351939dc1a",
+            "first_period": "2026-12-11",
+            "kind": "weekly_momentum",
+            "notification_eligible": false,
+            "protocol_id": "8931",
+            "status": "preview_unverified"
+          }
+        ],
+        "mode": "retrospective_revised_history",
+        "requested_from_day": "2026-12-11",
+        "uncovered_days": [],
+        "warning": "Revised history only; not point-in-time signals or missed deliveries. Not merged into ledger."
+      }
+    }
+  },
+  "version": 1
+}
