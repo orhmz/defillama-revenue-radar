@@ -19,6 +19,7 @@ from .holders_preview import feed, number
 from .holders_research_http import Client, Unavailable, digest
 from .holders_transaction import locked, commit
 from .holders_coingecko import PLATFORMS
+from .holders_official_table import token_table
 
 METADATA = 'https://api.llama.fi/protocols'
 STATUSES = {'Verified', 'Pending review', 'Conflicting evidence', 'No token',
@@ -57,14 +58,20 @@ def candidate(address):
 
 
 def source_proof(client, rule):
-    proof = client.read(rule['source'], tag='official-v1', parse=lambda value: {
-        'sha256': hashlib.sha256(value.encode()).hexdigest()}, ttl=86400)
+    selection = rule.get('table_selection')
+    def parse(value):
+        return {'sha256': hashlib.sha256(value.encode()).hexdigest(),
+                'table_projection': token_table(value, selection) if selection else None}
+    proof = client.read(rule['source'], tag='official-v2:' + digest(selection), parse=parse, ttl=86400)
     # This digest binds the exact manually reviewed document, including token
     # role and network context. A newly mentioned address cannot self-approve.
-    if proof['data']['sha256'] != rule['source_sha256']:
+    matches = (digest(proof['data']['table_projection']) == rule['projection_sha256'] if selection
+               else proof['data']['sha256'] == rule['source_sha256'])
+    if not matches:
         raise ValueError('Official document changed; review new version')
     return {'source': rule['source'], 'sha256': proof['source_sha256'],
-            'observed_at': proof['observed_at'], 'reviewed_context': rule['context']}
+            'observed_at': proof['observed_at'], 'reviewed_context': rule['context'],
+            'table_projection': proof['data'].get('table_projection')}
 
 
 def validate_archive(doc):
@@ -91,6 +98,7 @@ def discover(client, found):
     make unattended progress through the queue without a paid search API.
     """
     chain, address = found['chain_id'], found['address']
+    requests_before = client.used
     evidence, errors = [], []
     if chain in PLATFORMS:
         platform = PLATFORMS[chain]
@@ -134,8 +142,9 @@ def discover(client, found):
             evidence.append(client.read(url, tag='discovery-dex-v1', parse=dex, ttl=86400))
         except Unavailable as exc:
             errors.append(str(exc))
-    return {'evidence': evidence, 'errors': errors,
-            'status': 'independent_candidates_found' if evidence else 'sources_unavailable_or_no_exact_match',
+    attempted = bool(evidence) or client.used > requests_before
+    return {'evidence': evidence, 'errors': errors, 'attempted': attempted,
+            'status': 'independent_candidates_found' if evidence else 'sources_unavailable_or_no_exact_match' if attempted else 'deferred_without_provider_request',
             'official_binding_verified': False}
 
 
@@ -251,13 +260,25 @@ def research(snapshot, previous, rules, client, signal_ids=()):
             issues.append('Prior binding preserved; changed metadata or review policy requires fresh evidence')
         record['status'], record['issues'] = status, issues
         prior_discovery = prior.get('discovery', {}) if not changed else {}
+        if (prior_discovery and prior_discovery.get('attempt_accounting_version') != 2
+                and not prior_discovery.get('evidence') and prior_discovery.get('errors')
+                and all('cooling down' in e or 'budget exhausted' in e for e in prior_discovery['errors'])):
+            correction = {'protocol_id': ident, 'kind': 'deferred_attempt_counter_correction',
+                          'prior_discovery': prior_discovery}
+            history.setdefault(digest(correction), correction)
+            prior_discovery = {**prior_discovery, 'attempts': max(0, prior_discovery['attempts'] - 1),
+                               'attempt_accounting_version': 2, 'attempted': False,
+                               'status': 'deferred_without_provider_request', 'retry_after': stamp}
         record['discovery'] = prior_discovery
         if found and found['supported'] and not rule and discovery_jobs < 8:
             attempts = prior_discovery.get('attempts', 0)
             due = not prior_discovery.get('retry_after') or client.now >= datetime.fromisoformat(prior_discovery['retry_after'])
             if attempts < 2 and due:
-                record['discovery'] = {**discover(client, found), 'attempts': attempts + 1,
-                    'attempted_at': stamp, 'retry_after': (client.now + timedelta(days=1)).isoformat(),
+                discovery = discover(client, found)
+                record['discovery'] = {**discovery, 'attempts': attempts + int(discovery['attempted']),
+                    'attempt_accounting_version': 2,
+                    'attempted_at': stamp if discovery['attempted'] else prior_discovery.get('attempted_at'),
+                    'retry_after': (client.now + (timedelta(days=1) if discovery['attempted'] else timedelta(hours=1))).isoformat(),
                     'resume_condition': 'maximum_two_attempts_per_binding; then metadata_or_review_policy_change_required'}
                 discovery_jobs += 1
         protocols[ident] = record
@@ -277,7 +298,8 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                               if r['in_current_universe'] and r['status'] == 'Verified'}),
                           'request_count': client.used, 'cache_hits': client.hits,
                           'discovery_jobs_this_run': discovery_jobs,
-                          'protocols_with_discovery_attempt': sum(bool(protocols[i].get('discovery')) for i in rows),
+                          'protocols_with_discovery_attempt': sum(protocols[i].get('discovery', {}).get('attempts', 0) > 0 for i in rows),
+                          'discovery_deferred': sum(protocols[i].get('discovery', {}).get('status') == 'deferred_without_provider_request' for i in rows),
                           'new_protocols': len(rows.keys() - old_rows.keys()),
                           'changed_bindings': sum(protocols[i]['binding_changed'] for i in rows)},
               'errors': client.errors, 'cache_repairs': client.repairs}

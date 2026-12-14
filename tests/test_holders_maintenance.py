@@ -17,6 +17,7 @@ from radar.holders_coingecko import market as cg_market
 from radar.holders_providers import market
 from radar.holders_preview import scan
 from radar.holders_ledger import reconcile
+from radar.holders_workflow_guard import validate_pr
 from test_holders_preview import NOW, doc, old, row
 
 ADDRESS = '0x'+'12'*20
@@ -29,6 +30,14 @@ def seed(directory, rows=None):
 
 
 class SafetyTests(unittest.TestCase):
+    def test_workflow_ref_and_open_draft_guard(self):
+        pr = {'state': 'open', 'draft': True, 'merged': False, 'head': {
+            'ref': 'holders-v2-preview', 'sha': 'abc', 'repo': {'full_name': 'orhmz/defillama-revenue-radar'}}}
+        validate_pr(pr, 'abc')
+        for field, value in [('state','closed'), ('draft',False), ('merged',True)]:
+            with self.assertRaises(ValueError): validate_pr({**pr, field:value}, 'abc')
+        with self.assertRaises(ValueError): validate_pr(pr, 'newer_head')
+
     def test_negative_or_missing_day_cannot_create_episode(self):
         for value in (None, -100, True):
             r = row(a=20000, b=10000)

@@ -8,6 +8,7 @@ import json
 import time
 import urllib.request
 from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 
@@ -57,7 +58,16 @@ class Client:
             except (KeyError, TypeError, ValueError):
                 self.repairs.append({'cache_key': key, 'action': 'discard_corrupt_cache_only'})
                 self.cache['entries'].pop(key, None)
-        failure = self.cache['failures'].get(parsed.hostname)
+        resource_key = 'request:' + key
+        provider_failure = self.cache['failures'].get(parsed.hostname)
+        # Token-specific 404/schema/RPC errors must not stop unrelated tokens.
+        # Older cache versions stored all errors at host scope; ignore those
+        # legacy non-transient host breakers without discarding their evidence.
+        if provider_failure and not (provider_failure.get('scope') == 'provider' or
+                provider_failure.get('http_status') in (429, 500, 502, 503, 504) or
+                provider_failure.get('error') in ('URLError', 'TimeoutError', 'ConnectionError')):
+            provider_failure = None
+        failure = provider_failure or self.cache['failures'].get(resource_key)
         if failure and self.now < datetime.fromisoformat(failure['retry_after']):
             raise Unavailable('Provider cooling down: ' + parsed.hostname)
         raw_body = json.dumps(body).encode() if body is not None else None
@@ -79,26 +89,41 @@ class Client:
                          'data_sha256': digest(data), 'data': data}
                 self.cache['entries'][key] = entry
                 self.cache['failures'].pop(parsed.hostname, None)
+                self.cache['failures'].pop(resource_key, None)
                 return entry
             except (OSError, ValueError, URLError) as exc:
                 retryable = isinstance(exc, (URLError, TimeoutError, ConnectionError))
                 delay = 2 ** attempt
+                requested_wait = 0
                 if isinstance(exc, HTTPError):
                     retryable = exc.code in (429, 500, 502, 503, 504)
                     retry = exc.headers.get('Retry-After', '') if exc.headers else ''
                     if retry:
                         retryable = retryable and retry.isdigit() and int(retry) <= 4
                         delay = int(retry) if retry.isdigit() and int(retry) <= 4 else delay
+                        if retry.isdigit():
+                            requested_wait = min(int(retry), 86400 * 365)
+                        else:
+                            try:
+                                retry_date = parsedate_to_datetime(retry)
+                                requested_wait = max(0, (retry_date - self.now).total_seconds())
+                            except (TypeError, ValueError, OverflowError):
+                                pass
                 if attempt == 0 and retryable:
                     self.sleep(delay)
                     continue
-                prior = self.cache['failures'].get(parsed.hostname, {})
+                provider_wide = isinstance(exc, (URLError, TimeoutError, ConnectionError))
+                if isinstance(exc, HTTPError):
+                    provider_wide = exc.code in (429, 500, 502, 503, 504)
+                failure_key = parsed.hostname if provider_wide else resource_key
+                prior = self.cache['failures'].get(failure_key, {})
                 attempts = min(prior.get('attempts', 0) + 1, 8)
                 failure = {'attempts': attempts, 'error': type(exc).__name__,
+                           'scope': 'provider' if provider_wide else 'resource',
                            'http_status': exc.code if isinstance(exc, HTTPError) else None,
                            'observed_at': self.now.isoformat(),
-                           'retry_after': (self.now + timedelta(seconds=min(86400, 600 * 2**attempts))).isoformat()}
-                self.cache['failures'][parsed.hostname] = failure
+                           'retry_after': (self.now + timedelta(seconds=max(requested_wait, min(86400, 600 * 2**attempts)))).isoformat()}
+                self.cache['failures'][failure_key] = failure
                 self.errors.append({'url': url, **failure})
                 raise Unavailable(type(exc).__name__ + ' reading ' + url) from exc
 

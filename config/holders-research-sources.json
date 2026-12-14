@@ -129,5 +129,30 @@
     "source_sha256": "15c25580e7efa035d8bfec4f21e3b463973e75856998264cc8b2650a13432c0a",
     "context": "Pendle official 1-core Ethereum deployment PENDLE field, not a pool/PT/YT address.",
     "archived_source": "evidence/holders-v2/official/pendle.raw"
+  },
+  {
+    "protocol_ids": [
+      "4449",
+      "5936",
+      "7768",
+      "8404"
+    ],
+    "token_name": "Pump",
+    "symbol": "PUMP",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": "solana:mainnet",
+      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    },
+    "source": "https://pump.fun/docs/custom-pairs",
+    "source_sha256": "8279d48495267b9ec23e3d714109834f6eb917009316f398eacf2776efb26464",
+    "table_selection": {
+      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "network_clause": "All Supported Pair Assets are enabled on the Solana blockchain.",
+      "reviewed_row": "PUMP Pump Golden Fields Partners, Ltd. n/a (native Solana issuance) pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    },
+    "projection_sha256": "4bdcd66413c83e11e71a478e6d8a6157f0383d2089f10e32e0795a885d50e476",
+    "context": "Official Pump Supported Pair Assets document: exact PUMP issuer row, native Solana issuance and explicit Solana network clause; scripts/marketing fields are excluded, not interpreted. Protocol IDs individually matched to DeFiLlama metadata.",
+    "archived_projection": "evidence/holders-v2/official/pump-token-table.json"
   }
 ]

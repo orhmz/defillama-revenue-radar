@@ -15,6 +15,7 @@ from radar.holders_research import candidate, metadata, research, run, validate_
 from radar.holders_networks import NETWORKS, check_contract, capabilities, GENESIS
 from radar.holders_identity import SOLANA
 from radar.holders_mechanism_watch import watch
+from radar.holders_official_table import token_table
 from test_holders_preview import NOW, doc, row
 
 ADDRESS = '0x' + '12' * 20
@@ -154,6 +155,24 @@ class ResearchCacheTests(unittest.TestCase):
         c2 = self.client(limited, c.cache)
         with self.assertRaisesRegex(Unavailable, 'cooling'): c2.read('https://provider.example/other')
         self.assertEqual(len(calls), 1)
+        self.assertEqual(c.cache['failures']['provider.example']['retry_after'], (NOW+timedelta(hours=1)).isoformat())
+
+    def test_one_missing_contract_does_not_block_another_contract(self):
+        def opener(request, **kwargs):
+            if request.full_url.endswith('/missing'):
+                raise HTTPError('url', 404, 'not listed', {}, None)
+            return io.BytesIO(b'{"ok":true}')
+        c = self.client(opener)
+        with self.assertRaises(Unavailable): c.read('https://provider.example/missing')
+        self.assertEqual(c.read('https://provider.example/present')['data'], {'ok': True})
+        with self.assertRaisesRegex(Unavailable, 'cooling'): c.read('https://provider.example/missing')
+
+    def test_retry_after_http_date_is_persisted(self):
+        def opener(*args, **kwargs):
+            raise HTTPError('url',429,'limited',{'Retry-After':'Wed, 02 Dec 2026 12:00:00 GMT'},None)
+        c = self.client(opener)
+        with self.assertRaises(Unavailable): c.read('https://provider.example/data')
+        self.assertEqual(c.cache['failures']['provider.example']['retry_after'], (NOW+timedelta(days=1)).isoformat())
 
     def test_timeout_retry_is_bounded(self):
         calls = []
@@ -212,6 +231,39 @@ class NetworkProofTests(unittest.TestCase):
             def rpc(self, *args): return {'data': '0x', 'observed_at': NOW.isoformat()}
         with self.assertRaises(ValueError):
             check_contract(Fake(), {'rpc_verified_url': 'https://rpc.example', 'chain_id': 1}, ADDRESS)
+
+
+class AttemptAccountingTests(unittest.TestCase):
+    perform = ClassificationTests.perform
+    def test_deferred_attempt_does_not_exhaust_budget_and_old_counter_is_preserved(self):
+        class Cooling(FakeClient):
+            def read(self, url, **kwargs):
+                if 'api.llama.fi' in url:
+                    return super().read(url, **kwargs)
+                raise Unavailable('Provider cooling down: offline.example')
+        first, _ = self.perform(Cooling(), rules=[])
+        d = first['protocols']['1']['discovery']
+        self.assertEqual(d['attempts'], 0)
+        self.assertFalse(d['attempted'])
+        self.assertEqual(first['summary']['protocols_with_discovery_attempt'], 0)
+        d.pop('attempt_accounting_version')
+        d['attempts'] = 1
+        first.pop('checksum')
+        first['checksum'] = digest(first)
+        corrected, _ = self.perform(Cooling(), rules=[], previous=first)
+        self.assertEqual(corrected['protocols']['1']['discovery']['attempts'], 0)
+        self.assertEqual(next(iter(corrected['history'].values()))['prior_discovery']['attempts'], 1)
+
+
+class OfficialTableTests(unittest.TestCase):
+    def test_only_reviewed_table_row_and_explicit_network_context_can_match(self):
+        selection = {'address': ADDRESS, 'network_clause': 'All assets are on Ethereum.',
+                     'reviewed_row': 'TEST Native ' + ADDRESS}
+        html = '<p>All assets are on Ethereum.</p><table><tr><td>TEST</td><td>Native</td><td>'+ADDRESS+'</td></tr></table>'
+        self.assertEqual(token_table(html+'<script>do not execute</script>', selection)['token_row'], selection['reviewed_row'])
+        for bad in (html.replace('Ethereum','Base'), html.replace(ADDRESS,ADDRESS.upper()),
+                    html.replace('Native','Bridged'), html+html):
+            with self.assertRaises(ValueError): token_table(bad, selection)
 
 
 class MechanismWatchTests(unittest.TestCase):
