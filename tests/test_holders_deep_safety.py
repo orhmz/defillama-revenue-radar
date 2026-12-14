@@ -10,6 +10,7 @@ from radar.holders_advance import advance
 from radar.holders_backtest import backtest
 from radar.holders_ledger import event_key, reconcile, validate_state
 from radar.holders_live_validation import validate
+from radar.holders_migration import import_history
 from test_holders_preview import NOW, doc, old, row, scan
 
 
@@ -84,8 +85,19 @@ class LedgerValidationTests(unittest.TestCase):
         state["notification_history"] = {key: {
             "event_id": key, "protocol_id": "1", "kind": "weekly_momentum",
             "period": "2026-11-30", "status": "historical_notification",
-            "notification_eligible": False, "delivery_verified": False}}
+            "notification_eligible": False, "delivery_verified": False, "current_7d_usd": 10000}}
         with self.assertRaisesRegex(ValueError, "historical"):
+            validate_state(state)
+
+    def test_historical_entry_missing_its_revenue_baseline_is_rejected(self):
+        record = {"metric": "dailyHoldersRevenue", "scope": "holders_global", "delivery_verified": True,
+                  "delivery_reference": "offline fixture", "reviewed": True, "source": "offline fixture",
+                  "protocol_id": "1", "chain": "Ethereum", "kind": "weekly_momentum",
+                  "period": "2026-11-30", "current_7d_usd": 10000}
+        state, pending = import_history(self.state, [record])
+        self.assertEqual(pending, [])
+        next(iter(state["notification_history"].values())).pop("current_7d_usd")
+        with self.assertRaisesRegex(ValueError, "amount"):
             validate_state(state)
 
 

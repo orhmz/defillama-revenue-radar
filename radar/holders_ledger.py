@@ -45,7 +45,8 @@ def validate_state(state):
             if not historical and period > last:
                 raise ValueError("Event is after ledger checkpoint")
             amount = event.get("current_7d_usd")
-            if amount is not None and (type(amount) not in (int, float) or not isfinite(amount) or amount < 0):
+            if (historical and amount is None) or (amount is not None and (
+                    type(amount) not in (int, float) or not isfinite(amount) or amount < 0)):
                 raise ValueError("Invalid ledger amount")
             if historical and (event.get("metric") != "dailyHoldersRevenue"
                                or event.get("scope") != "holders_global"
