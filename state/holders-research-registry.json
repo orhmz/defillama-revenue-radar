@@ -1,5 +1,6 @@
 {
   "111": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
       "chain_id": 1,
@@ -8,15 +9,44 @@
     },
     "name": "Aave V2",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Polygon",
+      "Avalanche"
+    ],
     "protocol_id": "111",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "ffeba816559cfbfd10e953a98c78028ea815810a16a4df3e8153464ea9170cb9",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "118": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x56072c95faa701256059aa122697b133aded9279",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/sky-ecosystem/chainlog-ui/main/api/mainnet/active.json",
+      "verified": true
+    },
+    "name": "Sky Lending",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum"
+    ],
+    "protocol_id": "118",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "1599": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
       "chain_id": 1,
@@ -25,15 +55,40 @@
     },
     "name": "Aave V3",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Polygon",
+      "Fantom",
+      "Arbitrum",
+      "Avalanche",
+      "OP Mainnet",
+      "Ethereum",
+      "Metis",
+      "Base",
+      "Gnosis",
+      "BSC",
+      "Scroll",
+      "ZKsync Era",
+      "Linea",
+      "Celo",
+      "Sonic",
+      "Soneium",
+      "Plasma",
+      "Mantle",
+      "MegaETH",
+      "X Layer",
+      "Monad"
+    ],
     "protocol_id": "1599",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "ffeba816559cfbfd10e953a98c78028ea815810a16a4df3e8153464ea9170cb9",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "194": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
       "chain_id": 56,
@@ -42,15 +97,30 @@
     },
     "name": "PancakeSwap AMM",
     "protocol_chain": "BSC",
+    "protocol_execution_chains": [
+      "BSC",
+      "Ethereum",
+      "Polygon zkEVM",
+      "ZKsync Era",
+      "Arbitrum",
+      "Linea",
+      "Base",
+      "opBNB",
+      "Aptos",
+      "Monad",
+      "Robinhood Chain"
+    ],
     "protocol_id": "194",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "BSC"
   },
   "214": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "chain_id": "solana:mainnet",
@@ -59,15 +129,20 @@
     },
     "name": "Raydium AMM",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana"
+    ],
     "protocol_id": "214",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
   },
   "2197": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
       "chain_id": 1,
@@ -76,15 +151,36 @@
     },
     "name": "Uniswap V2",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Arbitrum",
+      "Polygon",
+      "OP Mainnet",
+      "Base",
+      "BSC",
+      "Avalanche",
+      "Zora",
+      "Blast",
+      "Unichain",
+      "Monad",
+      "X Layer",
+      "Ink",
+      "Tempo",
+      "Robinhood Chain",
+      "Arc",
+      "Elysium"
+    ],
     "protocol_id": "2197",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "46bde08dab2a3721dec9da4e48fce0bba34048803c339210b0b3f9163271ea80",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "2198": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
       "chain_id": 1,
@@ -93,15 +189,67 @@
     },
     "name": "Uniswap V3",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Arbitrum",
+      "OP Mainnet",
+      "Polygon",
+      "Celo",
+      "BSC",
+      "ZKsync Era",
+      "Sei",
+      "Taiko",
+      "Scroll",
+      "Rootstock",
+      "Filecoin",
+      "Boba",
+      "Moonbeam",
+      "Manta",
+      "Mantle",
+      "Linea",
+      "Avalanche",
+      "Base",
+      "Polygon zkEVM",
+      "Blast",
+      "Gnosis",
+      "BOB",
+      "Lisk",
+      "Corn",
+      "Unichain",
+      "Hemi",
+      "Saga",
+      "LightLink",
+      "GOAT",
+      "XDC",
+      "Lens",
+      "Telos",
+      "World Chain",
+      "Nibiru",
+      "Plasma",
+      "Monad",
+      "Etherlink",
+      "Sonic",
+      "Zora",
+      "X Layer",
+      "Robinhood Chain",
+      "Ink",
+      "Tempo",
+      "0G",
+      "Arc",
+      "Redbelly",
+      "Elysium"
+    ],
     "protocol_id": "2198",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "46bde08dab2a3721dec9da4e48fce0bba34048803c339210b0b3f9163271ea80",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "2529": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
       "chain_id": 56,
@@ -110,15 +258,22 @@
     },
     "name": "PancakeSwap StableSwap",
     "protocol_chain": "BSC",
+    "protocol_execution_chains": [
+      "BSC",
+      "Ethereum",
+      "Arbitrum"
+    ],
     "protocol_id": "2529",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "BSC"
   },
   "2769": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
       "chain_id": 56,
@@ -127,15 +282,94 @@
     },
     "name": "PancakeSwap AMM V3",
     "protocol_chain": "BSC",
+    "protocol_execution_chains": [
+      "BSC",
+      "Ethereum",
+      "Polygon zkEVM",
+      "ZKsync Era",
+      "Arbitrum",
+      "Linea",
+      "Base",
+      "opBNB",
+      "Solana",
+      "Monad",
+      "Robinhood Chain"
+    ],
     "protocol_id": "2769",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "BSC"
+  },
+  "2994": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/curvefi/curve-js/master/src/constants/network_constants.ts",
+      "verified": true
+    },
+    "name": "crvUSD",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum"
+    ],
+    "protocol_id": "2994",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "3": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/curvefi/curve-js/master/src/constants/network_constants.ts",
+      "verified": true
+    },
+    "name": "Curve DEX",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Polygon",
+      "OP Mainnet",
+      "Gnosis",
+      "Fantom",
+      "Arbitrum",
+      "Avalanche",
+      "Base",
+      "Celo",
+      "Mantle",
+      "BSC",
+      "Fraxtal",
+      "Sonic",
+      "Ink",
+      "Hyperliquid L1",
+      "Plasma",
+      "Unichain",
+      "Monad",
+      "Stable",
+      "Robinhood Chain",
+      "Etherlink"
+    ],
+    "protocol_id": "3",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "319": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
       "chain_id": 1,
@@ -144,15 +378,20 @@
     },
     "name": "Convex Finance",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum"
+    ],
     "protocol_id": "319",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "97f85451f3209856874e74c2100063d9daaa482efc26a1d6b75651ad18f4e1d0",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "382": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x808507121b80c02388fad14726482e061b8da827",
       "chain_id": 1,
@@ -161,15 +400,80 @@
     },
     "name": "Pendle V2",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Arbitrum",
+      "Ethereum",
+      "BSC",
+      "OP Mainnet",
+      "Mantle",
+      "Base",
+      "Berachain",
+      "Sonic",
+      "Hyperliquid L1",
+      "Plasma",
+      "Monad",
+      "X Layer",
+      "Robinhood Chain"
+    ],
     "protocol_id": "382",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "15c25580e7efa035d8bfec4f21e3b463973e75856998264cc8b2650a13432c0a",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "3905": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/smartcontractkit/documentation/main/src/content/resources/link-token-contracts.mdx",
+      "verified": true
+    },
+    "name": "Chainlink Staking",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum"
+    ],
+    "protocol_id": "3905",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "aff6958e367d00e1f0dc6c973e749d899173513f75c5ca7da0c0a0478430fdaa",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "4321": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/curvefi/curve-js/master/src/constants/network_constants.ts",
+      "verified": true
+    },
+    "name": "Curve LlamaLend",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Arbitrum",
+      "OP Mainnet",
+      "Fraxtal",
+      "Sonic"
+    ],
+    "protocol_id": "4321",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "4449": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "chain_id": "solana:mainnet",
@@ -178,15 +482,20 @@
     },
     "name": "pump.fun",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana"
+    ],
     "protocol_id": "4449",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
-      "official_source_sha256": "049e9100034cf8806924993ae7967a0ca716ddf4955e89f6078479da9969f6c5",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "official_source_sha256": "9811b224c4e26dbee7ee04e7d4e8c84cfd31b739262913edde919c70c207a24d",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
   },
   "5690": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
       "chain_id": 1,
@@ -195,15 +504,40 @@
     },
     "name": "Uniswap V4",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Unichain",
+      "OP Mainnet",
+      "Base",
+      "Arbitrum",
+      "Polygon",
+      "Blast",
+      "Zora",
+      "World Chain",
+      "Ink",
+      "Soneium",
+      "Avalanche",
+      "BSC",
+      "Monad",
+      "X Layer",
+      "MegaETH",
+      "Robinhood Chain",
+      "Celo",
+      "Tempo",
+      "Arc",
+      "Elysium"
+    ],
     "protocol_id": "5690",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "46bde08dab2a3721dec9da4e48fce0bba34048803c339210b0b3f9163271ea80",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "5936": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "chain_id": "solana:mainnet",
@@ -212,15 +546,20 @@
     },
     "name": "PumpSwap",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana"
+    ],
     "protocol_id": "5936",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
-      "official_source_sha256": "049e9100034cf8806924993ae7967a0ca716ddf4955e89f6078479da9969f6c5",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "official_source_sha256": "9811b224c4e26dbee7ee04e7d4e8c84cfd31b739262913edde919c70c207a24d",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
   },
   "6074": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "chain_id": "solana:mainnet",
@@ -229,15 +568,20 @@
     },
     "name": "LaunchLab",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana"
+    ],
     "protocol_id": "6074",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
   },
   "6133": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
       "chain_id": 56,
@@ -246,15 +590,23 @@
     },
     "name": "PancakeSwap Infinity",
     "protocol_chain": "BSC",
+    "protocol_execution_chains": [
+      "BSC",
+      "Base",
+      "Arc",
+      "Robinhood Chain"
+    ],
     "protocol_id": "6133",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "BSC"
   },
   "6643": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
       "chain_id": 56,
@@ -263,15 +615,20 @@
     },
     "name": "PancakeSwap Prediction",
     "protocol_chain": "BSC",
+    "protocol_execution_chains": [
+      "BSC"
+    ],
     "protocol_id": "6643",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "BSC"
   },
   "6694": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
       "chain_id": 56,
@@ -280,15 +637,65 @@
     },
     "name": "PancakeSwap Lottery",
     "protocol_chain": "BSC",
+    "protocol_execution_chains": [
+      "BSC"
+    ],
     "protocol_id": "6694",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "BSC"
+  },
+  "6751": {
+    "cross_network_binding_reviewed": true,
+    "identity": {
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+      "chain_id": 1,
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/assetDetails",
+      "verified": true
+    },
+    "name": "Lighter Perps",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "zkLighter"
+    ],
+    "protocol_id": "6751",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "7a37e27a50d7b8243b7c91b5671da015c21c169a38b3fb13588074021a71982a",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "7141": {
+    "cross_network_binding_reviewed": true,
+    "identity": {
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+      "chain_id": 1,
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/assetDetails",
+      "verified": true
+    },
+    "name": "Lighter Spot",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "zkLighter",
+      "Robinhood Chain"
+    ],
+    "protocol_id": "7141",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "7a37e27a50d7b8243b7c91b5671da015c21c169a38b3fb13588074021a71982a",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "7594": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
       "chain_id": 1,
@@ -297,15 +704,23 @@
     },
     "name": "Aave V4",
     "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Avalanche",
+      "Arc",
+      "Base"
+    ],
     "protocol_id": "7594",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "ffeba816559cfbfd10e953a98c78028ea815810a16a4df3e8153464ea9170cb9",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "7768": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "chain_id": "solana:mainnet",
@@ -314,15 +729,90 @@
     },
     "name": "Terminal",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana",
+      "Ethereum",
+      "BSC",
+      "Base"
+    ],
     "protocol_id": "7768",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
-      "official_source_sha256": "049e9100034cf8806924993ae7967a0ca716ddf4955e89f6078479da9969f6c5",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "official_source_sha256": "9811b224c4e26dbee7ee04e7d4e8c84cfd31b739262913edde919c70c207a24d",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
+  },
+  "7883": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x56072c95faa701256059aa122697b133aded9279",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/sky-ecosystem/chainlog-ui/main/api/mainnet/active.json",
+      "verified": true
+    },
+    "name": "Sky Money",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum"
+    ],
+    "protocol_id": "7883",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "8009": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0xd533a949740bb3306d119cc777fa900ba034cd52",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/curvefi/curve-js/master/src/constants/network_constants.ts",
+      "verified": true
+    },
+    "name": "Curve LlamaLend V2",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "OP Mainnet",
+      "Ethereum"
+    ],
+    "protocol_id": "8009",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "8261": {
+    "cross_network_binding_reviewed": true,
+    "identity": {
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+      "chain_id": 1,
+      "source": "https://mainnet.zklighter.elliot.ai/api/v1/assetDetails",
+      "verified": true
+    },
+    "name": "Lighter Robinhood Perps",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Robinhood Chain"
+    ],
+    "protocol_id": "8261",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "7a37e27a50d7b8243b7c91b5671da015c21c169a38b3fb13588074021a71982a",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "8404": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "chain_id": "solana:mainnet",
@@ -331,15 +821,20 @@
     },
     "name": "pump.fun Mobile App",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana"
+    ],
     "protocol_id": "8404",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
-      "official_source_sha256": "049e9100034cf8806924993ae7967a0ca716ddf4955e89f6078479da9969f6c5",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "official_source_sha256": "9811b224c4e26dbee7ee04e7d4e8c84cfd31b739262913edde919c70c207a24d",
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
   },
   "9583": {
+    "cross_network_binding_reviewed": false,
     "identity": {
       "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "chain_id": "solana:mainnet",
@@ -348,12 +843,16 @@
     },
     "name": "Raydium Pool Creation",
     "protocol_chain": "Solana",
+    "protocol_execution_chains": [
+      "Solana"
+    ],
     "protocol_id": "9583",
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-      "retrieved_at": "2026-12-14T17:30:42.788901+00:00"
+      "retrieved_at": "2026-12-14T22:30:19.219863+00:00"
     },
-    "reviewed": true
+    "reviewed": true,
+    "token_network": "Solana"
   }
 }
