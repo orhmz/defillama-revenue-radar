@@ -1,8 +1,7088 @@
 {
   "alerts_enabled": false,
-  "from_day": "2026-12-10",
-  "missing_days": 1,
-  "mode": "gap_rebaseline",
-  "preview_events": [],
-  "to_day": "2026-12-12"
+  "baseline_day": "2026-12-12",
+  "candidates": [
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 246552.0,
+      "current_7d_usd": 1696225.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "118",
+      "name": "Sky Lending",
+      "notification_eligible": false,
+      "previous_7d_usd": 1675964.0,
+      "prior_closed_daily_usd": 247847.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.24,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.24
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "118"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.24,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.24
+      },
+      "rolling": {
+        "total24h": 246552.0,
+        "total30d": 11837254.0,
+        "total7d": 1696225.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 1232.0,
+      "current_7d_usd": 12493.04,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "122",
+      "name": "Nexus Mutual Insurance",
+      "notification_eligible": false,
+      "previous_7d_usd": 8154.0,
+      "prior_closed_daily_usd": 6.04,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 90.64,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 10.64
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "122"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 90.64,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 10.64
+      },
+      "rolling": {
+        "total24h": 1232.0,
+        "total30d": 52826.12,
+        "total7d": 12493.04
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Avalanche",
+        "Arbitrum",
+        "Gnosis",
+        "OP Mainnet",
+        "BSC",
+        "Polygon",
+        "Ethereum"
+      ],
+      "closed_daily_usd": 6413.0,
+      "current_7d_usd": 206918.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "148",
+      "name": "Tornado Cash",
+      "notification_eligible": false,
+      "previous_7d_usd": 80777.0,
+      "prior_closed_daily_usd": 20532.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 20.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Gnosis"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Gnosis"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "148"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 20.0
+      },
+      "rolling": {
+        "total24h": 6390.0,
+        "total30d": 374002.0,
+        "total7d": 206918.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Ethereum",
+        "Polygon zkEVM",
+        "ZKsync Era",
+        "Arbitrum",
+        "Linea",
+        "Base",
+        "opBNB",
+        "Aptos",
+        "Monad",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 32032.0,
+      "current_7d_usd": 195001.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "194",
+      "name": "PancakeSwap AMM",
+      "notification_eligible": false,
+      "previous_7d_usd": 122034.0,
+      "prior_closed_daily_usd": 28300.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 91.96,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 11.96
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Aptos, Linea, Monad, Polygon zkEVM, Robinhood Chain, ZKsync Era, opBNB"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Aptos",
+            "Linea",
+            "Monad",
+            "Polygon zkEVM",
+            "Robinhood Chain",
+            "ZKsync Era",
+            "opBNB"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "194"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 91.96,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 11.96
+      },
+      "rolling": {
+        "total24h": 32032.0,
+        "total30d": 612483.0,
+        "total7d": 195001.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 12957.0,
+      "current_7d_usd": 151052.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "214",
+      "name": "Raydium AMM",
+      "notification_eligible": false,
+      "previous_7d_usd": 212290.0,
+      "prior_closed_daily_usd": 13833.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 50,
+          "maximum_possible": 61.6,
+          "missing": [
+            "mechanism",
+            "evidence",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 11.6
+        },
+        "details": {
+          "market": {
+            "annualized_revenue_usd": 9959523.833333334,
+            "fdv": 622425868,
+            "fdv_yield_pct": 1.6001140610263542,
+            "liquidity": 5178449.07,
+            "liquidity_scope": "largest matching pool only",
+            "market_cap": 302901434,
+            "mc_yield_pct": 3.2880411630317123,
+            "notification_eligible": false,
+            "observed_at": "2026-12-14T05:09:02.715311+00:00",
+            "pair_address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+            "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+            "timestamp_type": "retrieval_time_not_provider_quote_time",
+            "volume_24h": 131257.89,
+            "volume_scope": "selected pool only"
+          }
+        },
+        "errors": {},
+        "market_coverage": {
+          "assessed_chain": "Solana",
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "214"
+      },
+      "research_score": {
+        "coverage_pct": 50,
+        "maximum_possible": 61.6,
+        "missing": [
+          "mechanism",
+          "evidence",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 11.6
+      },
+      "rolling": {
+        "total24h": 13082.0,
+        "total30d": 818591.0,
+        "total7d": 151052.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 2430.0,
+      "current_7d_usd": 123870.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "319",
+      "name": "Convex Finance",
+      "notification_eligible": false,
+      "previous_7d_usd": 22344.0,
+      "prior_closed_daily_usd": 4215.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 20.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "319"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 20.0
+      },
+      "rolling": {
+        "total24h": 2434.0,
+        "total30d": 351238.0,
+        "total7d": 123870.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 2627.0,
+      "current_7d_usd": 6902.62,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "900",
+      "name": "Rocket Pool",
+      "notification_eligible": false,
+      "previous_7d_usd": 2484.67,
+      "prior_closed_daily_usd": 1888.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 20.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "900"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 20.0
+      },
+      "rolling": {
+        "total24h": 2619.0,
+        "total30d": 36563.05,
+        "total7d": 6902.62
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "OP Mainnet",
+        "BSC",
+        "Ethereum",
+        "Linea",
+        "Avalanche",
+        "Polygon",
+        "Solana",
+        "Arbitrum",
+        "Base",
+        "Fantom",
+        "Neon",
+        "Gnosis",
+        "Metis",
+        "Sonic",
+        "Cronos zkEVM",
+        "Abstract",
+        "Berachain",
+        "Data Network",
+        "Hyperliquid L1",
+        "Zircuit",
+        "Flow",
+        "BOB",
+        "Mantle",
+        "Plume Mainnet",
+        "Sophon",
+        "Sei",
+        "Tron",
+        "Plasma",
+        "Injective",
+        "Monad",
+        "Cronos",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 17963.0,
+      "current_7d_usd": 110330.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "1462",
+      "name": "deBridge",
+      "notification_eligible": false,
+      "previous_7d_usd": 76029.0,
+      "prior_closed_daily_usd": 17871.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 89.02,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 9.02
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Abstract, BOB, Berachain, Cronos, Cronos zkEVM, Data Network, Fantom, Flow, Gnosis, Hyperliquid L1, Injective, Linea, Mantle, Metis, Monad, Neon, Plasma, Plume Mainnet, Robinhood Chain, Sei, Sonic, Sophon, Tron, Zircuit"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Abstract",
+            "BOB",
+            "Berachain",
+            "Cronos",
+            "Cronos zkEVM",
+            "Data Network",
+            "Fantom",
+            "Flow",
+            "Gnosis",
+            "Hyperliquid L1",
+            "Injective",
+            "Linea",
+            "Mantle",
+            "Metis",
+            "Monad",
+            "Neon",
+            "Plasma",
+            "Plume Mainnet",
+            "Robinhood Chain",
+            "Sei",
+            "Sonic",
+            "Sophon",
+            "Tron",
+            "Zircuit"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "1462"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 89.02,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 9.02
+      },
+      "rolling": {
+        "total24h": 17963.0,
+        "total30d": 390394.0,
+        "total7d": 110330.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Polygon",
+        "OP Mainnet",
+        "Base",
+        "BSC",
+        "Avalanche",
+        "Zora",
+        "Blast",
+        "Unichain",
+        "Monad",
+        "X Layer",
+        "Ink",
+        "Tempo",
+        "Robinhood Chain",
+        "Arc",
+        "Elysium"
+      ],
+      "closed_daily_usd": 6369.0,
+      "current_7d_usd": 58978.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "2197",
+      "name": "Uniswap V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 151483.0,
+      "prior_closed_daily_usd": 8612.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Arc, Blast, Elysium, Ink, Monad, Robinhood Chain, Tempo, Unichain, X Layer, Zora"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Arc",
+            "Blast",
+            "Elysium",
+            "Ink",
+            "Monad",
+            "Robinhood Chain",
+            "Tempo",
+            "Unichain",
+            "X Layer",
+            "Zora"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "2197"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 6430.0,
+        "total30d": 355900.0,
+        "total7d": 58978.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "OP Mainnet",
+        "Polygon",
+        "Celo",
+        "BSC",
+        "ZKsync Era",
+        "Sei",
+        "Taiko",
+        "Scroll",
+        "Rootstock",
+        "Filecoin",
+        "Boba",
+        "Moonbeam",
+        "Manta",
+        "Mantle",
+        "Linea",
+        "Avalanche",
+        "Base",
+        "Polygon zkEVM",
+        "Blast",
+        "Gnosis",
+        "BOB",
+        "Lisk",
+        "Corn",
+        "Unichain",
+        "Hemi",
+        "Saga",
+        "LightLink",
+        "GOAT",
+        "XDC",
+        "Lens",
+        "Telos",
+        "World Chain",
+        "Nibiru",
+        "Plasma",
+        "Monad",
+        "Etherlink",
+        "Sonic",
+        "Zora",
+        "X Layer",
+        "Robinhood Chain",
+        "Ink",
+        "Tempo",
+        "0G",
+        "Arc",
+        "Redbelly",
+        "Elysium"
+      ],
+      "closed_daily_usd": 47598.0,
+      "current_7d_usd": 835486.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "2198",
+      "name": "Uniswap V3",
+      "notification_eligible": false,
+      "previous_7d_usd": 2273522.0,
+      "prior_closed_daily_usd": 61155.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: 0G, Arc, BOB, Blast, Boba, Celo, Corn, Elysium, Etherlink, Filecoin, GOAT, Gnosis, Hemi, Ink, Lens, LightLink, Linea, Lisk, Manta, Mantle, Monad, Moonbeam, Nibiru, Plasma, Polygon zkEVM, Redbelly, Robinhood Chain, Rootstock, Saga, Scroll, Sei, Sonic, Taiko, Telos, Tempo, Unichain, World Chain, X Layer, XDC, ZKsync Era, Zora"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "0G",
+            "Arc",
+            "BOB",
+            "Blast",
+            "Boba",
+            "Celo",
+            "Corn",
+            "Elysium",
+            "Etherlink",
+            "Filecoin",
+            "GOAT",
+            "Gnosis",
+            "Hemi",
+            "Ink",
+            "Lens",
+            "LightLink",
+            "Linea",
+            "Lisk",
+            "Manta",
+            "Mantle",
+            "Monad",
+            "Moonbeam",
+            "Nibiru",
+            "Plasma",
+            "Polygon zkEVM",
+            "Redbelly",
+            "Robinhood Chain",
+            "Rootstock",
+            "Saga",
+            "Scroll",
+            "Sei",
+            "Sonic",
+            "Taiko",
+            "Telos",
+            "Tempo",
+            "Unichain",
+            "World Chain",
+            "X Layer",
+            "XDC",
+            "ZKsync Era",
+            "Zora"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "2198"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 62573.0,
+        "total30d": 5715363.0,
+        "total7d": 835486.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "OP Mainnet",
+        "Base",
+        "Plasma"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 30715.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "2428",
+      "name": "Metronome Synth",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Plasma"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Plasma"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "2428"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 30715.0,
+        "total7d": 30715.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Ethereum",
+        "Polygon zkEVM",
+        "ZKsync Era",
+        "Arbitrum",
+        "Linea",
+        "Base",
+        "opBNB",
+        "Solana",
+        "Monad",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 14212.0,
+      "current_7d_usd": 173128.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "2769",
+      "name": "PancakeSwap AMM V3",
+      "notification_eligible": false,
+      "previous_7d_usd": 272489.0,
+      "prior_closed_daily_usd": 14784.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Linea, Monad, Polygon zkEVM, Robinhood Chain, ZKsync Era, opBNB"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Linea",
+            "Monad",
+            "Polygon zkEVM",
+            "Robinhood Chain",
+            "ZKsync Era",
+            "opBNB"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "2769"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 14212.0,
+        "total30d": 993995.0,
+        "total7d": 173128.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Arbitrum",
+        "Ethereum"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 0.33,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "3083",
+      "name": "Penpie",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "3083"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 2.79,
+        "total7d": 0.33
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Arbitrum",
+        "Avalanche",
+        "MegaETH"
+      ],
+      "closed_daily_usd": 8041.0,
+      "current_7d_usd": 62629.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "3365",
+      "name": "GMX EVM",
+      "notification_eligible": false,
+      "previous_7d_usd": 129985.0,
+      "prior_closed_daily_usd": 5301.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 50,
+          "maximum_possible": 59.29,
+          "missing": [
+            "mechanism",
+            "evidence",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 9.29
+        },
+        "details": {
+          "market": {
+            "annualized_revenue_usd": 4386679.5,
+            "fdv": 77373226,
+            "fdv_yield_pct": 5.669505753837897,
+            "liquidity": 233245.73,
+            "liquidity_scope": "largest matching pool only",
+            "market_cap": 77373226,
+            "mc_yield_pct": 5.669505753837897,
+            "notification_eligible": false,
+            "observed_at": "2026-12-14T05:09:02.715311+00:00",
+            "pair_address": "0x0A36952Fb8C8dc6daeFB2fADb07C5212f560880e",
+            "source": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+            "timestamp_type": "retrieval_time_not_provider_quote_time",
+            "volume_24h": 9038.8,
+            "volume_scope": "selected pool only"
+          }
+        },
+        "errors": {},
+        "market_coverage": {
+          "assessed_chain": "Arbitrum",
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "MegaETH"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "3365"
+      },
+      "research_score": {
+        "coverage_pct": 50,
+        "maximum_possible": 59.29,
+        "missing": [
+          "mechanism",
+          "evidence",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 9.29
+      },
+      "rolling": {
+        "total24h": 8831.0,
+        "total30d": 360549.0,
+        "total7d": 62629.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Polygon",
+        "Solana"
+      ],
+      "closed_daily_usd": 18129.0,
+      "current_7d_usd": 143613.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "4304",
+      "name": "Geodnet",
+      "notification_eligible": false,
+      "previous_7d_usd": 224013.0,
+      "prior_closed_daily_usd": 20733.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "4304"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 18129.0,
+        "total30d": 707035.0,
+        "total7d": 143613.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 445742.0,
+      "current_7d_usd": 3187502.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "4449",
+      "name": "pump.fun",
+      "notification_eligible": false,
+      "previous_7d_usd": 3070386.0,
+      "prior_closed_daily_usd": 477848.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.76,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.76
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "4449"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.76,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.76
+      },
+      "rolling": {
+        "total24h": 445742.0,
+        "total30d": 14728824.0,
+        "total7d": 3187502.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Base",
+        "Unichain",
+        "OP Mainnet",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 0.28,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "4455",
+      "name": "Arcadia V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Robinhood Chain, Unichain"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Robinhood Chain",
+            "Unichain"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "4455"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 154.59,
+        "total7d": 0.28
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 1382344.0,
+      "current_7d_usd": 15598229.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "5507",
+      "name": "Hyperliquid Perps",
+      "notification_eligible": false,
+      "previous_7d_usd": 31822319.0,
+      "prior_closed_daily_usd": 1177769.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Hyperliquid L1"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "5507"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 1382344.0,
+        "total30d": 92320491.0,
+        "total7d": 15598229.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Unichain",
+        "OP Mainnet",
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Blast",
+        "Zora",
+        "World Chain",
+        "Ink",
+        "Soneium",
+        "Avalanche",
+        "BSC",
+        "Monad",
+        "X Layer",
+        "MegaETH",
+        "Robinhood Chain",
+        "Celo",
+        "Tempo",
+        "Arc",
+        "Elysium"
+      ],
+      "closed_daily_usd": 9820.0,
+      "current_7d_usd": 148364.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "5690",
+      "name": "Uniswap V4",
+      "notification_eligible": false,
+      "previous_7d_usd": 363422.0,
+      "prior_closed_daily_usd": 13795.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Arc, Blast, Celo, Elysium, Ink, MegaETH, Monad, Robinhood Chain, Soneium, Tempo, Unichain, World Chain, X Layer, Zora"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Arc",
+            "Blast",
+            "Celo",
+            "Elysium",
+            "Ink",
+            "MegaETH",
+            "Monad",
+            "Robinhood Chain",
+            "Soneium",
+            "Tempo",
+            "Unichain",
+            "World Chain",
+            "X Layer",
+            "Zora"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "5690"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 10811.0,
+        "total30d": 1004817.0,
+        "total7d": 148364.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 20681.0,
+      "current_7d_usd": 332009.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "5761",
+      "name": "Hyperliquid Spot Orderbook",
+      "notification_eligible": false,
+      "previous_7d_usd": 903706.0,
+      "prior_closed_daily_usd": 20384.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Hyperliquid L1"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "5761"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 20681.0,
+        "total30d": 2526323.0,
+        "total7d": 332009.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Near"
+      ],
+      "closed_daily_usd": 44848.0,
+      "current_7d_usd": 357693.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6225",
+      "name": "NEAR Intents",
+      "notification_eligible": false,
+      "previous_7d_usd": 899554.0,
+      "prior_closed_daily_usd": 45023.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Near"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Near"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "6225"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 44848.0,
+        "total30d": 2076112.0,
+        "total7d": 357693.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 5565.0,
+      "current_7d_usd": 38720.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6359",
+      "name": "SSV Network",
+      "notification_eligible": false,
+      "previous_7d_usd": 40481.0,
+      "prior_closed_daily_usd": 5870.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "6359"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 5531.0,
+        "total30d": 184773.0,
+        "total7d": 38720.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Gnosis",
+        "Base",
+        "BSC",
+        "Polygon",
+        "Arbitrum",
+        "OP Mainnet",
+        "Plasma",
+        "Stellar",
+        "Arc",
+        "Citrea",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 5081.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6402",
+      "name": "BIM Yield",
+      "notification_eligible": false,
+      "previous_7d_usd": 61.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 20.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Arc, Citrea, Gnosis, Plasma, Robinhood Chain, Stellar"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Arc",
+            "Citrea",
+            "Gnosis",
+            "Plasma",
+            "Robinhood Chain",
+            "Stellar"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "6402"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 20.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 6563.0,
+        "total7d": 5081.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC"
+      ],
+      "closed_daily_usd": 6866.0,
+      "current_7d_usd": 57668.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6643",
+      "name": "PancakeSwap Prediction",
+      "notification_eligible": false,
+      "previous_7d_usd": 71889.0,
+      "prior_closed_daily_usd": 7839.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "6643"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 6818.0,
+        "total30d": 259004.0,
+        "total7d": 57668.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Aster"
+      ],
+      "closed_daily_usd": 76906.0,
+      "current_7d_usd": 976005.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6735",
+      "name": "Aster Spot",
+      "notification_eligible": false,
+      "previous_7d_usd": 699986.0,
+      "prior_closed_daily_usd": 109491.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 87.89,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 7.89
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Aster"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Aster"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "6735"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 87.89,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 7.89
+      },
+      "rolling": {
+        "total24h": 73377.0,
+        "total30d": 3442933.0,
+        "total7d": 976005.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "zkLighter"
+      ],
+      "closed_daily_usd": 44958.0,
+      "current_7d_usd": 1622647.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6751",
+      "name": "Lighter Perps",
+      "notification_eligible": false,
+      "previous_7d_usd": 2558533.0,
+      "prior_closed_daily_usd": 41908.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: zkLighter"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "zkLighter"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "6751"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 44958.0,
+        "total30d": 6165998.0,
+        "total7d": 1622647.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Avalanche"
+      ],
+      "closed_daily_usd": 8574.0,
+      "current_7d_usd": 90537.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6854",
+      "name": "Pharaoh V3",
+      "notification_eligible": false,
+      "previous_7d_usd": 184319.0,
+      "prior_closed_daily_usd": 12532.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "6854"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 8810.0,
+        "total30d": 557319.0,
+        "total7d": 90537.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 85421.0,
+      "current_7d_usd": 585338.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6893",
+      "name": "ORE Protocol",
+      "notification_eligible": false,
+      "previous_7d_usd": 506539.0,
+      "prior_closed_daily_usd": 85407.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 83.11,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 3.11
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "6893"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 83.11,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 3.11
+      },
+      "rolling": {
+        "total24h": 85421.0,
+        "total30d": 2485931.0,
+        "total7d": 585338.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "THORChain",
+        "Terra Classic",
+        "Ethereum",
+        "BSC",
+        "Bitcoin",
+        "Litecoin",
+        "Bitcoincash",
+        "CosmosHub",
+        "Doge",
+        "Avalanche",
+        "Polkadot",
+        "Dash",
+        "Arbitrum",
+        "Mayachain",
+        "Radix",
+        "Solana",
+        "Base",
+        "XRPL",
+        "Tron",
+        "Zcash",
+        "OP Mainnet",
+        "Near",
+        "Polygon",
+        "Monad",
+        "Sui",
+        "X Layer",
+        "Berachain",
+        "Gnosis",
+        "Starknet",
+        "Cardano",
+        "TON",
+        "Stellar",
+        "ALEO",
+        "Robinhood Chain",
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 5287.0,
+      "current_7d_usd": 52888.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "6941",
+      "name": "THORSwap",
+      "notification_eligible": false,
+      "previous_7d_usd": 126783.0,
+      "prior_closed_daily_usd": 3326.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: ALEO, Berachain, Bitcoin, Bitcoincash, Cardano, CosmosHub, Dash, Doge, Gnosis, Hyperliquid L1, Litecoin, Mayachain, Monad, Near, Polkadot, Radix, Robinhood Chain, Starknet, Stellar, Sui, THORChain, TON, Terra Classic, Tron, X Layer, XRPL, Zcash"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "ALEO",
+            "Berachain",
+            "Bitcoin",
+            "Bitcoincash",
+            "Cardano",
+            "CosmosHub",
+            "Dash",
+            "Doge",
+            "Gnosis",
+            "Hyperliquid L1",
+            "Litecoin",
+            "Mayachain",
+            "Monad",
+            "Near",
+            "Polkadot",
+            "Radix",
+            "Robinhood Chain",
+            "Starknet",
+            "Stellar",
+            "Sui",
+            "THORChain",
+            "TON",
+            "Terra Classic",
+            "Tron",
+            "X Layer",
+            "XRPL",
+            "Zcash"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "6941"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 5287.0,
+        "total30d": 347143.0,
+        "total7d": 52888.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": null,
+      "day": "2026-12-13",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "7161",
+      "name": "Backpack SOL",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "7161"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.0,
+        "total7d": 0.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 6931.0,
+      "current_7d_usd": 96967.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "7209",
+      "name": "nest CL",
+      "notification_eligible": false,
+      "previous_7d_usd": 346616.0,
+      "prior_closed_daily_usd": 5875.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Hyperliquid L1"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "7209"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 6931.0,
+        "total30d": 875018.0,
+        "total7d": 96967.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Monad",
+        "Base",
+        "Avalanche",
+        "Ethereum",
+        "BSC",
+        "Arbitrum",
+        "Mantle",
+        "Solana",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 1.33,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "7447",
+      "name": "Printr",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.01,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Mantle, Monad, Robinhood Chain"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Mantle",
+            "Monad",
+            "Robinhood Chain"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "7447"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 81.02,
+        "total7d": 1.33
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Base"
+      ],
+      "closed_daily_usd": 33666.0,
+      "current_7d_usd": 847074.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "7891",
+      "name": "Venice",
+      "notification_eligible": false,
+      "previous_7d_usd": 190780.0,
+      "prior_closed_daily_usd": 32874.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 20.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "7891"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 20.0
+      },
+      "rolling": {
+        "total24h": 33904.0,
+        "total30d": 1433557.0,
+        "total7d": 847074.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 7736.0,
+      "current_7d_usd": 123749.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "7966",
+      "name": "Render Network BME",
+      "notification_eligible": false,
+      "previous_7d_usd": 171016.0,
+      "prior_closed_daily_usd": 5057.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "7966"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 7983.0,
+        "total30d": 432517.0,
+        "total7d": 123749.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 9.73,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "8292",
+      "name": "Fake World Assets V1",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "8292"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 13.440000000000001,
+        "total7d": 9.73
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-13",
+      "flags": [
+        "incomplete_history"
+      ],
+      "id": "8450",
+      "name": "StonkFun",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 0,
+          "maximum_possible": 100.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "momentum",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": []
+        },
+        "notification_eligible": false,
+        "protocol_id": "8450"
+      },
+      "research_score": {
+        "coverage_pct": 0,
+        "maximum_possible": 100.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "momentum",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 25395.0,
+        "total30d": 693624.0,
+        "total7d": 131044.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Arc",
+        "OP Mainnet",
+        "Arbitrum",
+        "Ethereum",
+        "Robinhood Chain",
+        "Ink",
+        "Base",
+        "Elysium"
+      ],
+      "closed_daily_usd": 135084.0,
+      "current_7d_usd": 1381723.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "8691",
+      "name": "Aero Slipstream",
+      "notification_eligible": false,
+      "previous_7d_usd": 2293848.0,
+      "prior_closed_daily_usd": 120962.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Arc, Elysium, Ink, Robinhood Chain"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Arc",
+            "Elysium",
+            "Ink",
+            "Robinhood Chain"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "8691"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 148135.0,
+        "total30d": 7885648.0,
+        "total7d": 1381723.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Derive V3"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 174200.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "8931",
+      "name": "Derive V3 Options",
+      "notification_eligible": false,
+      "previous_7d_usd": 104492.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 93.34,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 13.34
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Derive V3"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Derive V3"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "8931"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 93.34,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 13.34
+      },
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 556463.0,
+        "total7d": 174200.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 5904.0,
+      "current_7d_usd": 42109.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "8941",
+      "name": "Hyperliquid Outcomes",
+      "notification_eligible": false,
+      "previous_7d_usd": 47357.0,
+      "prior_closed_daily_usd": 6126.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.0,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.0
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Hyperliquid L1"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Hyperliquid L1"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "8941"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.0,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.0
+      },
+      "rolling": {
+        "total24h": 5904.0,
+        "total30d": 214948.0,
+        "total7d": 42109.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Off Chain"
+      ],
+      "closed_daily_usd": 22020.0,
+      "current_7d_usd": 1714788.0,
+      "day": "2026-12-13",
+      "flags": [],
+      "id": "9065",
+      "name": "Papertrade",
+      "notification_eligible": false,
+      "previous_7d_usd": 1676230.0,
+      "prior_closed_daily_usd": 10199.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "research_evidence": {
+        "assessment": {
+          "coverage_pct": 20,
+          "maximum_possible": 80.46,
+          "missing": [
+            "mechanism",
+            "valuation_yield",
+            "evidence",
+            "liquidity",
+            "tokenomics"
+          ],
+          "model": "preview_v1",
+          "notification_eligible": false,
+          "priority": "low_or_incomplete",
+          "score": 0.46
+        },
+        "details": {},
+        "errors": {
+          "market_fetch": "No reviewed token mapping; market coverage unknown; unsupported protocol chains: Off Chain"
+        },
+        "market_coverage": {
+          "assessed_chain": null,
+          "protocol_wide_verified": false,
+          "unsupported_chains": [
+            "Off Chain"
+          ]
+        },
+        "notification_eligible": false,
+        "protocol_id": "9065"
+      },
+      "research_score": {
+        "coverage_pct": 20,
+        "maximum_possible": 80.46,
+        "missing": [
+          "mechanism",
+          "valuation_yield",
+          "evidence",
+          "liquidity",
+          "tokenomics"
+        ],
+        "model": "preview_v1",
+        "notification_eligible": false,
+        "priority": "low_or_incomplete",
+        "score": 0.46
+      },
+      "rolling": {
+        "total24h": 136512.0,
+        "total30d": 7029051.0,
+        "total7d": 1714788.0
+      },
+      "tier": "strong"
+    }
+  ],
+  "coverage": {
+    "complete_14d_protocols": 982,
+    "daily_window_end": "2026-12-13",
+    "daily_window_start": "2026-11-14",
+    "incomplete_14d_protocols": 385,
+    "metadata_protocols": 1426,
+    "product_protocols": 1367,
+    "scope": "Source metadata and observed daily history; missing protocol days are unknown",
+    "with_recent_daily_observation": 1058
+  },
+  "day": "2026-12-13",
+  "mode": "preview",
+  "observations": {
+    "1028": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1044": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1053": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1108": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "111": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1115": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "113": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "114": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1140": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "115": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "116": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "118": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1181": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "119": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1207": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "122": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "1229": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1241": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1262": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1303": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1320": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1339": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1351": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1377": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1397": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1452": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "146": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1461": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1462": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "1466": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "148": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "1494": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "150": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1544": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1546": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1554": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1568": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1584": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1594": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1599": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1635": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1642": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1660": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1700": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "172": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1738": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1765": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1773": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1788": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1792": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1807": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1812": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "182": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1823": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1883": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1895": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1896": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1918": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "1962": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1979": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1995": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "202": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2038": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "204": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2076": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "212": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2139": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "214": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2169": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2179": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2197": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2198": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "220": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2221": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2237": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2239": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "225": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2252": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2254": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "228": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2289": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2307": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2308": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2309": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2332": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2378": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2385": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2393": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2400": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2402": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2417": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2428": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "2433": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2454": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "246": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2467": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2469": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2487": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "249": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2511": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2519": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2529": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2535": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2542": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2602": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2608": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2610": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2611": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2626": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2641": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2644": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "265": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2675": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2685": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2695": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "270": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2706": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2727": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2760": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2769": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "277": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2776": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "278": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2822": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "283": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2832": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2833": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2837": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2842": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2858": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2864": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2901": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2904": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2906": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2910": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "292": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2926": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2928": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2929": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2931": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2946": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2950": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2954": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2959": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2962": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2968": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2974": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2977": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2994": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2995": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3005": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3032": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3041": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "306": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3060": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3083": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "3096": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3106": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3107": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3180": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "3191": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3193": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3233": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3243": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3257": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "326": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3264": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "327": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3281": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3291": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3300": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3320": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3323": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3325": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3328": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3333": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3336": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3345": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3354": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3355": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3361": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3365": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3376": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3377": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3388": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "340": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3408": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3421": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3439": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3450": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3468": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "347": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3481": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3489": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3498": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3499": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3502": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3507": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3515": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3528": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3548": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3564": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3575": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3602": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3620": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3667": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3672": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3693": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3711": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3722": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3723": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3758": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3790": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3791": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3792": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3801": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3883": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3888": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3905": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3908": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3912": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3914": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3921": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3924": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3933": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3944": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3946": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3973": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "398": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3985": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4009": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4019": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4025": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4043": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "405": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4063": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4067": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4072": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4077": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4078": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4091": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4108": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4116": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "412": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4133": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4146": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4154": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4227": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4249": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4257": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4274": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4285": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4287": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4295": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4304": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4321": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4333": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4339": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4366": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4367": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4368": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4371": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4372": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4373": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4376": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "438": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4411": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4420": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4429": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4432": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4448": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4449": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4455": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "4457": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "447": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4473": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4477": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "449": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4512": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4518": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4524": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4553": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "458": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4580": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4582": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4583": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4606": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4620": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "467": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "468": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4691": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4705": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4720": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4721": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4725": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4727": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4734": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4741": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "475": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4752": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4794": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4812": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4821": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4822": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "483": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "484": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4860": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4863": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4867": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4871": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4879": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4881": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4888": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4909": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4915": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4916": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4921": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "494": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4959": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4977": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4978": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4988": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4994": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4996": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5006": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5010": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5016": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5035": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "504": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5044": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5046": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5061": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5065": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5066": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5097": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5131": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5139": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5143": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5158": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5181": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5199": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5223": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5241": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5272": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5280": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5286": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5294": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5295": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5298": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5307": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5309": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5312": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5317": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "534": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5344": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "535": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5350": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5362": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5366": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5369": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5381": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5391": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5392": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5417": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5424": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5432": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5446": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5472": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5491": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5492": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5504": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5505": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5507": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5535": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5551": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5554": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5570": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5575": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5577": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5591": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5600": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5608": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5611": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5619": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5627": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5647": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5671": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5678": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5679": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5682": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5688": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5689": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5690": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5721": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5728": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5743": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5744": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5754": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5760": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5761": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5766": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "577": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5777": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5789": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5795": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5796": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5798": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5807": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5836": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5837": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5865": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5867": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "587": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5871": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5876": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5880": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "589": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5907": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5921": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5934": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5936": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5940": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5948": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "595": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5954": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5963": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5964": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5966": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5970": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5982": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5989": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6000": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6004": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6012": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6014": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6022": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6034": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6050": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6056": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6065": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6069": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6074": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6084": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6085": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6102": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6121": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6122": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6129": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6130": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6133": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6147": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6155": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6159": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6168": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6169": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6179": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6184": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6212": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6225": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6228": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6243": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6245": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6250": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6255": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "626": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6275": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6281": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6282": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6283": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6286": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6288": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6289": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6290": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6294": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6297": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6312": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6325": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6340": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6345": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6349": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6350": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6365": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6372": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6373": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6395": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6402": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6407": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6413": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6430": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6431": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6441": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6447": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6466": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6500": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6501": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6502": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6506": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6515": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6522": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6533": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6536": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6551": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6554": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6563": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "657": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6576": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6579": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6582": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6584": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "659": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6592": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6608": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6613": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6622": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6631": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6633": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6639": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6643": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6660": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6663": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6664": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6671": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6672": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6675": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6684": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6686": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6692": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6694": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6712": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6722": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6735": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6736": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6738": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6743": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6753": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6760": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6765": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6790": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6795": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6798": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "680": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6809": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6821": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6824": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6825": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6826": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6835": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6836": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6840": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6841": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6854": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6865": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6866": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6869": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6880": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6889": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6892": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6893": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6907": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6919": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6924": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6926": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6933": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6937": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6940": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6941": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6945": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6947": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6974": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6976": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6983": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6985": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7005": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7012": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7018": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7020": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7024": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7041": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7051": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7064": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7077": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7100": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7125": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7130": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7136": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7141": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7144": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7158": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7167": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7183": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7188": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7197": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7209": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7220": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7224": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7244": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7261": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7270": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "728": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7297": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7298": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7307": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7340": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7348": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7360": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7362": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7381": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7386": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7405": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7406": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7423": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7430": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7433": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7437": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7447": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "7449": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7466": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7468": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7469": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7476": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7478": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7484": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7486": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7496": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7510": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7524": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7543": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7546": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7559": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7566": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7570": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7571": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7574": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7575": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7578": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7591": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7594": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7599": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7604": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7611": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7613": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7622": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7625": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7647": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7649": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7655": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7659": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7706": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7715": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7718": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7747": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7749": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7750": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7758": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7759": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7762": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7763": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7768": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7779": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7780": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7832": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7837": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7838": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7857": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7858": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7859": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7868": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7870": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7876": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7883": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7891": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "7896": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7899": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7910": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7918": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7919": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7930": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7933": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7938": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "794": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7955": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7958": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7961": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7963": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7966": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8009": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8010": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8022": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8034": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8036": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8037": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8043": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8044": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8057": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8058": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8067": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8105": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8109": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8113": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8123": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8158": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8161": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8198": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8200": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8201": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8205": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8206": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8209": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8225": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8227": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8229": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8235": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8241": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8242": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8250": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8256": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8258": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8259": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8261": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8264": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8268": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8286": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8290": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8292": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "8295": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8296": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "831": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8310": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8313": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8318": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8339": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8345": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8348": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8350": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8356": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8366": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8379": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8386": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8400": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8405": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8422": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8434": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8440": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8446": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8452": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8454": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8462": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8463": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8482": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8484": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8496": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8500": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8512": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8524": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8538": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "854": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8559": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8571": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8573": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8577": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8579": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8582": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8584": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8590": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8602": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8612": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8619": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8629": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8631": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8634": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8640": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8651": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8656": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8670": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8674": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8678": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8687": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8691": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8700": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8706": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8711": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8719": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8720": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8721": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8727": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8730": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8733": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8734": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8736": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8740": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8743": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8746": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8752": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8755": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8762": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8764": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8767": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8768": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8775": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8787": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8790": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8797": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8802": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8814": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8821": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8824": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8827": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8838": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "885": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8857": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8858": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8878": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8880": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8884": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8890": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8893": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8897": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8898": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8899": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8915": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8930": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8931": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "8932": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "894": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8941": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "896": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "900": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "9065": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9072": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9079": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9080": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9082": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9083": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9100": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9103": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "911": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9123": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9124": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9128": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9129": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9130": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9131": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9140": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9141": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9145": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9149": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9151": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9154": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9163": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9169": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9172": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9182": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9183": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9186": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9188": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9205": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9207": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9208": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9228": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9233": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "924": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9244": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9258": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9262": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9263": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9296": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9313": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9320": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9322": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9328": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9330": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9334": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9335": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9336": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9353": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9367": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9374": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9377": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9381": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9386": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9388": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9397": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9398": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9399": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9406": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9415": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9419": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9425": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9426": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9432": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9446": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9452": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9460": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9476": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9492": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9494": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9511": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9513": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9516": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9519": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9520": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9522": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9528": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9531": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9533": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9534": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9556": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9578": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9581": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9592": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "chain#dexalot": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "chain#xrpl": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    }
+  },
+  "preview_events": [
+    {
+      "current_7d_usd": 30715.0,
+      "event_id": "3f6702b91120b3e960d144635c1d3ef05eef3b5ce989bdb6297e61b62554bd91",
+      "first_period": "2026-12-13",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "2428",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 0.28,
+      "event_id": "fd355571e4c34dc4a58002abf2798e3a7d25a3a6a0bb665bc1ca51d0e656fce2",
+      "first_period": "2026-12-13",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "4455",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1.33,
+      "event_id": "42e3fdc9b228d8543e8168a0fc95a1b869e2d54f322d10d2deea17470f1420d0",
+      "first_period": "2026-12-13",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "7447",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 174200.0,
+      "event_id": "8ec86160a38f23407b2d4f985422dbd9ac382dd7a0d7977654efebbdb87a1142",
+      "first_period": "2026-12-13",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8931",
+      "status": "preview_unverified"
+    }
+  ],
+  "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue"
 }
