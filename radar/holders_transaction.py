@@ -7,7 +7,7 @@ from .holders_ledger import save
 
 JOURNAL = "holders-transaction.json"
 ALLOWED = {"holders-current.json", "holders-previous.json", "holders-preview.json",
-           "holders-report.json", "holders-gap-review.json"}
+           "holders-report.json", "holders-gap-review.json", "holders-gap-history.json"}
 
 
 def sync_directory(directory):

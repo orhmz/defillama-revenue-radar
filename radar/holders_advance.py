@@ -8,6 +8,16 @@ from .holders_ledger import load, save, reconcile
 from .holders_enrich import enrich
 from .holders_transaction import locked, commit
 from .holders_backtest import backtest
+from .holders_gap_history import FILENAME as GAP_HISTORY, updated_history
+
+
+def _persist(directory, records):
+    history = updated_history(directory, records.get("holders-gap-review.json"),
+                              records.get("holders-report.json"))
+    if history is not None:
+        records[GAP_HISTORY] = history
+    if records:
+        commit(directory, records)
 
 def advance(incoming, directory, now):
     with locked(directory):
@@ -40,6 +50,7 @@ def _advance(incoming, directory, now):
                 changes.append({"id":ident,"changes":fields})
         if changes:
             save(directory/"holders-revision.json",{"day":day.isoformat(),"fetched_at":f["fetched_at_utc"],"changes":changes,"alerts_enabled":False})
+        _persist(directory, {})
         return "same_period_preserved"
     if day-prior!=timedelta(days=1):
         if day<prior:
@@ -59,7 +70,7 @@ def _advance(incoming, directory, now):
         review["requested_from_day"]=(prior+timedelta(days=1)).isoformat()
         review["uncovered_days"]=[(prior+timedelta(days=i)).isoformat() for i in range(1,(day-prior).days+1)
                                   if (prior+timedelta(days=i)).isoformat() not in {d["day"] for d in review["days"]}]
-        commit(directory,{"holders-previous.json":old,"holders-report.json":recovery,
+        _persist(directory,{"holders-previous.json":old,"holders-report.json":recovery,
                           "holders-preview.json":{**state,"last_day":day.isoformat(),"quiet":{}},
                           "holders-current.json":incoming,"holders-gap-review.json":review})
         return "gap_rebaseline"
@@ -76,7 +87,7 @@ def _advance(incoming, directory, now):
         row["research_evidence"]=assessment
         row["notification_eligible"]=False
     report["preview_events"]=events
-    commit(directory,{"holders-previous.json":old,"holders-report.json":report,
+    _persist(directory,{"holders-previous.json":old,"holders-report.json":report,
                       "holders-preview.json":updated,"holders-current.json":incoming})
     return "advanced_preview"
 
