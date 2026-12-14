@@ -11,7 +11,7 @@ ALLOWED = {"holders-current.json", "holders-previous.json", "holders-preview.jso
            "holders-report.json", "holders-gap-review.json", "holders-gap-history.json",
            "holders-research.json", "holders-research-cache.json", "holders-research-registry.json",
            "holders-health.json", "holders-run-history.json", "holders-gap-provenance.json",
-           "holders-mechanism-watch.json"}
+           "holders-mechanism-watch.json", "holders-ci-health.json"}
 
 
 def sync_directory(directory):

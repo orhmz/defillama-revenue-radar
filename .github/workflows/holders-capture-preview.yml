@@ -52,6 +52,7 @@ jobs:
           cp config/holders-identity-registry.json checkpoint-repo/state/holders-identity-registry.json
           python -m radar.holders_shadow checkpoint-repo/state
           python -m radar.holders_mechanism_watch checkpoint-repo/state
+          python -m radar.holders_ci_health checkpoint-repo/state
       - name: Persist validated capture only
         run: |
           cd checkpoint-repo
@@ -70,13 +71,14 @@ jobs:
           import json, os
           from pathlib import Path
           result = json.loads(Path('out/completion.json').read_text())
+          ci_health = json.loads(Path('checkpoint-repo/state/holders-ci-health.json').read_text())
           receipt = {'run_id': os.environ['GITHUB_RUN_ID'], 'code_sha': os.environ['GITHUB_SHA'],
               'previous_state_sha': os.environ['HOLDERS_PREVIOUS_STATE_SHA'],
               'resulting_state_sha': Path('out/resulting-state-sha.txt').read_text().strip(),
               'run_url': os.environ['GITHUB_SERVER_URL']+'/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID'],
-              'completion': result, 'device_delivery_verified': False}
+              'completion': result, 'ci_health_status': ci_health['status'], 'device_delivery_verified': False}
           Path('out/commit-receipt.json').write_text(json.dumps(receipt, indent=2))
-          raise SystemExit(1 if result['critical_provider_failure'] else 0)
+          raise SystemExit(1 if result['critical_provider_failure'] or ci_health['source_status'] != 'observed' else 0)
           PY
       - name: Preserve preview evidence
         if: always()
