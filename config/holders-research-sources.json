@@ -154,5 +154,123 @@
     "projection_sha256": "4bdcd66413c83e11e71a478e6d8a6157f0383d2089f10e32e0795a885d50e476",
     "context": "Official Pump Supported Pair Assets document: exact PUMP issuer row, native Solana issuance and explicit Solana network clause; scripts/marketing fields are excluded, not interpreted. Protocol IDs individually matched to DeFiLlama metadata.",
     "archived_projection": "evidence/holders-v2/official/pump-token-table.json"
+  },
+  {
+    "protocol_ids": [
+      "6751",
+      "7141",
+      "8261"
+    ],
+    "token_name": "Lighter Infrastructure Token",
+    "symbol": "LIT",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
+    },
+    "source": "https://mainnet.zklighter.elliot.ai/api/v1/assetDetails",
+    "json_selection": {
+      "path": [
+        "asset_details"
+      ],
+      "match": {
+        "asset_id": 2
+      },
+      "expected": {
+        "asset_id": 2,
+        "symbol": "LIT",
+        "l1_decimals": 18,
+        "l1_address": "0x232CE3bd40fCd6f80f3d55A522d03f25Df784Ee2"
+      }
+    },
+    "context": "Official Lighter mainnet asset ID 2 is LIT; L1 address and decimals are pinned. Token issuance on Ethereum is separate from protocol execution on zkLighter/Robinhood. Not the testnet address in an unrelated documentation table.",
+    "allow_cross_network_market": true,
+    "additional_sources": [
+      {
+        "source": "https://mainnet.zklighter.elliot.ai/api/v1/layer1BasicInfo",
+        "json_selection": {
+          "path": [
+            "l1_providers"
+          ],
+          "match": {
+            "chainId": 1
+          },
+          "expected": {
+            "chainId": 1,
+            "networkId": 1
+          }
+        },
+        "context": "Official Lighter MAINNET API confirms L1 Ethereum chainId/networkId 1. latestBlockNumber=0 is not used as a valid block proof.",
+        "source_sha256": "d36c31564aaa9c8ffeb03ed8780ce8059edd10bc318863806079525183535815",
+        "projection_sha256": "e7077708d5f14a51435bed8508ad781e60ec3555e6dd9868628776e93da043e2"
+      }
+    ],
+    "source_sha256": "a881c852d47db0367ad71fa5be030edc793b0bb3cc6115e9780816452e4ac223",
+    "projection_sha256": "df4cc73181b447ecaf7c4854db8c2d6e55be8aa2873892725a421ada15a87493"
+  },
+  {
+    "protocol_ids": [
+      "118",
+      "7883"
+    ],
+    "token_name": "Sky",
+    "symbol": "SKY",
+    "token_form": "migrated",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x56072c95faa701256059aa122697b133aded9279"
+    },
+    "source": "https://raw.githubusercontent.com/sky-ecosystem/chainlog-ui/main/api/mainnet/active.json",
+    "source_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
+    "json_selection": {
+      "path": [],
+      "expected": {
+        "SKY": "0x56072C95FAA701256059aa122697B133aDEd9279",
+        "MCD_GOV": "0x56072C95FAA701256059aa122697B133aDEd9279",
+        "MKR": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+        "MKR_SKY": "0xA1Ea1bA18E88C381C724a75F23a130420C403f9a"
+      }
+    },
+    "projection_sha256": "75e21eaf7ed8eb03fccb18290d26ed5f473ada3cfbdd82d5e2463754d371b5b0",
+    "context": "Sky official Ethereum mainnet chainlog: SKY and current MCD_GOV match; MKR predecessor and MKR_SKY converter are distinct. Migration documentation reviewed; no migration transaction claimed.",
+    "migration": {
+      "predecessor_address": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+      "converter_address": "0xA1Ea1bA18E88C381C724a75F23a130420C403f9a",
+      "source": "https://developers.sky.money/guides/upgrades/migrate-old-mkr-to-mkr/",
+      "execution_verified": false
+    }
+  },
+  {
+    "protocol_ids": [
+      "3",
+      "2994",
+      "4321",
+      "8009"
+    ],
+    "token_name": "Curve DAO",
+    "symbol": "CRV",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0xd533a949740bb3306d119cc777fa900ba034cd52"
+    },
+    "source": "https://raw.githubusercontent.com/curvefi/curve-js/master/src/constants/network_constants.ts",
+    "source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
+    "context": "Official Curve SDK ALIASES_ETHEREUM.crv; crvUSD and veCRV are distinct contracts, not selected as CRV token."
+  },
+  {
+    "protocol_ids": [
+      "3905"
+    ],
+    "token_name": "Chainlink",
+    "symbol": "LINK",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x514910771af9ca656af840dff83e8264ecf986ca"
+    },
+    "source": "https://raw.githubusercontent.com/smartcontractkit/documentation/main/src/content/resources/link-token-contracts.mdx",
+    "source_sha256": "aff6958e367d00e1f0dc6c973e749d899173513f75c5ca7da0c0a0478430fdaa",
+    "context": "Official Chainlink LINK Token Contracts documentation, Ethereum Mainnet section: chain ID 1, exact LINK address and token role. Wrapped/bridged LINK on other networks is not selected."
   }
 ]

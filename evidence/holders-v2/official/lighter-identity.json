@@ -1,0 +1,66 @@
+{
+  "rule": {
+    "protocol_ids": [
+      "6751",
+      "7141",
+      "8261"
+    ],
+    "token_name": "Lighter Infrastructure Token",
+    "symbol": "LIT",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
+    },
+    "source": "https://mainnet.zklighter.elliot.ai/api/v1/assetDetails",
+    "json_selection": {
+      "path": [
+        "asset_details"
+      ],
+      "match": {
+        "asset_id": 2
+      },
+      "expected": {
+        "asset_id": 2,
+        "symbol": "LIT",
+        "l1_decimals": 18,
+        "l1_address": "0x232CE3bd40fCd6f80f3d55A522d03f25Df784Ee2"
+      }
+    },
+    "context": "Official Lighter mainnet asset ID 2 is LIT; L1 address and decimals are pinned. Token issuance on Ethereum is separate from protocol execution on zkLighter/Robinhood. Not the testnet address in an unrelated documentation table.",
+    "allow_cross_network_market": true,
+    "additional_sources": [
+      {
+        "source": "https://mainnet.zklighter.elliot.ai/api/v1/layer1BasicInfo",
+        "json_selection": {
+          "path": [
+            "l1_providers"
+          ],
+          "match": {
+            "chainId": 1
+          },
+          "expected": {
+            "chainId": 1,
+            "networkId": 1
+          }
+        },
+        "context": "Official Lighter MAINNET API confirms L1 Ethereum chainId/networkId 1. latestBlockNumber=0 is not used as a valid block proof.",
+        "source_sha256": "d36c31564aaa9c8ffeb03ed8780ce8059edd10bc318863806079525183535815",
+        "projection_sha256": "e7077708d5f14a51435bed8508ad781e60ec3555e6dd9868628776e93da043e2"
+      }
+    ],
+    "source_sha256": "a881c852d47db0367ad71fa5be030edc793b0bb3cc6115e9780816452e4ac223",
+    "projection_sha256": "df4cc73181b447ecaf7c4854db8c2d6e55be8aa2873892725a421ada15a87493"
+  },
+  "identity_projection": {
+    "asset_id": 2,
+    "symbol": "LIT",
+    "l1_decimals": 18,
+    "l1_address": "0x232CE3bd40fCd6f80f3d55A522d03f25Df784Ee2"
+  },
+  "network_projection": {
+    "chainId": 1,
+    "networkId": 1
+  },
+  "scope": "Official primary-source claim; independent DeFiLlama exact-ID/address and Ethereum RPC proof are mandatory at runtime."
+}

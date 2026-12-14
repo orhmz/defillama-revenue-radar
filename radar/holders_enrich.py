@@ -19,9 +19,12 @@ def enrich(row, registry, now, fetch_market=market):
         error="Malformed reviewed token mapping; market coverage unknown"
     elif record is not None:
         identity=record.get("identity",{})
+        cross_network = (record.get('cross_network_binding_reviewed') is True
+                         and record.get('protocol_execution_chains') == chains
+                         and record.get('token_network') == record.get('protocol_chain'))
         if (not isinstance(identity,dict) or str(record.get("protocol_id"))!=ident
                 or record.get("reviewed") is not True
-                or record.get("protocol_chain") not in chains
+                or (record.get("protocol_chain") not in chains and not cross_network)
                 or not (type(identity.get("chain_id")) is int or identity.get("chain_id")==SOLANA)
                 or identity.get("chain_id") not in CHAINS
                 or PROTOCOL_CHAINS.get(identity.get("chain_id"))!=record.get("protocol_chain")):
@@ -47,6 +50,8 @@ def enrich(row, registry, now, fetch_market=market):
         "unsupported_chains": sorted(set(chains)-set(PROTOCOL_CHAINS.values())) if valid_chains else None,
         "assessed_chain": record.get("protocol_chain") if "market" in result["details"] and isinstance(record,dict) else None,
         "protocol_wide_verified": False,
+        "protocol_execution_chains": chains if valid_chains else None,
+        "assessed_token_network": record.get('protocol_chain') if 'market' in result['details'] and isinstance(record,dict) else None,
     }
     if error:
         result["errors"]["market_fetch"]=error

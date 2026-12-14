@@ -84,6 +84,8 @@ class EnrichTests(unittest.TestCase):
             "unsupported_chains":["Elysium","Robinhood"],
             "assessed_chain":"Ethereum",
             "protocol_wide_verified":False,
+            "protocol_execution_chains":["Ethereum","Solana","Robinhood","Elysium"],
+            "assessed_token_network":"Ethereum",
         })
         self.assertFalse(result["notification_eligible"])
 

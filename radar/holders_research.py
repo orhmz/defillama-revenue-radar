@@ -20,6 +20,7 @@ from .holders_research_http import Client, Unavailable, digest
 from .holders_transaction import locked, commit
 from .holders_coingecko import PLATFORMS
 from .holders_official_table import token_table
+from .holders_official_json import project_json
 
 METADATA = 'https://api.llama.fi/protocols'
 STATUSES = {'Verified', 'Pending review', 'Conflicting evidence', 'No token',
@@ -59,19 +60,23 @@ def candidate(address):
 
 def source_proof(client, rule):
     selection = rule.get('table_selection')
+    json_selection = rule.get('json_selection')
     def parse(value):
         return {'sha256': hashlib.sha256(value.encode()).hexdigest(),
-                'table_projection': token_table(value, selection) if selection else None}
-    proof = client.read(rule['source'], tag='official-v2:' + digest(selection), parse=parse, ttl=86400)
+                'table_projection': token_table(value, selection) if selection else None,
+                'json_projection': project_json(value, json_selection) if json_selection else None}
+    proof = client.read(rule['source'], tag='official-v3:' + digest([selection, json_selection]), parse=parse, ttl=86400)
     # This digest binds the exact manually reviewed document, including token
     # role and network context. A newly mentioned address cannot self-approve.
-    matches = (digest(proof['data']['table_projection']) == rule['projection_sha256'] if selection
-               else proof['data']['sha256'] == rule['source_sha256'])
+    projection = proof['data'].get('table_projection') if selection else proof['data'].get('json_projection')
+    matches = digest(projection) == rule['projection_sha256'] if selection or json_selection else proof['data']['sha256'] == rule['source_sha256']
     if not matches:
         raise ValueError('Official document changed; review new version')
+    additional = [source_proof(client, source) for source in rule.get('additional_sources', [])]
     return {'source': rule['source'], 'sha256': proof['source_sha256'],
             'observed_at': proof['observed_at'], 'reviewed_context': rule['context'],
-            'table_projection': proof['data'].get('table_projection')}
+            'table_projection': proof['data'].get('table_projection'),
+            'json_projection': proof['data'].get('json_projection'), 'additional_sources': additional}
 
 
 def validate_archive(doc):
@@ -195,6 +200,9 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                   'symbol': meta.get('symbol'), 'candidate': found,
                   'protocol_networks': row['chains'],
                   'token_form': rule.get('token_form', 'unknown') if rule else 'unknown',
+                  'cross_network_market_reviewed': bool(rule and rule.get('allow_cross_network_market') is True),
+                  'migration': {'official_claim': rule['migration'], 'transaction_verified': False}
+                               if rule and rule.get('migration') else None,
                   'official_sources': [rule['source']] if rule else [],
                   'project_url_unverified': meta.get('url'),
                   'independent_sources': [METADATA], 'official_evidence': None,
@@ -238,13 +246,16 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                 record['confidence'] = 'official_binding_and_independent_metadata_and_rpc'
                 record['verified_at'] = stamp
                 status = 'Verified'
-                # The token network can differ from protocol execution networks;
-                # do not force that into the legacy enrichment contract.
+                # A separately reviewed token-network binding does not imply
+                # execution, explorer or revenue-proof support on the protocol L2.
                 label = networks[found['network']]['label']
-                if label in row['chains'] and networks[found['network']]['market']:
+                cross_network = rule.get('allow_cross_network_market') is True
+                if (label in row['chains'] or cross_network) and networks[found['network']]['market']:
                     registry[ident] = {'protocol_id': ident, 'name': row['name'], 'reviewed': True,
                         'protocol_chain': label, 'identity': {'verified': True,
                         'chain_id': expected['chain_id'], 'address': found['address'], 'source': rule['source']},
+                        'token_network': label, 'protocol_execution_chains': row['chains'],
+                        'cross_network_binding_reviewed': cross_network,
                         'review': {'official_source_sha256': official['sha256'],
                         'retrieved_at': stamp, 'method': record['confidence']}}
                 else:
@@ -328,6 +339,11 @@ def active_registry(directory, now):
                 or identity.get('address') != found.get('address')
                 or identity.get('source') != (row.get('official_evidence') or {}).get('source')):
             raise ValueError('Derived registry/evidence conflict')
+        if entry.get('cross_network_binding_reviewed') is True:
+            if (row.get('cross_network_market_reviewed') is not True
+                    or entry.get('protocol_execution_chains') != row.get('protocol_networks')
+                    or entry.get('token_network') != entry.get('protocol_chain')):
+                raise ValueError('Cross-network protocol coverage conflict')
     return registry
 
 
@@ -346,6 +362,7 @@ def run(snapshot, directory, rules, now, *, signal_ids=(), client_factory=Client
             cache = {'version': 1, 'entries': {}, 'failures': {}}
         hosts = {urlsplit(url).hostname for n in NETWORKS.values() for url in n['rpc']}
         hosts |= {urlsplit(r['source']).hostname for r in rules} | {'api.llama.fi', 'api.coingecko.com', 'api.dexscreener.com'}
+        hosts |= {urlsplit(s['source']).hostname for r in rules for s in r.get('additional_sources', [])}
         client = client_factory(cache, now, hosts)
         if cache_repair:
             client.repairs.append(cache_repair)
