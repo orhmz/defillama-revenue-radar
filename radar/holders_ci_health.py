@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from .holders_research_http import Client, Unavailable, digest
 from .holders_transaction import locked, commit
+from .holders_github_http import github_opener
 
 REPO = 'orhmz/defillama-revenue-radar'
 BRANCH = 'holders-v2-preview'
@@ -123,7 +124,8 @@ def main():
         if not path.exists(): previous['checksum'] = digest(previous)
         cache_path = args.directory / 'holders-research-cache.json'
         cache = json.loads(cache_path.read_text())
-        client = Client(cache, datetime.now(timezone.utc), {'api.github.com'}, budget=2)
+        client = Client(cache, datetime.now(timezone.utc), {'api.github.com'}, budget=2,
+                        opener=github_opener())
         result = observe(previous, client, os.environ['GITHUB_SHA'])
         commit(args.directory, {FILENAME:result, 'holders-research-cache.json':cache})
     print(json.dumps({k:result.get(k) for k in ('status','coverage','scan_freshness','source_status')}))

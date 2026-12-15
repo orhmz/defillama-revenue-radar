@@ -1,6 +1,7 @@
 """Fail closed if the isolated draft PR/ref changed before a state-writing job."""
 import os
 from .holders_http import fetch
+from .holders_github_http import github_opener
 
 
 def validate_pr(pr, code_sha):
@@ -15,7 +16,8 @@ def main():
     if (os.environ.get('GITHUB_REPOSITORY') != 'orhmz/defillama-revenue-radar'
             or os.environ.get('GITHUB_REF') != 'refs/heads/holders-v2-preview'):
         raise ValueError('State writes require the isolated preview repository/ref')
-    validate_pr(fetch('https://api.github.com/repos/orhmz/defillama-revenue-radar/pulls/35'),
+    validate_pr(fetch('https://api.github.com/repos/orhmz/defillama-revenue-radar/pulls/35',
+                      opener=github_opener()),
                 os.environ['GITHUB_SHA'])
     print('Open draft PR #35 and current code SHA verified')
 
