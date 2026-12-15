@@ -443,6 +443,38 @@
       "source_sha256": "c29f91d376e2d11eeaa6d3c0553ea1dd4a4a16dc637423753cf1be2fcfffb291",
       "url": "https://bsc-rpc.publicnode.com"
     },
+    "0cc8b1e33faf4b8e9aae1b2eb6ef59eacc672616633309744881981607fa529b": {
+      "data": {
+        "address": "0x34294afabcbaffc616ac6614f6d2e17260b78bed",
+        "chain_id": 56,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x34294AfABCbaFfc616ac6614F6d2e17260b78BEd",
+              "name": "ApeBond",
+              "symbol": "ABOND"
+            },
+            "pair_address": "0x44aA475eD44ddA30F4fB81a0eEC7C44aed01c7c0",
+            "source_url_unverified": "https://dexscreener.com/bsc/0x44aa475ed44dda30f4fb81a0eec7c44aed01c7c0"
+          },
+          {
+            "base_token": {
+              "address": "0x34294AfABCbaFfc616ac6614F6d2e17260b78BEd",
+              "name": "ApeBond",
+              "symbol": "ABOND"
+            },
+            "pair_address": "0x7868245cAe5834b32B40CEE01f1b536AD75c7D09",
+            "source_url_unverified": "https://dexscreener.com/bsc/0x7868245cae5834b32b40cee01f1b536ad75c7d09"
+          }
+        ]
+      },
+      "data_sha256": "dee592143fb0afd0b5278059f18ae7568d2667a75cec4ceb230cd335b290c864",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "aabdcd06cf954171ed98bd49ecd417b60bd9fc3e096b5f2e289d8b634bda4d8e",
+      "url": "https://api.dexscreener.com/token-pairs/v1/bsc/0x34294afabcbaffc616ac6614f6d2e17260b78bed"
+    },
     "0d8622505251582da4310fc3f331a4f6c3a4ea357f7b784e70440c4f64e4f951": {
       "data": {
         "sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2"
@@ -636,6 +668,25 @@
       "observed_at": "2026-12-15T11:17:34.663662+00:00",
       "source_sha256": "eb1491e7ee73b8c00c20f6c14cc08ba880f85b8ac95a685f3f6acf426f743d8b",
       "url": "https://ethereum-rpc.publicnode.com"
+    },
+    "11fb4ab81e8edf8648d3affe84c4bb52ed81744003fb494e3273596738bd0f8f": {
+      "data": {
+        "address": "0x60781c2586d68229fde47564546784ab3faca982",
+        "chain_id": 43114,
+        "coin_id": "pangolin",
+        "official_link_candidates_unverified": [
+          "https://pangolin.exchange/"
+        ],
+        "platforms_unverified_other_networks": {
+          "avalanche": "0x60781c2586d68229fde47564546784ab3faca982"
+        },
+        "token_name": "Pangolin"
+      },
+      "data_sha256": "938a700fa11fe33d0b8d442a4fc8329cda3608b5e4667b7202a183b1066727cc",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "c86ad37febb1ffb46dfcc6b0504d74b936f5e42b45213ccc8627dae5aa9ffdd2",
+      "url": "https://api.coingecko.com/api/v3/coins/avalanche/contract/0x60781c2586d68229fde47564546784ab3faca982"
     },
     "12c421e22f3845f3f0488710a7034e7bdd19bd0e8ed1f14b04e78681439f2a00": {
       "data": {
@@ -1360,6 +1411,26 @@
       "observed_at": "2026-12-15T11:17:34.663662+00:00",
       "source_sha256": "365c8f50ac2b8e672b53525e5bfc052fa805e55ddf41309f8f8bf6809bfb483d",
       "url": "https://avalanche-c-chain-rpc.publicnode.com"
+    },
+    "36de0d4e50ceb940dd7695beabda66ebd66ca5eff045a325dcd9ca596dd59fb8": {
+      "data": {
+        "address": "0x06737d16ad9c1e41aa44fee2a952b26723b20673",
+        "chain_id": 137,
+        "coin_id": "gt3-finance",
+        "official_link_candidates_unverified": [
+          "https://www.gt3.finance/",
+          "https://dapp.gt3.finance/"
+        ],
+        "platforms_unverified_other_networks": {
+          "polygon-pos": "0x06737d16ad9c1e41aa44fee2a952b26723b20673"
+        },
+        "token_name": "GT3 Finance"
+      },
+      "data_sha256": "54b20cf576bbbb378cd25b3906312ea21edecd1e43ee65aef0d58e4e2e48abbf",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "b85362a543d83928f254b65f96284bd94ddcb4f17b1584797efa79e9d892b902",
+      "url": "https://api.coingecko.com/api/v3/coins/polygon-pos/contract/0x06737d16ad9c1e41aa44fee2a952b26723b20673"
     },
     "36ff00358d40589f679f77e4b90b0ca36f65f21866c599911dec5b885b39b04d": {
       "data": {
@@ -84737,6 +84808,29 @@
       "source_sha256": "5e9cc4f73b70d53bf000b6f61f2b4791564c005f0e2d991344d26f4bf61be5b9",
       "url": "https://api.llama.fi/protocols"
     },
+    "37b37fcf84cc5b7dfc55e11dfae8b6317154c41fe3c2cb1bad1e021974590045": {
+      "data": {
+        "address": "0x4e107a0000db66f0e9fd2039288bf811dd1f9c74",
+        "chain_id": 1,
+        "coin_id": "velora",
+        "official_link_candidates_unverified": [
+          "https://www.velora.xyz/",
+          "https://app.velora.xyz/"
+        ],
+        "platforms_unverified_other_networks": {
+          "base": "0x4e107a0000db66f0e9fd2039288bf811dd1f9c74",
+          "binance-smart-chain": "0x4e107a0000db66f0e9fd2039288bf811dd1f9c74",
+          "ethereum": "0x4e107a0000db66f0e9fd2039288bf811dd1f9c74",
+          "optimistic-ethereum": "0x4e107a0000db66f0e9fd2039288bf811dd1f9c74"
+        },
+        "token_name": "Velora"
+      },
+      "data_sha256": "224a1b3288cf2fbe3f5b21b36b1581d23e243d91468aec439d57ddbac8fe75dd",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "1e0d1f732de9c40cac307926608a2f69cee244b1891e3753c562283ae79cda3b",
+      "url": "https://api.coingecko.com/api/v3/coins/ethereum/contract/0x4e107a0000db66f0e9fd2039288bf811dd1f9c74"
+    },
     "380485131521bf95a759c61f2364b7339a076bb59d23cb9427bf26b2f06d0c71": {
       "data": "0x000000000000000000000000000000000000000019d971e4fe8401e740000000",
       "data_sha256": "1458396f195daa62fb6a2a7c04dc0b6249c2a8ea0799dbcd7f71ccc88442d6d6",
@@ -84744,6 +84838,49 @@
       "observed_at": "2026-12-15T11:17:34.663662+00:00",
       "source_sha256": "bca4a826a8211ae72ce4c1f91601c00b425a95d7ed78887054cae0e5602c04ef",
       "url": "https://bsc-rpc.publicnode.com"
+    },
+    "39e9e8ce13cf6671c303b83ea66d014d37da9bb7c33be606bc37763759547f2b": {
+      "data": {
+        "address": "0x090185f2135308bad17527004364ebcc2d37e5f6",
+        "chain_id": 1,
+        "coin_id": "spell-token",
+        "official_link_candidates_unverified": [
+          "https://abracadabra.money/"
+        ],
+        "platforms_unverified_other_networks": {
+          "arbitrum-one": "0x3e6648c5a70a150a88bce65f4ad4d506fe15d2af",
+          "avalanche": "0xce1bffbd5374dac86a2893119683f4911a2f7814",
+          "ethereum": "0x090185f2135308bad17527004364ebcc2d37e5f6",
+          "fantom": "0x468003b688943977e6130f4f68f23aad939a1040"
+        },
+        "token_name": "Spell"
+      },
+      "data_sha256": "852291a2c3225bbf064dc5e90239d9375d6fd6b2830a5b767d3f0252d7c50580",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "8280b98224f7539b10551d1ddab579039a3a3b047450037341011889898e98c6",
+      "url": "https://api.coingecko.com/api/v3/coins/ethereum/contract/0x090185f2135308bad17527004364ebcc2d37e5f6"
+    },
+    "3aa7f91cb7e84c15a814de088b0d5f765e2b9f294e61bc6efb836a986e799143": {
+      "data": {
+        "address": "0x34294afabcbaffc616ac6614f6d2e17260b78bed",
+        "chain_id": 56,
+        "coin_id": "abond",
+        "official_link_candidates_unverified": [
+          "https://ape.bond"
+        ],
+        "platforms_unverified_other_networks": {
+          "binance-smart-chain": "0x34294afabcbaffc616ac6614f6d2e17260b78bed",
+          "ethereum": "0xe6828d65bf5023ae1851d90d8783cc821ba7eee1",
+          "polygon-pos": "0xe6828d65bf5023ae1851d90d8783cc821ba7eee1"
+        },
+        "token_name": "ApeBond"
+      },
+      "data_sha256": "4ee86f71fb33c83e504d99ead27741ef1380853ad7570a52b050d1256c47e545",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "3b97a86d4ce48caa2432fa7123888e2aa933f9136c3d8beb409604ffdfdb6b87",
+      "url": "https://api.coingecko.com/api/v3/coins/binance-smart-chain/contract/0x34294afabcbaffc616ac6614f6d2e17260b78bed"
     },
     "3b9f24aa17bb6ca2443eceaa209063c612f655e426a3e72dba70352b0adac179": {
       "data": {
@@ -85157,6 +85294,29 @@
       "observed_at": "2026-12-14T17:28:07.440965+00:00",
       "source_sha256": "ffeba816559cfbfd10e953a98c78028ea815810a16a4df3e8153464ea9170cb9",
       "url": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
+    },
+    "5438cbe1bd8fc56ba1c1fe180f8d516f94d6cf8a40d1b324fb541c6224a1f2a6": {
+      "data": {
+        "address": "0x4e107a0000db66f0e9fd2039288bf811dd1f9c74",
+        "chain_id": 1,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x4e107a0000DB66f0E9Fd2039288Bf811dD1f9c74",
+              "name": "Velora",
+              "symbol": "VLR"
+            },
+            "pair_address": "0xb382646C447007a23Eab179957235DC3FC51606c",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xb382646c447007a23eab179957235dc3fc51606c"
+          }
+        ]
+      },
+      "data_sha256": "67187911c9d9ced661956b3a6cfdedc83575fc7bf137122df6c5ed3eeb732f7e",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "62f4c601540e73d8ff0feecff4b790ab1a7e27daa4058f7fc5066108c33f3866",
+      "url": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e107a0000db66f0e9fd2039288bf811dd1f9c74"
     },
     "5459955ca4efca25bb51c30d31bdefd7c8fec60ff58ab44efaef95d9c87eea62": {
       "data": {
@@ -86079,6 +86239,110 @@
       "source_sha256": "e3e729c9b24eaae587781fe72a77aba4a5eb2b54239c8d018bce08c2ca0374ce",
       "url": "https://api.dexscreener.com/token-pairs/v1/solana/orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE"
     },
+    "785b37deddc48657490cde12b694d7f0649a5755f515075766f1e0984a5acb5f": {
+      "data": {
+        "address": "0x5575552988a3a80504bbaeb1311674fcfd40ad4b",
+        "chain_id": 42161,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0x08e0b47588e1aC22Bc0f8B4afAa017aAf273f85e",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0x08e0b47588e1ac22bc0f8b4afaa017aaf273f85e"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0x3A31e1704738b6fC5Af095f507bA61C1F6f129ee",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0x3a31e1704738b6fc5af095f507ba61c1f6f129ee"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0x7bb5E71Fab18FEBA077B28355f20F5643CEEcE28",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0x7bb5e71fab18feba077b28355f20f5643ceece28"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0xc94560e81cE1a78b2A5f686a9a913e8560c00234",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0xc94560e81ce1a78b2a5f686a9a913e8560c00234"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0xf4ccbAf200152dC3162420123824469cC27a00Cf",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0xf4ccbaf200152dc3162420123824469cc27a00cf"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0xF04f4eCcbBc554CcF57257Cc7C3C42CC56cF5E62",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0xf04f4eccbbc554ccf57257cc7c3c42cc56cf5e62"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0x4d99c67eaEee591ff9E2C8277cc46fd1266755C9",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0x4d99c67eaeee591ff9e2c8277cc46fd1266755c9"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0x49928CFE5ca3DC4c9E893EDa555AE82a11933D8C",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0x49928cfe5ca3dc4c9e893eda555ae82a11933d8c"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0xa13382A15098Bbb210392e17888Ff022333c5C64",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0xa13382a15098bbb210392e17888ff022333c5c64"
+          },
+          {
+            "base_token": {
+              "address": "0x5575552988A3A80504bBaeB1311674fCFd40aD4B",
+              "name": "Sperax",
+              "symbol": "SPA"
+            },
+            "pair_address": "0xfB2C60136F3a7a025195DA953f602507cF560256",
+            "source_url_unverified": "https://dexscreener.com/arbitrum/0xfb2c60136f3a7a025195da953f602507cf560256"
+          }
+        ]
+      },
+      "data_sha256": "34fabef171466f2c0a6b5762affbdc889f1cbbddf23afa92b08bb71bb2830060",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "b0d6d37693a5fedfdc95a2977df44fbfd5bd33ed4ef02caaf66ca2fa0311f3d4",
+      "url": "https://api.dexscreener.com/token-pairs/v1/arbitrum/0x5575552988a3a80504bbaeb1311674fcfd40ad4b"
+    },
     "7c9e3eed915b6c1aaef0db15b5bb812476ba4de0eb3aabbee66ee0d9068d73b0": {
       "data": "0x0000000000000000000000000000000000000000000000000000000000000012",
       "data_sha256": "f142c2c225527fd6c7a58117ce39664d941132548676185302e4b12821fe9612",
@@ -86436,6 +86700,29 @@
       "observed_at": "2026-12-15T11:17:34.663662+00:00",
       "source_sha256": "0c627c930a221e59a3e8557b2651ca5251c87b4819b98b4a1d5f0d21a70d04d7",
       "url": "https://ethereum-rpc.publicnode.com"
+    },
+    "884a25831dec8bcd212369c9db2ee866068f648ff00872fa45b62d977d833cb0": {
+      "data": {
+        "address": "0x090185f2135308bad17527004364ebcc2d37e5f6",
+        "chain_id": 1,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x090185f2135308BaD17527004364eBcC2D37e5F6",
+              "name": "Spell Token",
+              "symbol": "SPELL"
+            },
+            "pair_address": "0xb5De0C3753b6E1B4dBA616Db82767F17513E6d4E",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xb5de0c3753b6e1b4dba616db82767f17513e6d4e"
+          }
+        ]
+      },
+      "data_sha256": "0f470312951b50b9b865aae67697bc66d683694d406f2c76a24e7f867ad7e01c",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "595ceebf7342c7103289b85c8a2bcb4fb4b5e1f8d68ad9f24022dc77f40cef31",
+      "url": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x090185f2135308bad17527004364ebcc2d37e5f6"
     },
     "899145d295168850d35f8585584fa64d8fb7650d4b3aca69a58739703f557174": {
       "data": {
@@ -91737,6 +92024,102 @@
         "coverage": "bounded_recent_100_runs",
         "runs": [
           {
+            "conclusion": null,
+            "created_at": "2026-12-15T17:08:06Z",
+            "event": "workflow_dispatch",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49598385624",
+            "id": 49598385624,
+            "name": "Holders V2 direct capture preview",
+            "run_attempt": 1,
+            "status": "in_progress",
+            "updated_at": "2026-12-15T17:08:12Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:57:33Z",
+            "event": "pull_request",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582772470",
+            "id": 49582772470,
+            "name": "Holders V2 live read-only validation",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:57:48Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:57:33Z",
+            "event": "pull_request",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582772319",
+            "id": 49582772319,
+            "name": "Tests",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:57:43Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:57:33Z",
+            "event": "pull_request",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582772365",
+            "id": 49582772365,
+            "name": "Holders V2 preview tests",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:57:42Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:57:33Z",
+            "event": "pull_request",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582772408",
+            "id": 49582772408,
+            "name": "Holders V2 historical validation",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:57:43Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:57:33Z",
+            "event": "pull_request",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582772359",
+            "id": 49582772359,
+            "name": "Holders V2 market adapter validation",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:57:55Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:57:27Z",
+            "event": "push",
+            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582751867",
+            "id": 49582751867,
+            "name": "Holders V2 preview tests",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:57:37Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:56:03Z",
+            "event": "pull_request",
+            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+            "id": 49582444988,
+            "name": "Holders V2 preview tests",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:56:17Z"
+          },
+          {
             "conclusion": "success",
             "created_at": "2026-12-15T15:56:03Z",
             "event": "pull_request",
@@ -91753,24 +92136,24 @@
             "created_at": "2026-12-15T15:56:03Z",
             "event": "pull_request",
             "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
-            "id": 49582444988,
-            "name": "Holders V2 preview tests",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-15T15:56:17Z"
-          },
-          {
-            "conclusion": null,
-            "created_at": "2026-12-15T15:56:03Z",
-            "event": "pull_request",
-            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
             "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
             "id": 49582445057,
             "name": "Holders V2 market adapter validation",
             "run_attempt": 1,
-            "status": "in_progress",
-            "updated_at": "2026-12-15T15:56:07Z"
+            "status": "completed",
+            "updated_at": "2026-12-15T15:56:27Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:56:03Z",
+            "event": "pull_request",
+            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+            "id": 49582444895,
+            "name": "Holders V2 historical validation",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:56:22Z"
           },
           {
             "conclusion": "success",
@@ -91785,42 +92168,6 @@
             "updated_at": "2026-12-15T15:56:14Z"
           },
           {
-            "conclusion": null,
-            "created_at": "2026-12-15T15:56:03Z",
-            "event": "pull_request",
-            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
-            "id": 49582444895,
-            "name": "Holders V2 historical validation",
-            "run_attempt": 1,
-            "status": "in_progress",
-            "updated_at": "2026-12-15T15:56:08Z"
-          },
-          {
-            "conclusion": null,
-            "created_at": "2026-12-15T15:55:59Z",
-            "event": "push",
-            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956",
-            "id": 49582428956,
-            "name": "Holders V2 direct capture preview",
-            "run_attempt": 1,
-            "status": "in_progress",
-            "updated_at": "2026-12-15T15:56:03Z"
-          },
-          {
-            "conclusion": null,
-            "created_at": "2026-12-15T15:55:59Z",
-            "event": "push",
-            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
-            "id": 49582429193,
-            "name": "Holders V2 market adapter validation",
-            "run_attempt": 1,
-            "status": "in_progress",
-            "updated_at": "2026-12-15T15:56:03Z"
-          },
-          {
             "conclusion": "success",
             "created_at": "2026-12-15T15:55:59Z",
             "event": "push",
@@ -91831,6 +92178,30 @@
             "run_attempt": 1,
             "status": "completed",
             "updated_at": "2026-12-15T15:56:08Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:55:59Z",
+            "event": "push",
+            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+            "id": 49582429193,
+            "name": "Holders V2 market adapter validation",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:56:21Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-15T15:55:59Z",
+            "event": "push",
+            "head_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956",
+            "id": 49582428956,
+            "name": "Holders V2 direct capture preview",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-15T15:56:26Z"
           },
           {
             "conclusion": "success",
@@ -92851,98 +93222,14 @@
             "run_attempt": 1,
             "status": "completed",
             "updated_at": "2026-12-14T17:20:07Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T17:19:53Z",
-            "event": "pull_request",
-            "head_sha": "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49346287824",
-            "id": 49346287824,
-            "name": "Holders V2 market adapter validation",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T17:20:22Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T17:19:48Z",
-            "event": "push",
-            "head_sha": "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49346268452",
-            "id": 49346268452,
-            "name": "Holders V2 preview tests",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T17:19:58Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T17:19:48Z",
-            "event": "push",
-            "head_sha": "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49346268428",
-            "id": 49346268428,
-            "name": "Holders V2 direct capture preview",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T17:20:26Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T17:19:48Z",
-            "event": "push",
-            "head_sha": "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49346268438",
-            "id": 49346268438,
-            "name": "Holders V2 market adapter validation",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T17:20:16Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T17:08:07Z",
-            "event": "workflow_dispatch",
-            "head_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49343763792",
-            "id": 49343763792,
-            "name": "Holders V2 direct capture preview",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T17:08:25Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T14:19:36Z",
-            "event": "pull_request",
-            "head_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49307422247",
-            "id": 49307422247,
-            "name": "Tests",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T14:19:45Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-14T14:19:36Z",
-            "event": "pull_request",
-            "head_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49307422228",
-            "id": 49307422228,
-            "name": "Holders V2 live read-only validation",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-14T14:19:47Z"
           }
         ],
-        "total_count": 433
+        "total_count": 440
       },
-      "data_sha256": "5a371b787227231e6028720e1c29e966269c719b6c06d0fb7fbe7ee62b4fb7b5",
-      "expires_at": "2026-12-15T15:57:19.209228+00:00",
-      "observed_at": "2026-12-15T15:56:19.209228+00:00",
-      "source_sha256": "b483a4cbc1020354ee77585df06a265803cb40ad2315d61106d354090e5a9d4e",
+      "data_sha256": "f3cbb16118fd392186cb7a954009077c5c0573c57f1e254a61772498658a110d",
+      "expires_at": "2026-12-15T17:09:27.340501+00:00",
+      "observed_at": "2026-12-15T17:08:27.340501+00:00",
+      "source_sha256": "91d2d18d5dc77fa928eae17367ae840200a58cd27245679d3a67f9b2462740c6",
       "url": "https://api.github.com/repos/orhmz/defillama-revenue-radar/actions/runs?branch=holders-v2-preview&per_page=100"
     },
     "90dfef2d320b6a82a1f37f96c9f0275d4e6a2e5b44a4f9a1962cb400ce3bc73f": {
@@ -100549,6 +100836,47 @@
       "source_sha256": "48d61e56a1831b7fee413f8e1307ce98433b722b9daa0674555ece443e82d618",
       "url": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a"
     },
+    "ef60ad4d673a3ea7b6551c88d4b143d7836d98188ad883561c4f934019c99322": {
+      "data": {
+        "address": "0x06737d16ad9c1e41aa44fee2a952b26723b20673",
+        "chain_id": 137,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x06737D16aD9C1E41aA44FEe2a952B26723B20673",
+              "name": "GT3 finance",
+              "symbol": "GT3"
+            },
+            "pair_address": "0xe0CF7d7554f4BD1Be6b24994Dc11588556d3750A",
+            "source_url_unverified": "https://dexscreener.com/polygon/0xe0cf7d7554f4bd1be6b24994dc11588556d3750a"
+          },
+          {
+            "base_token": {
+              "address": "0x06737D16aD9C1E41aA44FEe2a952B26723B20673",
+              "name": "GT3 finance",
+              "symbol": "GT3"
+            },
+            "pair_address": "0xB4aea291c29ED30968FBE648e7Bb0C2e7D6Dbaa1",
+            "source_url_unverified": "https://dexscreener.com/polygon/0xb4aea291c29ed30968fbe648e7bb0c2e7d6dbaa1"
+          },
+          {
+            "base_token": {
+              "address": "0x06737D16aD9C1E41aA44FEe2a952B26723B20673",
+              "name": "GT3 finance",
+              "symbol": "GT3"
+            },
+            "pair_address": "0xB6b93617A3EeDD8139f2657b1Aa7E605b8741eF5",
+            "source_url_unverified": "https://dexscreener.com/polygon/0xb6b93617a3eedd8139f2657b1aa7e605b8741ef5"
+          }
+        ]
+      },
+      "data_sha256": "5aa19b609312daf505ee9817443bd31019c0dbd6bd06d0e382d03b48da27fab3",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "97e4b84c85e60070164f52ec690e81a17f435abf02151512a3db556f2ec3111a",
+      "url": "https://api.dexscreener.com/token-pairs/v1/polygon/0x06737d16ad9c1e41aa44fee2a952b26723b20673"
+    },
     "efe3373aec17bbb0fa7cd4294c190c48690d673606c9357cd1e52d61112e2f35": {
       "data": "0x0000000000000000000000000000000000000000000000000000000000000012",
       "data_sha256": "f142c2c225527fd6c7a58117ce39664d941132548676185302e4b12821fe9612",
@@ -105531,6 +105859,110 @@
       "observed_at": "2026-12-15T15:51:10.894361+00:00",
       "source_sha256": "8f75ca2d576bd8e6b1474976b2e60aaec8d871538dd5710f2d035c03cf8cba00",
       "url": "https://api.dexscreener.com/token-pairs/v1/base/0x555fff48549c1a25a723bd8e7ed10870d82e8379"
+    },
+    "fff60b0eae168d43b9da6e6622cb32d3839285256398fa6f2c7b803ba1fe5437": {
+      "data": {
+        "address": "0x60781c2586d68229fde47564546784ab3faca982",
+        "chain_id": 43114,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0xd7538cABBf8605BdE1f4901B47B8D42c61DE0367",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0xd7538cabbf8605bde1f4901b47b8d42c61de0367"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0xfc2bb1598deF8283ee36718f9ADC0A721FB2E722",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0xfc2bb1598def8283ee36718f9adc0a721fb2e722"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0x1784B2ff6841d46163fBf817b3FEb98A0E163E0f",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0x1784b2ff6841d46163fbf817b3feb98a0e163e0f"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0xC33Ac18900b2f63DFb60B554B1F53Cd5b474d4cd",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0xc33ac18900b2f63dfb60b554b1f53cd5b474d4cd"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0xd3e0B1D5a7f225498f2c1E88e1377c54A7925c32",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0xd3e0b1d5a7f225498f2c1e88e1377c54a7925c32"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0xcf35400A595EFCF0Af591D3Aeb5a35cBCD120d54",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0xcf35400a595efcf0af591d3aeb5a35cbcd120d54"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0x1fFB6ffC629f5D820DCf578409c2d26A2998a140",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0x1ffb6ffc629f5d820dcf578409c2d26a2998a140"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0x603efefc3ed65e3F5b6730c603B0cfB4426E0f4f",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0x603efefc3ed65e3f5b6730c603b0cfb4426e0f4f"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0x9b8F8593cef5F4Dd639Df81Ff40Fc8710C251A58",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0x9b8f8593cef5f4dd639df81ff40fc8710c251a58"
+          },
+          {
+            "base_token": {
+              "address": "0x60781C2586D68229fde47564546784ab3fACA982",
+              "name": "Pangolin",
+              "symbol": "PNG"
+            },
+            "pair_address": "0x3dAF1C6268362214eBB064647555438c6f365F96",
+            "source_url_unverified": "https://dexscreener.com/avalanche/0x3daf1c6268362214ebb064647555438c6f365f96"
+          }
+        ]
+      },
+      "data_sha256": "e495ed3ca3706b25dfef60d92ce49d1d38a3bab106701b0684a595c38b6aa29f",
+      "expires_at": "2026-12-16T17:08:20.394637+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "source_sha256": "6823bbd176fe23186b76382fddd1d384bcff67ddab23938fa9d5c775969ba769",
+      "url": "https://api.dexscreener.com/token-pairs/v1/avalanche/0x60781c2586d68229fde47564546784ab3faca982"
     }
   },
   "failures": {
@@ -105538,8 +105970,8 @@
       "attempts": 1,
       "error": "HTTPError",
       "http_status": 429,
-      "observed_at": "2026-12-15T15:51:10.894361+00:00",
-      "retry_after": "2026-12-15T16:11:10.894361+00:00",
+      "observed_at": "2026-12-15T17:08:20.394637+00:00",
+      "retry_after": "2026-12-15T17:28:20.394637+00:00",
       "scope": "provider"
     },
     "request:03a4028841a0902edf44dbbeb07c828802ee8a7dfe322f8f5234a2793e5f6fb1": {
