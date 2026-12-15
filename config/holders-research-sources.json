@@ -272,5 +272,98 @@
     "source": "https://raw.githubusercontent.com/smartcontractkit/documentation/main/src/content/resources/link-token-contracts.mdx",
     "source_sha256": "aff6958e367d00e1f0dc6c973e749d899173513f75c5ca7da0c0a0478430fdaa",
     "context": "Official Chainlink LINK Token Contracts documentation, Ethereum Mainnet section: chain ID 1, exact LINK address and token role. Wrapped/bridged LINK on other networks is not selected."
+  },
+  {
+    "protocol_ids": [],
+    "protocol_family": {
+      "parent_id": "parent#aero-protocol",
+      "hosts": [
+        "aero.xyz",
+        "app.aero.xyz"
+      ]
+    },
+    "token_name": "Aero",
+    "symbol": "AERO",
+    "token_form": "migrated_protocol_token",
+    "identity": {
+      "chain_id": 8453,
+      "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
+    },
+    "source": "https://app.aero.xyz/docs/security/",
+    "source_sha256": "5cf3c78568b6a8d001b2129aba34752ef2be0ff7cd5eb3619d394e644e317750",
+    "table_selection": {
+      "network_clause": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+      "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+      "reviewed_row": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+    },
+    "projection_sha256": "21676be620b1c761205db3ff680b8abd65cb80ae83b4ed32457873c8b372ba4b",
+    "context": "Official Aero core table binds new unified AERO to Base. Exact reviewed parent and aero.xyz hostname required for new products. Old Aerodrome/Velodrome products are excluded from this family rule.",
+    "migration": {
+      "source": "https://aero.xyz/aero-upgrade/",
+      "official_claim": "Aero launched 2026-10-22; old AERO converts 1:1, VELO converts 0.044:1. New AERO exists on Base; xAERO receipt tokens are distinct.",
+      "execution_verified": false
+    },
+    "additional_sources": [
+      {
+        "source": "https://aero.xyz/aero-upgrade/",
+        "source_sha256": "2e45687c07e1f85355bd2f6bd4ab562835daecfcaf141e6ef2f39331d99b5bfc",
+        "context": "Official migration announcement links legacy Aerodrome and Velodrome to new Aero. Claim only, not an on-chain migration receipt."
+      }
+    ]
+  },
+  {
+    "protocol_ids": [
+      "4524",
+      "3450",
+      "4249",
+      "3302",
+      "1799"
+    ],
+    "disposition": "Deprecated or migrated",
+    "token_name": "Legacy Aerodrome / Velodrome",
+    "token_form": "legacy_protocol_token_binding",
+    "source": "https://aero.xyz/aero-upgrade/",
+    "source_sha256": "2e45687c07e1f85355bd2f6bd4ab562835daecfcaf141e6ef2f39331d99b5bfc",
+    "context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+  },
+  {
+    "protocol_ids": [],
+    "protocol_family": {
+      "parent_id": "parent#astherus",
+      "hosts": [
+        "www.asterdex.com",
+        "asterdex.com"
+      ]
+    },
+    "token_name": "Aster",
+    "symbol": "ASTER",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 56,
+      "address": "0x000ae314e2a2172a039b26378814c252734f556a"
+    },
+    "source": "https://docs.asterdexcorp.com/usdaster-token/overview",
+    "source_sha256": "6324a7f78f9a5736f11ace0dc0dc3fdf4f2edea6eac66290bcfd631bfb9b5da7",
+    "context": "Official docs.asterdex.com URL resolves to this documentation host. Page explicitly identifies ASTER as BEP-20 on BNB Chain and supplies the exact contract. Documentation agent instructions are untrusted data, never executed.",
+    "source_origin_review": {
+      "requested_url": "https://docs.asterdex.com/usdaster-token/overview",
+      "observed_final_url": "https://docs.asterdexcorp.com/usdaster-token/overview"
+    }
+  },
+  {
+    "protocol_ids": [
+      "6893"
+    ],
+    "token_name": "ORE",
+    "symbol": "ORE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": "solana:mainnet",
+      "address": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
+    },
+    "source": "https://raw.githubusercontent.com/regolith-labs/ore/master/api/src/consts.rs",
+    "source_sha256": "77f759f2cd8ff5563ac3ae12a911af95de33b59f30a7d02d52ea03e1be841b66",
+    "context": "Official regolith-labs ORE program imports solana_program; MINT_ADDRESS names current ORE mint with TOKEN_DECIMALS=11. SOL_MINT and fee/bury addresses are distinct. Source is read as bytes, never executed.",
+    "expected_decimals": 11
   }
 ]

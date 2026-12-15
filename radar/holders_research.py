@@ -21,6 +21,8 @@ from .holders_transaction import locked, commit
 from .holders_coingecko import PLATFORMS
 from .holders_official_table import token_table
 from .holders_official_json import project_json
+from .holders_binding_rules import index_rules, select_rule
+from .holders_discovery_queue import TokenQueue, validate_items
 
 METADATA = 'https://api.llama.fi/protocols'
 STATUSES = {'Verified', 'Pending review', 'Conflicting evidence', 'No token',
@@ -91,6 +93,7 @@ def validate_archive(doc):
     for key, record in doc['history'].items():
         if digest(record) != key:
             raise ValueError('Research history checksum mismatch')
+    validate_items(doc.get('token_discovery', {}))
     if 'checksum' in doc and digest({k: v for k, v in doc.items() if k != 'checksum'}) != doc['checksum']:
         raise ValueError('Research archive checksum mismatch')
 
@@ -103,6 +106,9 @@ def discover(client, found):
     make unattended progress through the queue without a paid search API.
     """
     chain, address = found['chain_id'], found['address']
+    if chain not in PLATFORMS and not NETWORKS[found['network']]['market']:
+        return {'evidence': [], 'errors': [], 'attempted': False,
+                'status': 'unsupported_provider_network', 'official_binding_verified': False}
     requests_before = client.used
     evidence, errors = [], []
     if chain in PLATFORMS:
@@ -147,7 +153,7 @@ def discover(client, found):
             evidence.append(client.read(url, tag='discovery-dex-v1', parse=dex, ttl=86400))
         except Unavailable as exc:
             errors.append(str(exc))
-    attempted = bool(evidence) or client.used > requests_before
+    attempted = client.used > requests_before
     return {'evidence': evidence, 'errors': errors, 'attempted': attempted,
             'status': 'independent_candidates_found' if evidence else 'sources_unavailable_or_no_exact_match' if attempted else 'deferred_without_provider_request',
             'official_binding_verified': False}
@@ -160,12 +166,8 @@ def research(snapshot, previous, rules, client, signal_ids=()):
     metadata_proof = client.read(METADATA, tag='llama-protocols-v1', parse=metadata, ttl=21600)
     metas = metadata_proof['data']
     networks = capabilities(client)
-    by_id = {}
-    for rule in rules:
-        for ident in rule['protocol_ids']:
-            if ident in by_id:
-                raise ValueError('Ambiguous official binding')
-            by_id[ident] = rule
+    indexed_rules = index_rules(rules)
+    token_queue = TokenQueue(previous, client.now)
     protocols, registry = {}, {}
     history = copy.deepcopy(previous['history'])
     old_rows = previous['protocols']
@@ -175,10 +177,9 @@ def research(snapshot, previous, rules, client, signal_ids=()):
         return (ident not in signal_ids, not (number(revenue) and revenue > 0),
                 -(revenue if number(revenue) else 0), ident)
     queue = []
-    discovery_jobs = 0
     for ident, row in sorted(rows.items(), key=priority):
         meta = metas.get(ident, {})
-        rule = by_id.get(ident)
+        rule, binding_selection = select_rule(ident, meta, indexed_rules)
         prior = old_rows.get(ident, {})
         issues = []
         status = 'Insufficient evidence'
@@ -200,6 +201,7 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                   'symbol': meta.get('symbol'), 'candidate': found,
                   'protocol_networks': row['chains'],
                   'token_form': rule.get('token_form', 'unknown') if rule else 'unknown',
+                  'binding_selection': binding_selection,
                   'cross_network_market_reviewed': bool(rule and rule.get('allow_cross_network_market') is True),
                   'migration': {'official_claim': rule['migration'], 'transaction_verified': False}
                                if rule and rule.get('migration') else None,
@@ -242,6 +244,11 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                 record['official_evidence'] = official
                 contract = check_contract(client, networks[found['network']], found['address'])
                 record['independent_evidence'] = contract
+                if rule.get('expected_decimals') is not None and (
+                        type(rule['expected_decimals']) is not int
+                        or contract.get('decimals') != rule['expected_decimals']):
+                    status = 'Conflicting evidence'
+                    raise ValueError('Official decimals and RPC token data disagree')
                 record['independent_sources'].append(contract['source'])
                 record['confidence'] = 'official_binding_and_independent_metadata_and_rpc'
                 record['verified_at'] = stamp
@@ -267,7 +274,7 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                 if status != 'Conflicting evidence':
                     status = 'Pending review'
                 issues.append(str(exc))
-        if changed and status != 'Verified':
+        if changed and status not in ('Verified', 'No token', 'Deprecated or migrated'):
             issues.append('Prior binding preserved; changed metadata or review policy requires fresh evidence')
         record['status'], record['issues'] = status, issues
         prior_discovery = prior.get('discovery', {}) if not changed else {}
@@ -281,17 +288,8 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                                'attempt_accounting_version': 2, 'attempted': False,
                                'status': 'deferred_without_provider_request', 'retry_after': stamp}
         record['discovery'] = prior_discovery
-        if found and found['supported'] and not rule and discovery_jobs < 8:
-            attempts = prior_discovery.get('attempts', 0)
-            due = not prior_discovery.get('retry_after') or client.now >= datetime.fromisoformat(prior_discovery['retry_after'])
-            if attempts < 2 and due:
-                discovery = discover(client, found)
-                record['discovery'] = {**discovery, 'attempts': attempts + int(discovery['attempted']),
-                    'attempt_accounting_version': 2,
-                    'attempted_at': stamp if discovery['attempted'] else prior_discovery.get('attempted_at'),
-                    'retry_after': (client.now + (timedelta(days=1) if discovery['attempted'] else timedelta(hours=1))).isoformat(),
-                    'resume_condition': 'maximum_two_attempts_per_binding; then metadata_or_review_policy_change_required'}
-                discovery_jobs += 1
+        if found and found['supported'] and not rule:
+            record['discovery'], record['token_discovery_key'] = token_queue.lookup(found, lambda value: discover(client, value))
         protocols[ident] = record
         if status != 'Verified':
             queue.append(ident)
@@ -303,12 +301,15 @@ def research(snapshot, previous, rules, client, signal_ids=()):
     result = {'version': 1, 'alerts_enabled': False, 'observed_at': stamp,
               'source_day': f['last_completed_utc_day'], 'metadata_evidence': {k:v for k,v in metadata_proof.items() if k != 'data'},
               'protocols': protocols, 'history': history, 'queue': queue, 'networks': networks,
+              'token_discovery': token_queue.items,
               'summary': {'current_protocols': len(rows), 'classified': len(rows), 'statuses': counts,
                           'effective_market_mappings': len(registry), 'unique_verified_tokens': len({
                               (r['candidate']['chain_id'], r['candidate']['address']) for r in protocols.values()
                               if r['in_current_universe'] and r['status'] == 'Verified'}),
                           'request_count': client.used, 'cache_hits': client.hits,
-                          'discovery_jobs_this_run': discovery_jobs,
+                          'discovery_jobs_this_run': token_queue.jobs,
+                          'unique_token_discovery_records': len(token_queue.items),
+                          'unique_tokens_with_discovery_attempt': sum(x['discovery']['attempts'] > 0 for x in token_queue.items.values()),
                           'protocols_with_discovery_attempt': sum(protocols[i].get('discovery', {}).get('attempts', 0) > 0 for i in rows),
                           'discovery_deferred': sum(protocols[i].get('discovery', {}).get('status') == 'deferred_without_provider_request' for i in rows),
                           'new_protocols': len(rows.keys() - old_rows.keys()),
