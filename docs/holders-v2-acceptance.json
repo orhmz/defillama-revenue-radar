@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T15:53:20.595644+00:00",
+  "updated_at": "2026-12-15T15:57:23.485265+00:00",
   "release_accepted": false,
   "production_alerts_enabled": false,
   "baseline_code_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
@@ -59,10 +59,10 @@
       "dependencies": [
         "ID-001"
       ],
-      "last_attempt": "2026-12-15T15:53:20.595644+00:00",
+      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
       "root_cause": "Price/supply/fallback absent; market failure could prevent revenue state push.",
       "change": "35/35 core market mappings passed in real CI; pool and aggregate scope remain separate.",
-      "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
+      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -71,7 +71,8 @@
         "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4",
         "https://github.com/orhmz/defillama-revenue-radar/commit/076426043753a0f65bb3c6e0305ce5917741f4a3",
         "https://github.com/orhmz/defillama-revenue-radar/commit/7cd047499a40d71bacad8de7244199e40f47ed97",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469656808",
@@ -91,12 +92,21 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527632227",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620243",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620510",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444886",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445032",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428971",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
         "evidence/holders-v2/acceptance-2026-12-15.json",
-        "evidence/holders-v2/priority-acceptance-2026-12-15.json"
+        "evidence/holders-v2/priority-acceptance-2026-12-15.json",
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "30 mappings lack circulating/max supply in latest CI; acceptance incomplete."
     },
@@ -141,16 +151,17 @@
         "ID-001",
         "NET-001"
       ],
-      "last_attempt": "2026-12-15T05:27:16.087264+00:00",
+      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
       "root_cause": "Official claim and full funding trace not established across protocols.",
       "change": "Token-2022 exact program/mint/decimals and finalized transaction validation added; two actual PUMP transfers archived; CI rechecks one transfer and existing Raydium collector swap.",
-      "test_result": "237 offline regressions; all 8 current implementation CI runs succeeded; state/restart receipts are real and independently read.",
+      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
         "https://github.com/orhmz/defillama-revenue-radar/commit/fd13d772c49926fc3b06e007016a1f842ac4e620",
         "https://github.com/orhmz/defillama-revenue-radar/commit/7a368029b7ce68ff9197f5c33ecfbd0a128e555f",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469656808",
@@ -161,11 +172,20 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469649135",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469649127",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469649273",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469805890"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469805890",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444886",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445032",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428971",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
-        "evidence/holders-v2/acceptance-2026-12-15.json"
+        "evidence/holders-v2/acceptance-2026-12-15.json",
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "Neither transfer nor wallet label proves revenue funding, burn, or distribution. Version-1 transaction parser remains unsupported."
     },
@@ -232,10 +252,10 @@
       "priority": 6,
       "status": "implementation_verified",
       "dependencies": [],
-      "last_attempt": "2026-12-15T15:53:20.595644+00:00",
+      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
       "root_cause": "Redo journal lacked checksum; incomplete daily windows could be marked complete by upstream flag.",
       "change": "Current implementation independently wrote state and restarted: 49527620115 then 49581322343. Ledger byte-identical: 119 events, 0 eligible, last day 2026-12-14.",
-      "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
+      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -244,7 +264,8 @@
         "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4",
         "https://github.com/orhmz/defillama-revenue-radar/commit/076426043753a0f65bb3c6e0305ce5917741f4a3",
         "https://github.com/orhmz/defillama-revenue-radar/commit/7cd047499a40d71bacad8de7244199e40f47ed97",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469656808",
@@ -264,12 +285,21 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527632227",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620243",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620510",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444886",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445032",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428971",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
         "evidence/holders-v2/acceptance-2026-12-15.json",
-        "evidence/holders-v2/priority-acceptance-2026-12-15.json"
+        "evidence/holders-v2/priority-acceptance-2026-12-15.json",
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "Crash and corruption scenarios are offline regressions; no delivery success inferred."
     },
@@ -280,10 +310,10 @@
       "dependencies": [
         "STATE-001"
       ],
-      "last_attempt": "2026-12-15T15:53:20.595644+00:00",
+      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
       "root_cause": "No unified preflight health report or run manifest.",
       "change": "Scoped authenticated GitHub GET reads remove anonymous rate-limit cause; no permission changes. Failure 49526312043 remains in repair history.",
-      "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
+      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -292,7 +322,8 @@
         "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4",
         "https://github.com/orhmz/defillama-revenue-radar/commit/076426043753a0f65bb3c6e0305ce5917741f4a3",
         "https://github.com/orhmz/defillama-revenue-radar/commit/7cd047499a40d71bacad8de7244199e40f47ed97",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469656808",
@@ -312,12 +343,21 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527632227",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620243",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620510",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444886",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445032",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428971",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
         "evidence/holders-v2/acceptance-2026-12-15.json",
-        "evidence/holders-v2/priority-acceptance-2026-12-15.json"
+        "evidence/holders-v2/priority-acceptance-2026-12-15.json",
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "Health remains degraded for incomplete identity/history/market scope."
     },
@@ -328,10 +368,10 @@
       "dependencies": [
         "HEALTH-001"
       ],
-      "last_attempt": "2026-12-15T15:53:20.595644+00:00",
+      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
       "root_cause": "No single durable acceptance/development checkpoint.",
-      "change": "Actual GitHub 403 root cause reproduced offline, fixed in isolated code, 6 regressions plus real state-writing CI passed. ASTER source mismatch fixed with strict full-section proof and 5 regressions.",
-      "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
+      "change": "Actual GitHub 403 root cause reproduced offline, fixed in isolated code, 6 regressions plus real state-writing CI passed. ASTER source mismatch fixed with strict full-section proof and 5 regressions. Actual null historical signature status at run 49581917549 reproduced; bounded fallback between two independently verified RPCs added. Both unavailable still fails closed.",
+      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -340,7 +380,8 @@
         "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4",
         "https://github.com/orhmz/defillama-revenue-radar/commit/076426043753a0f65bb3c6e0305ce5917741f4a3",
         "https://github.com/orhmz/defillama-revenue-radar/commit/7cd047499a40d71bacad8de7244199e40f47ed97",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469656808",
@@ -360,12 +401,21 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527632227",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620243",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620510",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444886",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445032",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428971",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
         "evidence/holders-v2/acceptance-2026-12-15.json",
-        "evidence/holders-v2/priority-acceptance-2026-12-15.json"
+        "evidence/holders-v2/priority-acceptance-2026-12-15.json",
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "General autonomous code repair executor remains unimplemented; deterministic recovery and bounded repair queue available."
     },
@@ -454,10 +504,10 @@
       "priority": 0,
       "status": "implementation_verified",
       "dependencies": [],
-      "last_attempt": "2026-12-15T15:53:20.595644+00:00",
+      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
       "root_cause": "Main/live preservation is mandatory.",
       "change": "Main SHA unchanged; all baseline-to-implementation changes restricted to V2 paths. Draft PR remains open; no merge/deploy.",
-      "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
+      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -466,7 +516,8 @@
         "https://github.com/orhmz/defillama-revenue-radar/commit/861052e224e696b11fa2d0c8054fafe5f1a015d4",
         "https://github.com/orhmz/defillama-revenue-radar/commit/076426043753a0f65bb3c6e0305ce5917741f4a3",
         "https://github.com/orhmz/defillama-revenue-radar/commit/7cd047499a40d71bacad8de7244199e40f47ed97",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49469656808",
@@ -486,17 +537,26 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527632227",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620243",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620510",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49527620115",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444988",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444886",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582444895",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445032",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582445057",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428971",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582429193",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
         "evidence/holders-v2/acceptance-2026-12-15.json",
-        "evidence/holders-v2/priority-acceptance-2026-12-15.json"
+        "evidence/holders-v2/priority-acceptance-2026-12-15.json",
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "Production acceptance and deployment require separate user approval."
     }
   ],
-  "resume_from": "Resume from implementation 564deeecb0e99b97a992217eeed1961040d91bc8 and state 6d352fbcf07d39244a2ff42879d85308e39bf00b. Do not reset token queue/caches or resend reserved canary. Prioritize next revenue-producing issuer reviews, full mechanism provenance, and observe a genuine timed current-code scan. Missing supply/history and delivery remain explicit gates.",
-  "current_implementation_sha": "564deeecb0e99b97a992217eeed1961040d91bc8",
-  "current_state_sha": "6d352fbcf07d39244a2ff42879d85308e39bf00b"
+  "resume_from": "Resume from implementation 106798ffd630df2c14cd837494fe811fdd9165d5 and state 2ffbd2f6ee6c9b79755d9ca7606e55e7c9e60202. Do not reset token queue/caches or resend reserved canary. Prioritize next revenue-producing issuer reviews, full mechanism provenance, and observe a genuine timed current-code scan. Missing supply/history and delivery remain explicit gates.",
+  "current_implementation_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
+  "current_state_sha": "2ffbd2f6ee6c9b79755d9ca7606e55e7c9e60202"
 }

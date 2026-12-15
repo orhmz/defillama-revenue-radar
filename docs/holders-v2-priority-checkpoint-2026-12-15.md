@@ -1,5 +1,16 @@
 # V2 öncelikli kimlik ve CI düzeltme checkpoint'i — 15 Aralık 2026
 
+## Son ek doğrulama — 267 test
+
+[106798f](https://github.com/orhmz/defillama-revenue-radar/commit/106798ffd630df2c14cd837494fe811fdd9165d5) ile tarihsel Solana RPC kapsam kesintisine sınırlı fallback eklendi. [Başarısız kontrol](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49581917549) `getSignatureStatuses(searchTransactionHistory=true)` için null döndürdü. Birincil kaynak sonraki gerçek okumada toparlandı; alternatif de gözlem sırasında kayıt veremedi. İki kaynağın da kanıt verememesi başarı sayılmaz. Her kaynak genesis/mint/program/decimals ve finalized işlem kanıtını ayrı doğrular; kanıtlar karıştırılmaz. Dört yeni offline regresyon eklendi.
+
+Güncel uygulama **267 test ve 8/8 gerçek CI** geçti. [Gerçek state yazımı](https://github.com/orhmz/defillama-revenue-radar/actions/runs/49582428956) `6d352fbcf07d39244a2ff42879d85308e39bf00b` → `2ffbd2f6ee6c9b79755d9ca7606e55e7c9e60202`; bağımsız Python restart başarılı, ledger önceki ayrı workflow tekrarına byte olarak eşit. 119 olay, 0 bildirim uygunluğu, veri günü 2026-12-14. Kalıcı token kuyruğunda 70 farklı token gerçek deneme gördü; sahiplik onayı bu ipuçlarından türetilmez.
+
+Son sağlık: 1005 tam / 367 eksik-geçersiz geçmiş; 30 market eşleşmesinde dolaşımdaki/maksimum arz eksik. Verified kapsam 35 eşleşme / 14 token. Genel sağlık degraded ve nihai kabul incomplete kalır. [Ham hata, gerçek yeniden sorgulama ve CI/state kanıtı](../evidence/holders-v2/solana-provider-recovery-2026-12-15.json).
+
+Aşağıdaki 263 testli aşama önceki checkpoint'tir; açık kabul engelleri geçerlidir.
+
+
 Uygulama [564deee](https://github.com/orhmz/defillama-revenue-radar/commit/564deeecb0e99b97a992217eeed1961040d91bc8): **263 offline regresyon testi**, **8/8 gerçek CI**, ardından ayrı workflow tekrarı başarılı. Sistem preview; nihai kabul tamamlanmadı.
 
 ## Somut geliştirmeler
