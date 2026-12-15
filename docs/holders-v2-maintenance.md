@@ -9,10 +9,10 @@ Eski ilerleme günlükleri tarihsel kanıttır; güncel iş durumu yerine kullan
 
 `holders_research` güncel holders evreninin tüm protokol ID'lerini sınıflandırır.
 DeFiLlama adres alanı aday kaynağıdır; ticker/name join yapılmaz. Önce yeni sinyaller,
-sonra holders geliri ve kalan evren işlenir. Her taramada en çok sekiz bağımsız aday
+sonra holders geliri ve kalan evren işlenir. Her taramada en çok sekiz benzersiz token işi
 araştırılır: CoinGecko contract endpoint ve DexScreener exact network/base address.
 Bulunan proje bağlantıları güvenilmeyen araştırma ipuçları olarak saklanır; otomatik
-olarak ziyaret edilmez veya resmî kaynak kabul edilmez. Her binding için iki deneme
+olarak ziyaret edilmez veya resmî kaynak kabul edilmez. Her exact chain/adres/policy için iki gerçek ağ denemesi
 ve en az bir gün bekleme vardır; sonraki deneme metadata/policy değişikliği ister.
 
 Reviewed doğrulama kapısı: **açık protokol ID/ağ/adres bağı + incelenmiş resmî
@@ -94,3 +94,9 @@ bu cache ile yeni zaman damgası verilerek sunulmaz. HTTP 404 kaynak/token kapsa
 
 Güncel kabul ve devam noktası `docs/holders-v2-acceptance.json`; gerçek state/run/artefakt
 kanıtı `evidence/holders-v2/acceptance-2026-12-15.json` içindedir.
+
+## İncelenmiş aile ve Markdown kapsamı
+
+Tam parent ID ve incelenmiş HTTPS hostname ailesi yeni ürünleri yakalar; adres/ağ ve resmî/RPC kanıt kapıları her üründe ayrıca uygulanır. Aynı token ipucunun paylaşılması sahiplik onayı paylaşmaz. Token kuyruğu `holders-research.json.token_discovery` içinde policy anahtarıyla korunur. Yeni token veya incelenmiş policy değişikliği eski kaydı silmeden yeni iş açar.
+
+Resmî Markdown için açık `.md` kaynağının incelenmiş bölümünün tamamı pinlenir. GitBook agent metni veri olarak kalır. Bölüm içindeki yeni migration uyarısı, ağ veya adres değişikliği doğrulamayı durdurur. GitHub guard ve CI gözlemi mevcut workflow tokenını yalnız iki incelenmiş GET adresinde kullanır; redirect ve mutasyonlar reddedilir.

@@ -3,12 +3,12 @@
 V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otomasyonlar değiştirilmez. Bu dosya gerçek sağlayıcı kanıtını offline/fixture testinden ayırır. Kritik kriterlerin tamamı henüz geçmedi; canlıya alma onayı istenmiyor.
 
 **En güncel geliştirme checkpoint'i — 15 Aralık 2026 UTC:**
-[uygulama ve kabul raporu](holders-v2-development-2026-12-15.md),
-[tek kabul matrisi](holders-v2-acceptance.json), [gerçek kanıt](../evidence/holders-v2/acceptance-2026-12-15.json).
-Uygulama `861052e`: **237 test, 8/8 CI**, gerçek state write ve ayrı workflow/process restart başarılı.
-**1.372 sınıflandırılmış protokol; 31 Verified eşleşme / 11 token; 119 preview olay / 0 bildirim uygunluğu**.
-Son veri günü 14 Aralık; 986 kullanılabilir / 386 eksik-geçersiz geçmiş. Tam arz, kimlik, mekanizma ve
-cihaz teslimatı kabul kapıları hâlâ açık. Aşağıdaki 215/175/161 testli bölümler tarihsel checkpoint'lerdir.
+[son uygulama ve kanıt raporu](holders-v2-priority-checkpoint-2026-12-15.md),
+[tek kabul matrisi](holders-v2-acceptance.json), [gerçek CI/state kanıtı](../evidence/holders-v2/priority-acceptance-2026-12-15.json).
+Uygulama `564deee`: **263 test, 8/8 CI + ayrı gerçek restart**, 35 Verified eşleşme / 14 token,
+1372 sınıflandırılmış protokol, 119 preview olay / 0 bildirim uygunluğu. Son veri günü 14 Aralık.
+1005 tam / 367 eksik-geçersiz geçmiş; 30 eşleşmede arz eksik. Kabul hâlâ tamamlanmadı.
+Aşağıdaki bölümler tarihsel checkpoint'lerdir.
 
 ## Güncel durum — 14 Aralık 2026 UTC
 

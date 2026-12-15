@@ -1,3 +1,5 @@
+> Daha yeni checkpoint: [263 test / 35 eşleşme / 14 token raporu](holders-v2-priority-checkpoint-2026-12-15.md). Aşağıdaki 237 testli kayıt tarihsel kanıttır.
+
 # Holders V2 — kalıcı geliştirme ve kabul checkpoint'i
 
 15 Aralık 2026 UTC. **Somut geliştirmeler GitHub'a kaydedildi; V2 henüz bütün kabul
