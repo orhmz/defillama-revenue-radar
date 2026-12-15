@@ -21,6 +21,7 @@ from .holders_transaction import locked, commit
 from .holders_coingecko import PLATFORMS
 from .holders_official_table import token_table
 from .holders_official_json import project_json
+from .holders_official_markdown import project_markdown
 from .holders_binding_rules import index_rules, select_rule
 from .holders_discovery_queue import TokenQueue, validate_items
 
@@ -63,22 +64,28 @@ def candidate(address):
 def source_proof(client, rule):
     selection = rule.get('table_selection')
     json_selection = rule.get('json_selection')
+    markdown_selection = rule.get('markdown_selection')
     def parse(value):
         return {'sha256': hashlib.sha256(value.encode()).hexdigest(),
                 'table_projection': token_table(value, selection) if selection else None,
-                'json_projection': project_json(value, json_selection) if json_selection else None}
-    proof = client.read(rule['source'], tag='official-v3:' + digest([selection, json_selection]), parse=parse, ttl=86400)
+                'json_projection': project_json(value, json_selection) if json_selection else None,
+                'markdown_projection': project_markdown(value, markdown_selection) if markdown_selection else None}
+    cache_selection = [selection, json_selection]
+    if markdown_selection: cache_selection.append(markdown_selection)
+    proof = client.read(rule['source'], tag='official-v3:' + digest(cache_selection), parse=parse, ttl=86400)
     # This digest binds the exact manually reviewed document, including token
     # role and network context. A newly mentioned address cannot self-approve.
     projection = proof['data'].get('table_projection') if selection else proof['data'].get('json_projection')
-    matches = digest(projection) == rule['projection_sha256'] if selection or json_selection else proof['data']['sha256'] == rule['source_sha256']
+    if markdown_selection: projection = proof['data'].get('markdown_projection')
+    matches = digest(projection) == rule['projection_sha256'] if selection or json_selection or markdown_selection else proof['data']['sha256'] == rule['source_sha256']
     if not matches:
         raise ValueError('Official document changed; review new version')
     additional = [source_proof(client, source) for source in rule.get('additional_sources', [])]
     return {'source': rule['source'], 'sha256': proof['source_sha256'],
             'observed_at': proof['observed_at'], 'reviewed_context': rule['context'],
             'table_projection': proof['data'].get('table_projection'),
-            'json_projection': proof['data'].get('json_projection'), 'additional_sources': additional}
+            'json_projection': proof['data'].get('json_projection'),
+            'markdown_projection': proof['data'].get('markdown_projection'), 'additional_sources': additional}
 
 
 def validate_archive(doc):

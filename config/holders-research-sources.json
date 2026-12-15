@@ -342,13 +342,17 @@
       "chain_id": 56,
       "address": "0x000ae314e2a2172a039b26378814c252734f556a"
     },
-    "source": "https://docs.asterdexcorp.com/usdaster-token/overview",
+    "source": "https://docs.asterdexcorp.com/usdaster-token/overview.md",
     "source_sha256": "6324a7f78f9a5736f11ace0dc0dc3fdf4f2edea6eac66290bcfd631bfb9b5da7",
-    "context": "Official docs.asterdex.com URL resolves to this documentation host. Page explicitly identifies ASTER as BEP-20 on BNB Chain and supplies the exact contract. Documentation agent instructions are untrusted data, never executed.",
+    "context": "Official docs.asterdex.com URL resolves to this documentation host. Page explicitly identifies ASTER as BEP-20 on BNB Chain and supplies the exact contract. Documentation agent instructions are untrusted data, never executed. Complete reviewed Overview section is pinned; transport HTML and publisher agent boilerplate are not identity fields. Any change inside the section blocks verification.",
     "source_origin_review": {
       "requested_url": "https://docs.asterdex.com/usdaster-token/overview",
       "observed_final_url": "https://docs.asterdexcorp.com/usdaster-token/overview"
-    }
+    },
+    "markdown_selection": {
+      "heading": "# Overview"
+    },
+    "projection_sha256": "cad018fa4c2848b3a63a0e63d7841ea9ff3bda8b2083a975afb45b0c1f527395"
   },
   {
     "protocol_ids": [
