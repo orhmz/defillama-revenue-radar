@@ -10,9 +10,10 @@ from .holders_capture import capture
 from .holders_advance import advance
 from .holders_health import inspect, record_run
 from .holders_research import run as research_run, active_registry
-from .holders_research_http import Unavailable
+from .holders_research_http import Unavailable, Client
 from .holders_live_validation import validate
 from .holders_ledger import save, load
+from .holders_transaction import locked, commit
 
 
 def execute(directory, incoming, now, rules, *, research_runner=research_run, market_validator=validate):
@@ -39,11 +40,23 @@ def execute(directory, incoming, now, rules, *, research_runner=research_run, ma
     steps['advance_repeat'] = advance(incoming, directory, now, enrichment_enabled=False)
     if before != (directory/'holders-preview.json').read_bytes():
         raise ValueError('Same-period repeat mutated ledger')
-    try:
-        market = market_validator(incoming, registry, now)
-    except (OSError, ValueError, KeyError, TypeError) as exc:
-        market = {'status': 'incomplete', 'acceptance_status': 'incomplete',
-                  'alerts_enabled': False, 'error': str(exc), 'observed_at': now.isoformat()}
+    with locked(directory):
+        cache_path = directory/'holders-research-cache.json'
+        cache = json.loads(cache_path.read_text()) if cache_path.exists() else {'version':1,'entries':{},'failures':{}}
+        client = Client(cache, now, {'api.coingecko.com'}, budget=24)
+        def coingecko_fetch(url):
+            # Cache raw CG data only: its own quote timestamp is still validated
+            # on every use. Never stamp cached Dex pool data as a fresh quote.
+            return client.read(url, tag='market-coingecko-v1', ttl=1800)['data']
+        try:
+            market = market_validator(incoming, registry, now, coingecko_fetcher=coingecko_fetch)
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            market = {'status': 'incomplete', 'acceptance_status': 'incomplete',
+                      'alerts_enabled': False, 'error': str(exc), 'observed_at': now.isoformat()}
+        market['persistent_provider_cache'] = {'requests':client.used, 'cache_hits':client.hits,
+            'errors':client.errors, 'repairs':client.repairs,
+            'scope':'CoinGecko raw responses; provider quote timestamps still checked'}
+        commit(directory, {'holders-research-cache.json':cache})
     save(directory/'holders-market-audit.json', market)
     steps['market'] = market['status']
     steps['market_acceptance'] = market['acceptance_status']

@@ -152,3 +152,41 @@ class GitHistoryRecoveryTests(unittest.TestCase):
             recover_git(repo, state)
             self.assertEqual(before, (state/'holders-gap-history.json').read_bytes())
             self.assertFalse((state/'holders-preview.json').exists())
+
+
+class ProviderIsolationTests(unittest.TestCase):
+    def test_resource_404_does_not_disable_unrelated_token(self):
+        state={}
+        dex={'source':'dex','observed_at':NOW.isoformat(),'volume_24h':5,'liquidity':20}
+        cg={'source':'cg','observed_at':NOW.isoformat(),'market_cap':10,'max_supply':100,'supply_status':'offline_fixture'}
+        with patch('radar.holders_providers.dex_market',return_value=dex), patch(
+                'radar.holders_providers.cg_market',side_effect=[HTTPError('url',404,'missing',{},None),cg]) as provider:
+            missing=market(IDENTITY,None,clock=lambda:NOW,raw=True,provider_state=state)
+            self.assertEqual(missing['provider_diagnostics']['coingecko']['http_status'],404)
+            present=market({**IDENTITY,'address':'0x'+'34'*20},None,clock=lambda:NOW,raw=True,provider_state=state)
+            self.assertEqual(provider.call_count,2)
+            self.assertEqual(present['max_supply'],100)
+
+    def test_429_is_provider_wide_and_diagnosable(self):
+        state={}
+        with patch('radar.holders_providers.dex_market',return_value={'source':'dex','observed_at':NOW.isoformat()}), patch(
+                'radar.holders_providers.cg_market',side_effect=HTTPError('url',429,'limited',{},None)) as cg:
+            result=market(IDENTITY,None,clock=lambda:NOW,raw=True,provider_state=state)
+            market(IDENTITY,None,clock=lambda:NOW,raw=True,provider_state=state)
+            self.assertEqual(cg.call_count,1)
+            self.assertTrue(result['provider_diagnostics']['coingecko']['provider_circuit_opened'])
+            self.assertEqual(result['provider_diagnostics']['coingecko']['http_status'],429)
+
+    def test_cached_payload_cannot_refresh_old_provider_quote_timestamp(self):
+        from datetime import timedelta
+        from radar.holders_research_http import Client
+        import io
+        payload=ProviderTests().payload()
+        c=Client({'version':1,'entries':{},'failures':{}},NOW,{'provider.example'},
+                 opener=lambda *a,**k:io.BytesIO(json.dumps(payload).encode()))
+        c.read('https://provider.example/quote',ttl=86400)
+        later=NOW+timedelta(hours=7)
+        restarted=Client(c.cache,later,{'provider.example'},opener=lambda *a,**k:self.fail('cache should hit'))
+        with self.assertRaisesRegex(ValueError,'Stale'):
+            cg_market(IDENTITY,later,fetcher=lambda u:restarted.read('https://provider.example/quote')['data'])
+        self.assertEqual(restarted.hits,1)

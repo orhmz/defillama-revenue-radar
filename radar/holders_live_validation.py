@@ -10,7 +10,7 @@ from .holders_ledger import save
 from .holders_providers import market as fetch_market
 
 
-def validate(snapshot, registry, now):
+def validate(snapshot, registry, now, *, coingecko_fetcher=None):
     _, rows = feed(snapshot, now)
     results = []
     market_cache = {}
@@ -18,7 +18,8 @@ def validate(snapshot, registry, now):
     def cached_market(identity, revenue, **kwargs):
         key = (identity['chain_id'], identity['address'])
         if key not in market_cache:
-            market_cache[key] = fetch_market(identity, revenue, provider_state=provider_state, **kwargs)
+            market_cache[key] = fetch_market(identity, revenue, provider_state=provider_state,
+                                            coingecko_fetcher=coingecko_fetcher, **kwargs)
         # Raw market observations are shareable; revenue and valuation ratios
         # are still assessed independently for each protocol, never summed.
         return market_cache[key]
