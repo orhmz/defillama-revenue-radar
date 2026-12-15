@@ -78,3 +78,19 @@ revenue-funded buyback/burn/dağıtım saymaz. Tam fon akışları ayrı kanıt 
 Canary rezervasyonu, görev sonucunun üretilmesi ve cihaz teslimatı farklıdır.
 Mevcut marker tekrar gönderilmez; araçlar receipt sağlamıyorsa teslimat unknown
 kalır. Gerçek ChatGPT geçmişi yerine GitHub `dailyRevenue` yayınları içeri alınmaz.
+
+
+## 15 Aralık ek bakım kontrolleri
+
+`holders_ci_health` son 100 V2 branch run'ını okur; API hatasında eski kayıtlar korunur
+ama kontrol başarılı sayılmaz. `holders-ci-health.json` checksum'lı, run/attempt anahtarlı
+kalıcı hata kuyruğudur. Kuyruk kod değiştirme veya deploy yetkisi vermez; sonraki başarılı
+run kök nedenin çözüldüğünü kanıtlamaz. Tam tarihçenin tarandığı iddia edilmez.
+
+`holders_shadow` CoinGecko ham yanıtlarını ve retry durumunu mevcut kalıcı cache üzerinden
+kullanır. Her kullanımda market quote tarihi tekrar kontrol edilir. DexScreener havuz verisi
+bu cache ile yeni zaman damgası verilerek sunulmaz. HTTP 404 kaynak/token kapsamındadır;
+429 ve sağlayıcı kesintileri sağlayıcı kapsamında sınırlandırılır. Eksik arz eksik kalır.
+
+Güncel kabul ve devam noktası `docs/holders-v2-acceptance.json`; gerçek state/run/artefakt
+kanıtı `evidence/holders-v2/acceptance-2026-12-15.json` içindedir.
