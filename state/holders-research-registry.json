@@ -1,4 +1,28 @@
 {
+  "111": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+      "verified": true
+    },
+    "name": "Aave V2",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Polygon",
+      "Avalanche"
+    ],
+    "protocol_id": "111",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
   "118": {
     "cross_network_binding_reviewed": false,
     "identity": {
@@ -16,7 +40,49 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "1599": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+      "verified": true
+    },
+    "name": "Aave V3",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Polygon",
+      "Fantom",
+      "Arbitrum",
+      "Avalanche",
+      "OP Mainnet",
+      "Ethereum",
+      "Metis",
+      "Base",
+      "Gnosis",
+      "BSC",
+      "Scroll",
+      "ZKsync Era",
+      "Linea",
+      "Celo",
+      "Sonic",
+      "Soneium",
+      "Plasma",
+      "Mantle",
+      "MegaETH",
+      "X Layer",
+      "Monad"
+    ],
+    "protocol_id": "1599",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -48,7 +114,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -70,10 +136,117 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
+  },
+  "2197": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "chain_id": 1,
+      "source": "https://tokens.uniswap.org",
+      "verified": true
+    },
+    "name": "Uniswap V2",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Arbitrum",
+      "Polygon",
+      "OP Mainnet",
+      "Base",
+      "BSC",
+      "Avalanche",
+      "Zora",
+      "Blast",
+      "Unichain",
+      "Monad",
+      "X Layer",
+      "Ink",
+      "Tempo",
+      "Robinhood Chain",
+      "Arc",
+      "Elysium"
+    ],
+    "protocol_id": "2197",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "2198": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "chain_id": 1,
+      "source": "https://tokens.uniswap.org",
+      "verified": true
+    },
+    "name": "Uniswap V3",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Arbitrum",
+      "OP Mainnet",
+      "Polygon",
+      "Celo",
+      "BSC",
+      "ZKsync Era",
+      "Sei",
+      "Taiko",
+      "Scroll",
+      "Rootstock",
+      "Filecoin",
+      "Boba",
+      "Moonbeam",
+      "Manta",
+      "Mantle",
+      "Linea",
+      "Avalanche",
+      "Base",
+      "Polygon zkEVM",
+      "Blast",
+      "Gnosis",
+      "BOB",
+      "Lisk",
+      "Corn",
+      "Unichain",
+      "Hemi",
+      "Saga",
+      "LightLink",
+      "GOAT",
+      "XDC",
+      "Lens",
+      "Telos",
+      "World Chain",
+      "Nibiru",
+      "Plasma",
+      "Monad",
+      "Etherlink",
+      "Sonic",
+      "Zora",
+      "X Layer",
+      "Robinhood Chain",
+      "Ink",
+      "Tempo",
+      "0G",
+      "Arc",
+      "Redbelly",
+      "Elysium"
+    ],
+    "protocol_id": "2198",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "2529": {
     "cross_network_binding_reviewed": false,
@@ -94,7 +267,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -126,7 +299,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -148,7 +321,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -190,7 +363,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -212,7 +385,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "97f85451f3209856874e74c2100063d9daaa482efc26a1d6b75651ad18f4e1d0",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -246,7 +419,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "15c25580e7efa035d8bfec4f21e3b463973e75856998264cc8b2650a13432c0a",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -268,7 +441,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "aff6958e367d00e1f0dc6c973e749d899173513f75c5ca7da0c0a0478430fdaa",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -294,7 +467,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -316,10 +489,52 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "399979d0461536b5b31da69c9a51be5617b7298abb3da725ee4d89d0f343f39f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
+  },
+  "5690": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+      "chain_id": 1,
+      "source": "https://tokens.uniswap.org",
+      "verified": true
+    },
+    "name": "Uniswap V4",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Unichain",
+      "OP Mainnet",
+      "Base",
+      "Arbitrum",
+      "Polygon",
+      "Blast",
+      "Zora",
+      "World Chain",
+      "Ink",
+      "Soneium",
+      "Avalanche",
+      "BSC",
+      "Monad",
+      "X Layer",
+      "MegaETH",
+      "Robinhood Chain",
+      "Celo",
+      "Tempo",
+      "Arc",
+      "Elysium"
+    ],
+    "protocol_id": "5690",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
   },
   "5936": {
     "cross_network_binding_reviewed": false,
@@ -338,7 +553,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "399979d0461536b5b31da69c9a51be5617b7298abb3da725ee4d89d0f343f39f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
@@ -360,7 +575,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
@@ -385,7 +600,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -407,7 +622,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -429,7 +644,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -452,7 +667,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "6324a7f78f9a5736f11ace0dc0dc3fdf4f2edea6eac66290bcfd631bfb9b5da7",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "BSC"
@@ -474,7 +689,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "2ba283a93a2855688066f818fdc2d899c2d70d96f0ee383fc237344315ec788f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -496,7 +711,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "77f759f2cd8ff5563ac3ae12a911af95de33b59f30a7d02d52ea03e1be841b66",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
@@ -519,7 +734,32 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "2ba283a93a2855688066f818fdc2d899c2d70d96f0ee383fc237344315ec788f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
+    },
+    "reviewed": true,
+    "token_network": "Ethereum"
+  },
+  "7594": {
+    "cross_network_binding_reviewed": false,
+    "identity": {
+      "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "chain_id": 1,
+      "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+      "verified": true
+    },
+    "name": "Aave V4",
+    "protocol_chain": "Ethereum",
+    "protocol_execution_chains": [
+      "Ethereum",
+      "Avalanche",
+      "Arc",
+      "Base"
+    ],
+    "protocol_id": "7594",
+    "review": {
+      "method": "official_binding_and_independent_metadata_and_rpc",
+      "official_source_sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -544,7 +784,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "399979d0461536b5b31da69c9a51be5617b7298abb3da725ee4d89d0f343f39f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
@@ -566,7 +806,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -589,7 +829,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -611,7 +851,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "2ba283a93a2855688066f818fdc2d899c2d70d96f0ee383fc237344315ec788f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Ethereum"
@@ -633,7 +873,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "399979d0461536b5b31da69c9a51be5617b7298abb3da725ee4d89d0f343f39f",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
@@ -662,7 +902,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "7ed19567a192aeb4d2761c03de193dbc8bcc5393a7d717470f2eccf3e0b0a0a6",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Base"
@@ -691,7 +931,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "7ed19567a192aeb4d2761c03de193dbc8bcc5393a7d717470f2eccf3e0b0a0a6",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Base"
@@ -713,7 +953,7 @@
     "review": {
       "method": "official_binding_and_independent_metadata_and_rpc",
       "official_source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-      "retrieved_at": "2026-12-17T11:08:19.702040+00:00"
+      "retrieved_at": "2026-12-17T15:44:41.935348+00:00"
     },
     "reviewed": true,
     "token_network": "Solana"
