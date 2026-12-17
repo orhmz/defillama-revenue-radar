@@ -4,15 +4,7 @@
   "failed_protocols": [],
   "incomplete_market_fields": {},
   "missing_extended_fields": {
-    "111": [
-      "circulating_supply",
-      "max_supply"
-    ],
     "118": [
-      "circulating_supply",
-      "max_supply"
-    ],
-    "1599": [
       "circulating_supply",
       "max_supply"
     ],
@@ -96,10 +88,6 @@
       "circulating_supply",
       "max_supply"
     ],
-    "7594": [
-      "circulating_supply",
-      "max_supply"
-    ],
     "7768": [
       "circulating_supply",
       "max_supply"
@@ -134,7 +122,7 @@
     ]
   },
   "mode": "live_provider_read_only",
-  "observed_at": "2026-12-16T17:08:25.948553+00:00",
+  "observed_at": "2026-12-17T05:08:24.277775+00:00",
   "persistent_provider_cache": {
     "cache_hits": 0,
     "errors": [],
@@ -145,92 +133,8 @@
   "results": [
     {
       "assessment": {
-        "coverage_pct": 30,
-        "maximum_possible": 80.0,
-        "missing": [
-          "mechanism",
-          "momentum",
-          "evidence",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 10.0
-      },
-      "details": {
-        "market": {
-          "annualized_revenue_usd": 0.0,
-          "circulating_supply": null,
-          "fdv": 1350791847,
-          "fdv_yield_pct": 0.0,
-          "field_sources": {
-            "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            }
-          },
-          "liquidity": 3837037.07,
-          "liquidity_scope": "largest matching pool only",
-          "market_cap": 1303191021,
-          "max_supply": null,
-          "mc_yield_pct": 0.0,
-          "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x5aB53EE1d50eeF2C1DD3d5402789cd27bB52c1bB",
-          "price_usd": 84.42,
-          "provider_diagnostics": {
-            "coingecko": {
-              "error_type": "Unavailable",
-              "http_status": null,
-              "provider_circuit_opened": false
-            }
-          },
-          "provider_errors": {
-            "coingecko": "Unavailable"
-          },
-          "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-          "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
-          "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 749179.26,
-          "volume_scope": "selected pool only"
-        }
-      },
-      "errors": {},
-      "market_coverage": {
-        "assessed_chain": "Ethereum",
-        "assessed_token_network": "Ethereum",
-        "protocol_execution_chains": [
-          "Ethereum",
-          "Polygon",
-          "Avalanche"
-        ],
-        "protocol_wide_verified": false,
-        "unsupported_chains": []
-      },
-      "notification_eligible": false,
-      "protocol_id": "111"
-    },
-    {
-      "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 65.68,
+        "maximum_possible": 65.77,
         "missing": [
           "mechanism",
           "evidence",
@@ -239,33 +143,33 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 15.68
+        "score": 15.77
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 145529563.66666666,
+          "annualized_revenue_usd": 146280904.0,
           "circulating_supply": null,
           "fdv": 954708687,
-          "fdv_yield_pct": 15.243347593700765,
+          "fdv_yield_pct": 15.322045980293883,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             }
           },
@@ -273,9 +177,9 @@
           "liquidity_scope": "largest matching pool only",
           "market_cap": 954708687,
           "max_supply": null,
-          "mc_yield_pct": 15.243347593700765,
+          "mc_yield_pct": 15.322045980293883,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x13dffad596ddfe401253f257f7568679149149615b8de0470b0736b8df2d555b",
           "price_usd": 0.04072,
           "provider_diagnostics": {
@@ -310,125 +214,8 @@
     },
     {
       "assessment": {
-        "coverage_pct": 30,
-        "maximum_possible": 80.0,
-        "missing": [
-          "mechanism",
-          "momentum",
-          "evidence",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 10.0
-      },
-      "details": {
-        "market": {
-          "annualized_revenue_usd": 0.0,
-          "circulating_supply": null,
-          "fdv": 1350791847,
-          "fdv_yield_pct": 0.0,
-          "field_sources": {
-            "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            }
-          },
-          "liquidity": 3837037.07,
-          "liquidity_scope": "largest matching pool only",
-          "market_cap": 1303191021,
-          "max_supply": null,
-          "mc_yield_pct": 0.0,
-          "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x5aB53EE1d50eeF2C1DD3d5402789cd27bB52c1bB",
-          "price_usd": 84.42,
-          "provider_diagnostics": {
-            "coingecko": {
-              "error_type": "Unavailable",
-              "http_status": null,
-              "provider_circuit_opened": false
-            }
-          },
-          "provider_errors": {
-            "coingecko": "Unavailable"
-          },
-          "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-          "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
-          "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 749179.26,
-          "volume_scope": "selected pool only"
-        }
-      },
-      "errors": {},
-      "market_coverage": {
-        "assessed_chain": "Ethereum",
-        "assessed_token_network": "Ethereum",
-        "protocol_execution_chains": [
-          "Polygon",
-          "Fantom",
-          "Arbitrum",
-          "Avalanche",
-          "OP Mainnet",
-          "Ethereum",
-          "Metis",
-          "Base",
-          "Gnosis",
-          "BSC",
-          "Scroll",
-          "ZKsync Era",
-          "Linea",
-          "Celo",
-          "Sonic",
-          "Soneium",
-          "Plasma",
-          "Mantle",
-          "MegaETH",
-          "X Layer",
-          "Monad"
-        ],
-        "protocol_wide_verified": false,
-        "unsupported_chains": [
-          "Celo",
-          "Fantom",
-          "Gnosis",
-          "Linea",
-          "Mantle",
-          "MegaETH",
-          "Metis",
-          "Monad",
-          "Plasma",
-          "Scroll",
-          "Soneium",
-          "Sonic",
-          "X Layer",
-          "ZKsync Era"
-        ]
-      },
-      "notification_eligible": false,
-      "protocol_id": "1599"
-    },
-    {
-      "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 79.03,
+        "maximum_possible": 71.59,
         "missing": [
           "mechanism",
           "evidence",
@@ -437,45 +224,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 29.03
+        "score": 21.59
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 7895655.666666667,
+          "annualized_revenue_usd": 8091563.333333333,
           "circulating_supply": null,
-          "fdv": 472907578,
-          "fdv_yield_pct": 1.6695980428265982,
+          "fdv": 488445223,
+          "fdv_yield_pct": 1.6565958581057374,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             }
           },
-          "liquidity": 4133894.53,
+          "liquidity": 4255722.93,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 472907578,
+          "market_cap": 488445223,
           "max_supply": null,
-          "mc_yield_pct": 1.6695980428265982,
+          "mc_yield_pct": 1.6565958581057374,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x7f51c8AaA6B0599aBd16674e2b17FEc7a9f674A1",
-          "price_usd": 1.33,
+          "price_usd": 1.38,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -489,7 +276,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 259928.37,
+          "volume_24h": 231936.33,
           "volume_scope": "selected pool only"
         }
       },
@@ -527,7 +314,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 61.67,
+        "maximum_possible": 61.54,
         "missing": [
           "mechanism",
           "evidence",
@@ -536,45 +323,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 11.67
+        "score": 11.54
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 9805883.166666666,
+          "annualized_revenue_usd": 9673120.5,
           "circulating_supply": null,
-          "fdv": 587757642,
-          "fdv_yield_pct": 1.668354856824927,
+          "fdv": 629077990,
+          "fdv_yield_pct": 1.5376663392721783,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             }
           },
-          "liquidity": 5035295.31,
+          "liquidity": 5209906.45,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 286030260,
+          "market_cap": 306138667,
           "max_supply": null,
-          "mc_yield_pct": 3.4282677527428973,
+          "mc_yield_pct": 3.159718631687908,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
-          "price_usd": 1.059,
+          "price_usd": 1.13,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -588,7 +375,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 555287.15,
+          "volume_24h": 653210.13,
           "volume_scope": "selected pool only"
         }
       },
@@ -621,41 +408,41 @@
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 14170.638333333334,
+          "annualized_revenue_usd": 14099.706666666665,
           "circulating_supply": null,
-          "fdv": 472907578,
-          "fdv_yield_pct": 0.0029964921250074227,
+          "fdv": 488445223,
+          "fdv_yield_pct": 0.0028866505398634362,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             }
           },
-          "liquidity": 4133894.53,
+          "liquidity": 4255722.93,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 472907578,
+          "market_cap": 488445223,
           "max_supply": null,
-          "mc_yield_pct": 0.0029964921250074227,
+          "mc_yield_pct": 0.0028866505398634362,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x7f51c8AaA6B0599aBd16674e2b17FEc7a9f674A1",
-          "price_usd": 1.33,
+          "price_usd": 1.38,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -669,7 +456,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 259928.37,
+          "volume_24h": 231936.33,
           "volume_scope": "selected pool only"
         }
       },
@@ -691,7 +478,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 62.47,
+        "maximum_possible": 62.36,
         "missing": [
           "mechanism",
           "evidence",
@@ -700,45 +487,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 12.47
+        "score": 12.36
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 11669025.666666666,
+          "annualized_revenue_usd": 11523634.0,
           "circulating_supply": null,
-          "fdv": 472907578,
-          "fdv_yield_pct": 2.46750659315226,
+          "fdv": 488445223,
+          "fdv_yield_pct": 2.359247968323359,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             }
           },
-          "liquidity": 4133894.53,
+          "liquidity": 4255722.93,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 472907578,
+          "market_cap": 488445223,
           "max_supply": null,
-          "mc_yield_pct": 2.46750659315226,
+          "mc_yield_pct": 2.359247968323359,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x7f51c8AaA6B0599aBd16674e2b17FEc7a9f674A1",
-          "price_usd": 1.33,
+          "price_usd": 1.38,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -752,7 +539,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 259928.37,
+          "volume_24h": 231936.33,
           "volume_scope": "selected pool only"
         }
       },
@@ -789,7 +576,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 60.42,
+        "maximum_possible": 60.35,
         "missing": [
           "mechanism",
           "evidence",
@@ -798,45 +585,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.42
+        "score": 10.35
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 1238384.1666666667,
+          "annualized_revenue_usd": 1096606.0,
           "circulating_supply": null,
-          "fdv": 293736537,
-          "fdv_yield_pct": 0.4215969110668268,
+          "fdv": 309446439,
+          "fdv_yield_pct": 0.3543766745365585,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             }
           },
-          "liquidity": 959438.81,
+          "liquidity": 997619.56,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 293736537,
+          "market_cap": 309446439,
           "max_supply": null,
-          "mc_yield_pct": 0.4215969110668268,
+          "mc_yield_pct": 0.3543766745365585,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2-0xD533a949740bb3306d119CC777fa900bA034cd52",
-          "price_usd": 0.1202,
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
+          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xf939E0A03FB07F59A73314E73794Be0E57ac1b4E-0xD533a949740bb3306d119CC777fa900bA034cd52",
+          "price_usd": 0.1266,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -850,7 +637,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 182867.17,
+          "volume_24h": 274763.71,
           "volume_scope": "selected pool only"
         }
       },
@@ -870,7 +657,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 65.55,
+        "maximum_possible": 65.76,
         "missing": [
           "mechanism",
           "evidence",
@@ -879,45 +666,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 15.55
+        "score": 15.76
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 16314672.666666666,
+          "annualized_revenue_usd": 17815613.5,
           "circulating_supply": null,
-          "fdv": 293736537,
-          "fdv_yield_pct": 5.554185677169151,
+          "fdv": 309446439,
+          "fdv_yield_pct": 5.75725271151044,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             }
           },
-          "liquidity": 959438.81,
+          "liquidity": 997619.56,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 293736537,
+          "market_cap": 309446439,
           "max_supply": null,
-          "mc_yield_pct": 5.554185677169151,
+          "mc_yield_pct": 5.75725271151044,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2-0xD533a949740bb3306d119CC777fa900bA034cd52",
-          "price_usd": 0.1202,
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
+          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xf939E0A03FB07F59A73314E73794Be0E57ac1b4E-0xD533a949740bb3306d119CC777fa900bA034cd52",
+          "price_usd": 0.1266,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -931,7 +718,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 182867.17,
+          "volume_24h": 274763.71,
           "volume_scope": "selected pool only"
         }
       },
@@ -986,7 +773,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 65.22,
+        "maximum_possible": 64.94,
         "missing": [
           "mechanism",
           "evidence",
@@ -995,45 +782,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 15.22
+        "score": 14.94
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 4196417.166666667,
+          "annualized_revenue_usd": 4195504.666666667,
           "circulating_supply": null,
-          "fdv": 80385810,
-          "fdv_yield_pct": 5.220345688706336,
+          "fdv": 84907835,
+          "fdv_yield_pct": 4.94124560668243,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
             }
           },
-          "liquidity": 2696764.29,
+          "liquidity": 2859591.87,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 74915168,
+          "market_cap": 79129448,
           "max_supply": null,
-          "mc_yield_pct": 5.601558774675199,
+          "mc_yield_pct": 5.302077510595887,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xB576491F1E6e5E62f1d8F26062Ee822B40B0E0d4",
-          "price_usd": 0.8038,
+          "price_usd": 0.849,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1047,7 +834,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 243638.54,
+          "volume_24h": 184125.43,
           "volume_scope": "selected pool only"
         }
       },
@@ -1067,7 +854,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 81.82,
+        "maximum_possible": 78.13,
         "missing": [
           "mechanism",
           "evidence",
@@ -1076,45 +863,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 31.82
+        "score": 28.13
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 4185248.1666666665,
+          "annualized_revenue_usd": 3722659.3333333335,
           "circulating_supply": null,
-          "fdv": 229456535,
-          "fdv_yield_pct": 1.8239829894871666,
+          "fdv": 236746510,
+          "fdv_yield_pct": 1.5724241651263764,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x808507121b80c02388fad14726482e061b8da827"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x808507121b80c02388fad14726482e061b8da827"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x808507121b80c02388fad14726482e061b8da827"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x808507121b80c02388fad14726482e061b8da827"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x808507121b80c02388fad14726482e061b8da827"
             }
           },
-          "liquidity": 359565.48,
+          "liquidity": 366228.38,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 141961888,
+          "market_cap": 146440889,
           "max_supply": null,
-          "mc_yield_pct": 2.9481491304670917,
+          "mc_yield_pct": 2.542090094340614,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x57aF956d3E2cCa3B86f3D8C6772C03ddca3eAacB",
-          "price_usd": 0.815,
+          "price_usd": 0.8409,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1128,7 +915,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x808507121b80c02388fad14726482e061b8da827",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 250466.06,
+          "volume_24h": 350220.06,
           "volume_scope": "selected pool only"
         }
       },
@@ -1169,7 +956,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 60.82,
+        "maximum_possible": 60.76,
         "missing": [
           "mechanism",
           "evidence",
@@ -1178,45 +965,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.82
+        "score": 10.76
       },
       "details": {
         "market": {
           "annualized_revenue_usd": 55368322.166666664,
           "circulating_supply": null,
-          "fdv": 6743951729,
-          "fdv_yield_pct": 0.8210070948250505,
+          "fdv": 7292225862,
+          "fdv_yield_pct": 0.7592787608951143,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca"
             }
           },
-          "liquidity": 11508897.1,
+          "liquidity": 12309927.15,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 5171600110,
+          "market_cap": 5592044188,
           "max_supply": null,
-          "mc_yield_pct": 1.0706226504173129,
+          "mc_yield_pct": 0.9901266925873345,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xa6Cc3C2531FdaA6Ae1A3CA84c2855806728693e8",
-          "price_usd": 6.74,
+          "price_usd": 7.29,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1230,7 +1017,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x514910771af9ca656af840dff83e8264ecf986ca",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 3115587.93,
+          "volume_24h": 5323770.07,
           "volume_scope": "selected pool only"
         }
       },
@@ -1266,39 +1053,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 293736537,
+          "fdv": 309446439,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             }
           },
-          "liquidity": 959438.81,
+          "liquidity": 997619.56,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 293736537,
+          "market_cap": 309446439,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2-0xD533a949740bb3306d119CC777fa900bA034cd52",
-          "price_usd": 0.1202,
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
+          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xf939E0A03FB07F59A73314E73794Be0E57ac1b4E-0xD533a949740bb3306d119CC777fa900bA034cd52",
+          "price_usd": 0.1266,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1312,7 +1099,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 182867.17,
+          "volume_24h": 274763.71,
           "volume_scope": "selected pool only"
         }
       },
@@ -1339,7 +1126,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 71.52,
+        "maximum_possible": 70.3,
         "missing": [
           "mechanism",
           "evidence",
@@ -1348,45 +1135,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 21.52
+        "score": 20.3
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 178461481.83333334,
+          "annualized_revenue_usd": 176775778.0,
           "circulating_supply": null,
-          "fdv": 1884198447,
-          "fdv_yield_pct": 9.471480146768922,
+          "fdv": 2070204133,
+          "fdv_yield_pct": 8.539050578738266,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             }
           },
-          "liquidity": 17321799.91,
+          "liquidity": 18160221.43,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 800902439,
+          "market_cap": 879966514,
           "max_supply": null,
-          "mc_yield_pct": 22.28254942713857,
+          "mc_yield_pct": 20.08892102001054,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-          "price_usd": 0.002296,
+          "price_usd": 0.002522,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1400,7 +1187,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 1713757.15,
+          "volume_24h": 2032150.14,
           "volume_scope": "selected pool only"
         }
       },
@@ -1436,39 +1223,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 1884198447,
+          "fdv": 2070204133,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             }
           },
-          "liquidity": 17321799.91,
+          "liquidity": 18160221.43,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 800902439,
+          "market_cap": 879966514,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-          "price_usd": 0.002296,
+          "price_usd": 0.002522,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1482,7 +1269,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 1713757.15,
+          "volume_24h": 2032150.14,
           "volume_scope": "selected pool only"
         }
       },
@@ -1502,7 +1289,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 60.14,
+        "maximum_possible": 60.13,
         "missing": [
           "mechanism",
           "evidence",
@@ -1511,45 +1298,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.14
+        "score": 10.13
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 794264.3333333334,
+          "annualized_revenue_usd": 791478.1666666666,
           "circulating_supply": null,
-          "fdv": 587757642,
-          "fdv_yield_pct": 0.1351346671785738,
+          "fdv": 629077990,
+          "fdv_yield_pct": 0.1258155871367661,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             }
           },
-          "liquidity": 5035295.31,
+          "liquidity": 5209906.45,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 286030260,
+          "market_cap": 306138667,
           "max_supply": null,
-          "mc_yield_pct": 0.2776854215820848,
+          "mc_yield_pct": 0.2585358375087805,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
-          "price_usd": 1.059,
+          "price_usd": 1.13,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1563,7 +1350,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 555287.15,
+          "volume_24h": 653210.13,
           "volume_scope": "selected pool only"
         }
       },
@@ -1583,7 +1370,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 60.26,
+        "maximum_possible": 60.25,
         "missing": [
           "mechanism",
           "evidence",
@@ -1592,45 +1379,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.26
+        "score": 10.25
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 1211763.5,
+          "annualized_revenue_usd": 1226728.5,
           "circulating_supply": null,
-          "fdv": 472907578,
-          "fdv_yield_pct": 0.25623685395880885,
+          "fdv": 488445223,
+          "fdv_yield_pct": 0.2511496565501266,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             }
           },
-          "liquidity": 4133894.53,
+          "liquidity": 4255722.93,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 472907578,
+          "market_cap": 488445223,
           "max_supply": null,
-          "mc_yield_pct": 0.25623685395880885,
+          "mc_yield_pct": 0.2511496565501266,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x7f51c8AaA6B0599aBd16674e2b17FEc7a9f674A1",
-          "price_usd": 1.33,
+          "price_usd": 1.38,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1644,7 +1431,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 259928.37,
+          "volume_24h": 231936.33,
           "volume_scope": "selected pool only"
         }
       },
@@ -1670,7 +1457,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 60.66,
+        "maximum_possible": 60.65,
         "missing": [
           "mechanism",
           "evidence",
@@ -1679,45 +1466,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.66
+        "score": 10.65
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 3113827.1666666665,
+          "annualized_revenue_usd": 3170974.0,
           "circulating_supply": null,
-          "fdv": 472907578,
-          "fdv_yield_pct": 0.6584430682704489,
+          "fdv": 488445223,
+          "fdv_yield_pct": 0.6491974638474456,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             }
           },
-          "liquidity": 4133894.53,
+          "liquidity": 4255722.93,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 472907578,
+          "market_cap": 488445223,
           "max_supply": null,
-          "mc_yield_pct": 0.6584430682704489,
+          "mc_yield_pct": 0.6491974638474456,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x7f51c8AaA6B0599aBd16674e2b17FEc7a9f674A1",
-          "price_usd": 1.33,
+          "price_usd": 1.38,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1731,7 +1518,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 259928.37,
+          "volume_24h": 231936.33,
           "volume_scope": "selected pool only"
         }
       },
@@ -1764,41 +1551,41 @@
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 102179.195,
+          "annualized_revenue_usd": 91046.69499999999,
           "circulating_supply": null,
-          "fdv": 472907578,
-          "fdv_yield_pct": 0.02160658863453442,
+          "fdv": 488445223,
+          "fdv_yield_pct": 0.018640103477887835,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
             }
           },
-          "liquidity": 4133894.53,
+          "liquidity": 4255722.93,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 472907578,
+          "market_cap": 488445223,
           "max_supply": null,
-          "mc_yield_pct": 0.02160658863453442,
+          "mc_yield_pct": 0.018640103477887835,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x7f51c8AaA6B0599aBd16674e2b17FEc7a9f674A1",
-          "price_usd": 1.33,
+          "price_usd": 1.38,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1812,7 +1599,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 259928.37,
+          "volume_24h": 231936.33,
           "volume_scope": "selected pool only"
         }
       },
@@ -1832,7 +1619,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 61.38,
+        "maximum_possible": 61.34,
         "missing": [
           "mechanism",
           "evidence",
@@ -1841,45 +1628,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 11.38
+        "score": 11.34
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 40967235.0,
+          "annualized_revenue_usd": 40713718.166666664,
           "circulating_supply": null,
-          "fdv": 2970531207,
-          "fdv_yield_pct": 1.3791215154872467,
+          "fdv": 3032778303,
+          "fdv_yield_pct": 1.3424561276501148,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a"
             }
           },
-          "liquidity": 555870.05,
+          "liquidity": 568333.92,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 972584924,
+          "market_cap": 992965315,
           "max_supply": null,
-          "mc_yield_pct": 4.2122013192957946,
+          "mc_yield_pct": 4.10021554143275,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xb040ea24a4Ef35a3ED400B0fF26D8B6F30DEEcaD",
-          "price_usd": 0.3843,
+          "price_usd": 0.3924,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1893,7 +1680,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/bsc/0x000ae314e2a2172a039b26378814c252734f556a",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 200459.79,
+          "volume_24h": 152493.51,
           "volume_scope": "selected pool only"
         }
       },
@@ -1916,7 +1703,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 63.52,
+        "maximum_possible": 62.97,
         "missing": [
           "mechanism",
           "evidence",
@@ -1925,45 +1712,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 13.52
+        "score": 12.97
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 73570154.33333333,
+          "annualized_revenue_usd": 72596699.33333333,
           "circulating_supply": null,
-          "fdv": 2091172662,
-          "fdv_yield_pct": 3.5181291181843752,
+          "fdv": 2444777955,
+          "fdv_yield_pct": 2.96945983110083,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             }
           },
-          "liquidity": 566764.25,
+          "liquidity": 620225.4,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 2091172662,
+          "market_cap": 2444777955,
           "max_supply": null,
-          "mc_yield_pct": 3.5181291181843752,
+          "mc_yield_pct": 2.96945983110083,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xcD4AbaF39691dCBb877165B7ba6D04ec6436C22a",
-          "price_usd": 2.12,
+          "price_usd": 2.48,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -1977,7 +1764,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 245624.56,
+          "volume_24h": 221792.64,
           "volume_scope": "selected pool only"
         }
       },
@@ -1999,7 +1786,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 82.42,
+        "maximum_possible": 82.26,
         "missing": [
           "mechanism",
           "evidence",
@@ -2008,45 +1795,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 32.42
+        "score": 32.26
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 29581777.833333332,
+          "annualized_revenue_usd": 29064402.5,
           "circulating_supply": null,
-          "fdv": 19816761,
-          "fdv_yield_pct": 149.27655348587658,
+          "fdv": 20623475,
+          "fdv_yield_pct": 140.9287353367946,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
             }
           },
-          "liquidity": 472294.25,
+          "liquidity": 479380.23,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 19816761,
+          "market_cap": 20623475,
           "max_supply": null,
-          "mc_yield_pct": 149.27655348587658,
+          "mc_yield_pct": 140.9287353367946,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "C7hF6MvQwErhsf1KrFvnKzdArb9PsofFiwZdipo9c7cz",
-          "price_usd": 73.84,
+          "price_usd": 76.84,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2060,7 +1847,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 42490.57,
+          "volume_24h": 49289.66,
           "volume_scope": "selected pool only"
         }
       },
@@ -2096,39 +1883,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 2091172662,
+          "fdv": 2444777955,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             }
           },
-          "liquidity": 566764.25,
+          "liquidity": 620225.4,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 2091172662,
+          "market_cap": 2444777955,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xcD4AbaF39691dCBb877165B7ba6D04ec6436C22a",
-          "price_usd": 2.12,
+          "price_usd": 2.48,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2142,7 +1929,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 245624.56,
+          "volume_24h": 221792.64,
           "volume_scope": "selected pool only"
         }
       },
@@ -2182,126 +1969,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 1350791847,
+          "fdv": 2070204133,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            },
-            "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
-              "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
-            }
-          },
-          "liquidity": 3837037.07,
-          "liquidity_scope": "largest matching pool only",
-          "market_cap": 1303191021,
-          "max_supply": null,
-          "mc_yield_pct": 0.0,
-          "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x5aB53EE1d50eeF2C1DD3d5402789cd27bB52c1bB",
-          "price_usd": 84.42,
-          "provider_diagnostics": {
-            "coingecko": {
-              "error_type": "Unavailable",
-              "http_status": null,
-              "provider_circuit_opened": false
-            }
-          },
-          "provider_errors": {
-            "coingecko": "Unavailable"
-          },
-          "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-          "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
-          "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 749179.26,
-          "volume_scope": "selected pool only"
-        }
-      },
-      "errors": {},
-      "market_coverage": {
-        "assessed_chain": "Ethereum",
-        "assessed_token_network": "Ethereum",
-        "protocol_execution_chains": [
-          "Ethereum",
-          "Avalanche",
-          "Arc",
-          "Base"
-        ],
-        "protocol_wide_verified": false,
-        "unsupported_chains": [
-          "Arc"
-        ]
-      },
-      "notification_eligible": false,
-      "protocol_id": "7594"
-    },
-    {
-      "assessment": {
-        "coverage_pct": 30,
-        "maximum_possible": 80.0,
-        "missing": [
-          "mechanism",
-          "momentum",
-          "evidence",
-          "tokenomics"
-        ],
-        "model": "preview_v1",
-        "notification_eligible": false,
-        "priority": "low_or_incomplete",
-        "score": 10.0
-      },
-      "details": {
-        "market": {
-          "annualized_revenue_usd": 0.0,
-          "circulating_supply": null,
-          "fdv": 1884198447,
-          "fdv_yield_pct": 0.0,
-          "field_sources": {
-            "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             }
           },
-          "liquidity": 17321799.91,
+          "liquidity": 18160221.43,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 800902439,
+          "market_cap": 879966514,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-          "price_usd": 0.002296,
+          "price_usd": 0.002522,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2315,7 +2015,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 1713757.15,
+          "volume_24h": 2032150.14,
           "volume_scope": "selected pool only"
         }
       },
@@ -2358,23 +2058,23 @@
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x56072c95faa701256059aa122697b133aded9279"
             }
           },
@@ -2384,7 +2084,7 @@
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0x13dffad596ddfe401253f257f7568679149149615b8de0470b0736b8df2d555b",
           "price_usd": 0.04072,
           "provider_diagnostics": {
@@ -2436,39 +2136,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 293736537,
+          "fdv": 309446439,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52"
             }
           },
-          "liquidity": 959438.81,
+          "liquidity": 997619.56,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 293736537,
+          "market_cap": 309446439,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
-          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2-0xD533a949740bb3306d119CC777fa900bA034cd52",
-          "price_usd": 0.1202,
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
+          "pair_address": "0x4eBdF703948ddCEA3B11f675B4D1Fba9d2414A14-0xf939E0A03FB07F59A73314E73794Be0E57ac1b4E-0xD533a949740bb3306d119CC777fa900bA034cd52",
+          "price_usd": 0.1266,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2482,7 +2182,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xd533a949740bb3306d119cc777fa900ba034cd52",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 182867.17,
+          "volume_24h": 274763.71,
           "volume_scope": "selected pool only"
         }
       },
@@ -2519,39 +2219,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 2091172662,
+          "fdv": 2444777955,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
             }
           },
-          "liquidity": 566764.25,
+          "liquidity": 620225.4,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 2091172662,
+          "market_cap": 2444777955,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xcD4AbaF39691dCBb877165B7ba6D04ec6436C22a",
-          "price_usd": 2.12,
+          "price_usd": 2.48,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2565,7 +2265,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 245624.56,
+          "volume_24h": 221792.64,
           "volume_scope": "selected pool only"
         }
       },
@@ -2603,39 +2303,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 1884198447,
+          "fdv": 2070204133,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
             }
           },
-          "liquidity": 17321799.91,
+          "liquidity": 18160221.43,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 800902439,
+          "market_cap": 879966514,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "2uF4Xh61rDwxnG9woyxsVQP7zuA6kLFpb3NvnRQeoiSd",
-          "price_usd": 0.002296,
+          "price_usd": 0.002522,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2649,7 +2349,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 1713757.15,
+          "volume_24h": 2032150.14,
           "volume_scope": "selected pool only"
         }
       },
@@ -2669,7 +2369,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 73.63,
+        "maximum_possible": 72.91,
         "missing": [
           "mechanism",
           "evidence",
@@ -2678,45 +2378,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 23.63
+        "score": 22.91
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 94073846.83333333,
+          "annualized_revenue_usd": 93870687.83333333,
           "circulating_supply": null,
-          "fdv": 690319014,
-          "fdv_yield_pct": 13.627590277171958,
+          "fdv": 726951615,
+          "fdv_yield_pct": 12.912921011026757,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             }
           },
-          "liquidity": 2942090.25,
+          "liquidity": 4033244.03,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 342090968,
+          "market_cap": 360124975,
           "max_supply": null,
-          "mc_yield_pct": 27.499658170844583,
+          "mc_yield_pct": 26.06614213116803,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xD0Acf293547457Fb4fE9eE32CA93e89497626816",
-          "price_usd": 0.3176,
+          "price_usd": 0.3343,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2730,7 +2430,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 129043.23,
+          "volume_24h": 192695.91,
           "volume_scope": "selected pool only"
         }
       },
@@ -2762,7 +2462,7 @@
     {
       "assessment": {
         "coverage_pct": 50,
-        "maximum_possible": 60.62,
+        "maximum_possible": 60.59,
         "missing": [
           "mechanism",
           "evidence",
@@ -2771,45 +2471,45 @@
         "model": "preview_v1",
         "notification_eligible": false,
         "priority": "low_or_incomplete",
-        "score": 10.62
+        "score": 10.59
       },
       "details": {
         "market": {
-          "annualized_revenue_usd": 4308618.166666667,
+          "annualized_revenue_usd": 4256909.833333333,
           "circulating_supply": null,
-          "fdv": 690319014,
-          "fdv_yield_pct": 0.6241488470237424,
+          "fdv": 726951615,
+          "fdv_yield_pct": 0.585583654468301,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
             }
           },
-          "liquidity": 2942090.25,
+          "liquidity": 4033244.03,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 342090968,
+          "market_cap": 360124975,
           "max_supply": null,
-          "mc_yield_pct": 1.259494862391885,
+          "mc_yield_pct": 1.182064596695448,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "0xD0Acf293547457Fb4fE9eE32CA93e89497626816",
-          "price_usd": 0.3176,
+          "price_usd": 0.3343,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2823,7 +2523,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/base/0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 129043.23,
+          "volume_24h": 192695.91,
           "volume_scope": "selected pool only"
         }
       },
@@ -2871,39 +2571,39 @@
         "market": {
           "annualized_revenue_usd": 0.0,
           "circulating_supply": null,
-          "fdv": 587757642,
+          "fdv": 629077990,
           "fdv_yield_pct": 0.0,
           "field_sources": {
             "fdv": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "liquidity": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "market_cap": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "price_usd": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             },
             "volume_24h": {
-              "observed_at": "2026-12-16T17:08:25.948553+00:00",
+              "observed_at": "2026-12-17T05:08:24.277775+00:00",
               "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
             }
           },
-          "liquidity": 5035295.31,
+          "liquidity": 5209906.45,
           "liquidity_scope": "largest matching pool only",
-          "market_cap": 286030260,
+          "market_cap": 306138667,
           "max_supply": null,
           "mc_yield_pct": 0.0,
           "notification_eligible": false,
-          "observed_at": "2026-12-16T17:08:25.948553+00:00",
+          "observed_at": "2026-12-17T05:08:24.277775+00:00",
           "pair_address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
-          "price_usd": 1.059,
+          "price_usd": 1.13,
           "provider_diagnostics": {
             "coingecko": {
               "error_type": "Unavailable",
@@ -2917,7 +2617,7 @@
           "source": "https://api.dexscreener.com/token-pairs/v1/solana/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
           "supply_status": "not_provided_by_dexscreener; not inferred from valuation",
           "timestamp_type": "retrieval_time_not_provider_quote_time",
-          "volume_24h": 555287.15,
+          "volume_24h": 653210.13,
           "volume_scope": "selected pool only"
         }
       },
@@ -2935,7 +2635,7 @@
       "protocol_id": "9583"
     }
   ],
-  "reviewed_count": 32,
-  "source_day": "2026-12-15",
+  "reviewed_count": 29,
+  "source_day": "2026-12-16",
   "status": "passed"
 }
