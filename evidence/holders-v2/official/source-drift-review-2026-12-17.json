@@ -11,10 +11,12 @@
       }
     },
     "projection_sha256": "134340725112ae1174f7f9967ae993c419546125c8283a8d590cda97e5b2961c",
-    "prior_full_document_preserved": false,
+    "prior_full_document_preserved": true,
     "onchain_execution_claimed": false,
     "prior_hash_preserved_in_git_config": true,
-    "limitation": "Previous full Solidity source body not recovered in this review; exact old/new non-token diff is not asserted. Current reviewed literal identity independently revalidated at runtime."
+    "prior_archived_source": "evidence/holders-v2/aave-token.raw",
+    "prior_and_current_projection_equal": true,
+    "full_document_diff": "--- archived-reviewed\n\n+++ current-reviewed\n\n@@ -1517,6 +1517,24 @@\n\n   // https://etherscan.io/address/0x9ec6F08190DeA04A54f8Afc53Db96134e5E3FdFB\n   address internal constant cirBTC_INTEREST_RATE_STRATEGY =\n     0x9ec6F08190DeA04A54f8Afc53Db96134e5E3FdFB;\n+\n+  // https://etherscan.io/address/0x07041776f5007ACa2A54844F50503a18A72A8b68\n+  address internal constant USAT_UNDERLYING = 0x07041776f5007ACa2A54844F50503a18A72A8b68;\n+\n+  uint8 internal constant USAT_DECIMALS = 6;\n+\n+  // https://etherscan.io/address/0x63a03E790bE63292A4407D9eeA2D42BbB1d40B4c\n+  address internal constant USAT_A_TOKEN = 0x63a03E790bE63292A4407D9eeA2D42BbB1d40B4c;\n+\n+  // https://etherscan.io/address/0x351b9C92b058a4046df797a5FD5458C8567c59f1\n+  address internal constant USAT_V_TOKEN = 0x351b9C92b058a4046df797a5FD5458C8567c59f1;\n+\n+  // https://etherscan.io/address/0xD9428a9151946F7CCbDBb2Cb7809955373aDDa90\n+  address internal constant USAT_ORACLE = 0xD9428a9151946F7CCbDBb2Cb7809955373aDDa90;\n+\n+  // https://etherscan.io/address/0x9ec6F08190DeA04A54f8Afc53Db96134e5E3FdFB\n+  address internal constant USAT_INTEREST_RATE_STRATEGY =\n+    0x9ec6F08190DeA04A54f8Afc53Db96134e5E3FdFB;\n }\n library AaveV3EthereumEModes {\n   uint8 internal constant NONE = 0;"
   },
   "UNI": {
     "source": "https://tokens.uniswap.org",
@@ -29,6 +31,14 @@
     },
     "projection_sha256": "ab34d3bda61f8c24bd9a28479c0791d60688e6df081d83acded515f61ca5af68",
     "prior_full_document_preserved": true,
-    "onchain_execution_claimed": false
+    "onchain_execution_claimed": false,
+    "envelope_changes": {
+      "timestamp": {
+        "prior": "2026-11-30T21:42:57.579Z",
+        "current": "2026-12-15T20:10:14.353Z"
+      }
+    },
+    "other_token_row_change_count": 0,
+    "reviewed_token_row_entirely_equal": true
   }
 }

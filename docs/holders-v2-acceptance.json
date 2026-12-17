@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T15:57:23.485265+00:00",
+  "updated_at": "2026-12-17T15:48:02.681018+00:00",
   "release_accepted": false,
   "production_alerts_enabled": false,
   "baseline_code_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
@@ -11,9 +11,9 @@
       "priority": 1,
       "status": "partial",
       "dependencies": [],
-      "last_attempt": "2026-12-15T15:53:20.595644+00:00",
+      "last_attempt": "2026-12-17T15:48:02.681018+00:00",
       "root_cause": "Only eight hand-maintained mappings and no persistent universe queue.",
-      "change": "35 current bindings / 14 tokens; 1372 protocols classified. Added Aero/ASTER/ORE proofs, exact reviewed parent+HTTPS-host family rules, five migrated legacy bindings. Exact-token queue shares provider work without sharing ownership approval.",
+      "change": "Six AAVE/UNI bindings restored by reviewed identity projections; 35 bindings / 14 tokens current, 1376 classified.",
       "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
@@ -50,7 +50,7 @@
         "evidence/holders-v2/acceptance-2026-12-15.json",
         "evidence/holders-v2/priority-acceptance-2026-12-15.json"
       ],
-      "remaining_blocker": "1337 protocols not Verified; no unverified candidate promoted."
+      "remaining_blocker": "1341 protocols not Verified; discovery hints never approve ownership."
     },
     {
       "task_id": "MARKET-001",
@@ -108,7 +108,7 @@
         "evidence/holders-v2/priority-acceptance-2026-12-15.json",
         "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
-      "remaining_blocker": "30 mappings lack circulating/max supply in latest CI; acceptance incomplete."
+      "remaining_blocker": "35 current mappings lack circulating/max supply; complete market acceptance remains open."
     },
     {
       "task_id": "NET-001",
@@ -429,7 +429,7 @@
       ],
       "last_attempt": "2026-12-15T15:53:20.595644+00:00",
       "root_cause": "Manual dispatch alone is not independent scheduling proof.",
-      "change": "Timed task message produced run 49526009809 on prior implementation. Current implementation passed push capture and manual independent restart.",
+      "change": "Independent timed runs on prior 655a566 are proven, including 50038729029. New f0091d3 has push and manual repeat only.",
       "test_result": "263 offline regressions; 8/8 implementation CI plus independent repeat success. Real artifact receipts archived.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
@@ -466,7 +466,7 @@
         "evidence/holders-v2/acceptance-2026-12-15.json",
         "evidence/holders-v2/priority-acceptance-2026-12-15.json"
       ],
-      "remaining_blocker": "Current implementation has no observed independently timed run yet; manual dispatch does not close that gate."
+      "remaining_blocker": "Next independent timed current-code run not yet observed."
     },
     {
       "task_id": "CHATGPT-001",
@@ -554,9 +554,71 @@
         "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
       ],
       "remaining_blocker": "Production acceptance and deployment require separate user approval."
+    },
+    {
+      "task_id": "ID-SOURCE-DRIFT-001",
+      "priority": 1,
+      "status": "implementation_verified",
+      "dependencies": [
+        "ID-001"
+      ],
+      "last_attempt": "2026-12-17T15:48:02.681018+00:00",
+      "root_cause": "Entire-document hash treated UNI publisher timestamp and Aave unrelated USAT additions as token identity changes.",
+      "change": "Reviewed UNI JSON identity projection and scoped literal AAVE constants with network/metadata/RPC/decimals checks preserved. Old and new source evidence retained.",
+      "test_result": "276 offline tests; nine new drift/spoof/duplicate/migration regressions. Both real state captures restored all six bindings.",
+      "commit_urls": [
+        "https://github.com/orhmz/defillama-revenue-radar/commit/f0091d33dc1b34fa787b7ceeb80943bccd3df786"
+      ],
+      "ci_urls": [
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192814",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092193009",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192645",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192641",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192674",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176614",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176584",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176543"
+      ],
+      "acceptance_evidence": [
+        "evidence/holders-v2/official/source-drift-review-2026-12-17.json",
+        "evidence/holders-v2/source-drift-acceptance-2026-12-17.json"
+      ],
+      "remaining_blocker": "Identity source drift gate resolved for these reviewed rules only. General release remains unaccepted; live RPC CI blocker tracked separately."
+    },
+    {
+      "task_id": "RPC-ARCHIVE-001",
+      "priority": 2,
+      "status": "externally_blocked",
+      "dependencies": [
+        "NET-001"
+      ],
+      "last_attempt": "2026-12-17T15:48:02.681018+00:00",
+      "root_cause": "Primary mainnet-beta historical RPC times out; reviewed publicnode has no finalized historical status for fixed Raydium transaction.",
+      "change": "Existing bounded two-provider validation preserves failure evidence. Recheck reproduced current provider failure; no unlimited retry or weakened test.",
+      "test_result": "PR market validation succeeded; push market CI 50092176614 and current manual recheck incomplete. This gate is not accepted.",
+      "commit_urls": [
+        "https://github.com/orhmz/defillama-revenue-radar/commit/f0091d33dc1b34fa787b7ceeb80943bccd3df786"
+      ],
+      "ci_urls": [
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192814",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092193009",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192645",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192641",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192674",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176614",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176584",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176543"
+      ],
+      "acceptance_evidence": [
+        "evidence/holders-v2/official/source-drift-review-2026-12-17.json",
+        "evidence/holders-v2/source-drift-acceptance-2026-12-17.json"
+      ],
+      "remaining_blocker": "A reachable reviewed historical RPC must return full finalized evidence. Do not infer success from fixtures, cache or later unrelated CI."
     }
   ],
-  "resume_from": "Resume from implementation 106798ffd630df2c14cd837494fe811fdd9165d5 and state 2ffbd2f6ee6c9b79755d9ca7606e55e7c9e60202. Do not reset token queue/caches or resend reserved canary. Prioritize next revenue-producing issuer reviews, full mechanism provenance, and observe a genuine timed current-code scan. Missing supply/history and delivery remain explicit gates.",
-  "current_implementation_sha": "106798ffd630df2c14cd837494fe811fdd9165d5",
-  "current_state_sha": "2ffbd2f6ee6c9b79755d9ca7606e55e7c9e60202"
+  "resume_from": "Source drift fixed at f0091d3; resume from state 4053721d7c67f66901080bfd2f2a4490bc2d0e4c. Keep provider failure acceptance open; do not reset queue or resend reserved canary. Next priorities: stable historical RPC evidence, supply coverage, unreviewed priority issuers, mechanism provenance.",
+  "current_implementation_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+  "current_state_sha": "4053721d7c67f66901080bfd2f2a4490bc2d0e4c"
 }

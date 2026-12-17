@@ -100,3 +100,7 @@ kanıtı `evidence/holders-v2/acceptance-2026-12-15.json` içindedir.
 Tam parent ID ve incelenmiş HTTPS hostname ailesi yeni ürünleri yakalar; adres/ağ ve resmî/RPC kanıt kapıları her üründe ayrıca uygulanır. Aynı token ipucunun paylaşılması sahiplik onayı paylaşmaz. Token kuyruğu `holders-research.json.token_discovery` içinde policy anahtarıyla korunur. Yeni token veya incelenmiş policy değişikliği eski kaydı silmeden yeni iş açar.
 
 Resmî Markdown için açık `.md` kaynağının incelenmiş bölümünün tamamı pinlenir. GitBook agent metni veri olarak kalır. Bölüm içindeki yeni migration uyarısı, ağ veya adres değişikliği doğrulamayı durdurur. GitHub guard ve CI gözlemi mevcut workflow tokenını yalnız iki incelenmiş GET adresinde kullanır; redirect ve mutasyonlar reddedilir.
+
+## Tam belge değişimi ile token kimliği ayrımı
+
+UNI token-list timestamp ve Aave başka varlık sabitleri kimlik alanı değildir. Yalnız incelenmiş kaynak kuralında alan/bölüm seçimi yapılır; aday kaynağı yeni projeksiyonu kendisi oluşturamaz. İlgili token adı/sembolü/adres/ağ/decimals değişimi veya ambiguity doğrulamayı durdurur. Ham kaynak SHA her gerçek okumada arşivlenir. Sağlayıcı erişimi ve tam fon akışı ayrı kabul kapılarıdır.
