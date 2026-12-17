@@ -1,0 +1,1116 @@
+{
+  "observed_at": "2026-12-17T15:48:02.681018+00:00",
+  "release_accepted": false,
+  "implementation_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+  "state_sha": "4053721d7c67f66901080bfd2f2a4490bc2d0e4c",
+  "first_receipt": {
+    "run_id": "50092176584",
+    "code_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+    "previous_state_sha": "404918b9afb92b92fa68615835c8909878f10717",
+    "resulting_state_sha": "418bc59112a64ba263c7fed3a48b78e7c6f22458",
+    "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176584",
+    "completion": {
+      "alerts_enabled": false,
+      "critical_provider_failure": false,
+      "health_status": "degraded",
+      "steps": {
+        "advance_first": "same_period_preserved",
+        "advance_repeat": "same_period_preserved",
+        "independent_restart": "same_period_preserved",
+        "market": "passed",
+        "market_acceptance": "incomplete",
+        "research": "classified_current_universe",
+        "research_summary": {
+          "cache_hits": 98,
+          "changed_bindings": 7,
+          "classified": 1376,
+          "current_protocols": 1376,
+          "discovery_deferred": 0,
+          "discovery_jobs_this_run": 8,
+          "effective_market_mappings": 35,
+          "new_protocols": 0,
+          "protocols_with_discovery_attempt": 127,
+          "request_count": 60,
+          "statuses": {
+            "Deprecated or migrated": 5,
+            "Insufficient evidence": 297,
+            "Pending review": 747,
+            "Unsupported network": 292,
+            "Verified": 35
+          },
+          "unique_token_discovery_records": 556,
+          "unique_tokens_with_discovery_attempt": 80,
+          "unique_verified_tokens": 14
+        },
+        "tests": {
+          "errors": 0,
+          "failures": 0,
+          "successful": true,
+          "tests": 276
+        }
+      }
+    },
+    "ci_health_status": "observed_no_current_failure",
+    "device_delivery_verified": false
+  },
+  "repeat_receipt": {
+    "run_id": "50092433200",
+    "code_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+    "previous_state_sha": "418bc59112a64ba263c7fed3a48b78e7c6f22458",
+    "resulting_state_sha": "4053721d7c67f66901080bfd2f2a4490bc2d0e4c",
+    "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+    "completion": {
+      "alerts_enabled": false,
+      "critical_provider_failure": false,
+      "health_status": "degraded",
+      "steps": {
+        "advance_first": "same_period_preserved",
+        "advance_repeat": "same_period_preserved",
+        "independent_restart": "same_period_preserved",
+        "market": "passed",
+        "market_acceptance": "incomplete",
+        "research": "classified_current_universe",
+        "research_summary": {
+          "cache_hits": 147,
+          "changed_bindings": 0,
+          "classified": 1376,
+          "current_protocols": 1376,
+          "discovery_deferred": 0,
+          "discovery_jobs_this_run": 8,
+          "effective_market_mappings": 35,
+          "new_protocols": 0,
+          "protocols_with_discovery_attempt": 127,
+          "request_count": 8,
+          "statuses": {
+            "Deprecated or migrated": 5,
+            "Insufficient evidence": 297,
+            "Pending review": 747,
+            "Unsupported network": 292,
+            "Verified": 35
+          },
+          "unique_token_discovery_records": 556,
+          "unique_tokens_with_discovery_attempt": 80,
+          "unique_verified_tokens": 14
+        },
+        "tests": {
+          "errors": 0,
+          "failures": 0,
+          "successful": true,
+          "tests": 276
+        }
+      }
+    },
+    "ci_health_status": "observed_no_current_failure",
+    "device_delivery_verified": false
+  },
+  "artifact_ids": [
+    17132404198,
+    17134800741
+  ],
+  "ci": [
+    {
+      "conclusion": "success",
+      "databaseId": 50092433200,
+      "event": "workflow_dispatch",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+      "workflowName": "Holders V2 direct capture preview"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092192814,
+      "event": "pull_request",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192814",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092193009,
+      "event": "pull_request",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092193009",
+      "workflowName": "Holders V2 live read-only validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092192645,
+      "event": "pull_request",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192645",
+      "workflowName": "Tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092192641,
+      "event": "pull_request",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192641",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092192674,
+      "event": "pull_request",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092192674",
+      "workflowName": "Holders V2 historical validation"
+    },
+    {
+      "conclusion": "failure",
+      "databaseId": 50092176614,
+      "event": "push",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176614",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092176584,
+      "event": "push",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176584",
+      "workflowName": "Holders V2 direct capture preview"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50092176543,
+      "event": "push",
+      "headSha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176543",
+      "workflowName": "Holders V2 preview tests"
+    }
+  ],
+  "offline_regressions": {
+    "total": 276,
+    "new": 9,
+    "failures": 0,
+    "errors": 0
+  },
+  "identity_before": {
+    "verified_bindings": 29,
+    "verified_tokens": 12
+  },
+  "identity_after": {
+    "cache_hits": 147,
+    "changed_bindings": 0,
+    "classified": 1376,
+    "current_protocols": 1376,
+    "discovery_deferred": 0,
+    "discovery_jobs_this_run": 8,
+    "effective_market_mappings": 35,
+    "new_protocols": 0,
+    "protocols_with_discovery_attempt": 127,
+    "request_count": 8,
+    "statuses": {
+      "Deprecated or migrated": 5,
+      "Insufficient evidence": 297,
+      "Pending review": 747,
+      "Unsupported network": 292,
+      "Verified": 35
+    },
+    "unique_token_discovery_records": 556,
+    "unique_tokens_with_discovery_attempt": 80,
+    "unique_verified_tokens": 14
+  },
+  "restored_protocols": {
+    "111": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "78470a25ffe958086d134d0b54e0a6981b80f2ccb440114a40713bb8b7c3521e",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "chain_id": 1,
+        "network": "ethereum",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "chain_id": 1,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "source": "https://ethereum-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "16000000000000000000000000"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-17T15:45:53.029098+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+        "sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+        "solidity_projection": {
+          "fields": {
+            "AAVE_DECIMALS": 18,
+            "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
+          },
+          "library": "AaveV3EthereumAssets"
+        },
+        "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://aave.com",
+      "protocol_id": "111",
+      "protocol_name": "Aave V2",
+      "protocol_networks": [
+        "Ethereum",
+        "Polygon",
+        "Avalanche"
+      ],
+      "status": "Verified",
+      "symbol": "AAVE",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Aave",
+      "verified_at": "2026-12-17T15:45:53.029098+00:00"
+    },
+    "1599": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "78470a25ffe958086d134d0b54e0a6981b80f2ccb440114a40713bb8b7c3521e",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "chain_id": 1,
+        "network": "ethereum",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "chain_id": 1,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "source": "https://ethereum-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "16000000000000000000000000"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-17T15:45:53.029098+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+        "sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+        "solidity_projection": {
+          "fields": {
+            "AAVE_DECIMALS": 18,
+            "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
+          },
+          "library": "AaveV3EthereumAssets"
+        },
+        "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://aave.com",
+      "protocol_id": "1599",
+      "protocol_name": "Aave V3",
+      "protocol_networks": [
+        "Polygon",
+        "Fantom",
+        "Arbitrum",
+        "Avalanche",
+        "OP Mainnet",
+        "Ethereum",
+        "Metis",
+        "Base",
+        "Gnosis",
+        "BSC",
+        "Scroll",
+        "ZKsync Era",
+        "Linea",
+        "Celo",
+        "Sonic",
+        "Soneium",
+        "Plasma",
+        "Mantle",
+        "MegaETH",
+        "X Layer",
+        "Monad"
+      ],
+      "status": "Verified",
+      "symbol": "AAVE",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Aave",
+      "verified_at": "2026-12-17T15:45:53.029098+00:00"
+    },
+    "7594": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "78470a25ffe958086d134d0b54e0a6981b80f2ccb440114a40713bb8b7c3521e",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "chain_id": 1,
+        "network": "ethereum",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "chain_id": 1,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "source": "https://ethereum-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "16000000000000000000000000"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-17T15:45:53.029098+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+        "sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+        "solidity_projection": {
+          "fields": {
+            "AAVE_DECIMALS": 18,
+            "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9"
+          },
+          "library": "AaveV3EthereumAssets"
+        },
+        "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://aave.com",
+      "protocol_id": "7594",
+      "protocol_name": "Aave V4",
+      "protocol_networks": [
+        "Ethereum",
+        "Avalanche",
+        "Arc",
+        "Base"
+      ],
+      "status": "Verified",
+      "symbol": "AAVE",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Aave",
+      "verified_at": "2026-12-17T15:45:53.029098+00:00"
+    },
+    "2197": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "b536f73dde81dba6fb8c57975056f959849da14ee63e5de58009a875c5cf5ea1",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "network": "ethereum",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "source": "https://ethereum-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "1000000000000000000000000000"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-17T15:45:53.029098+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "json_projection": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "chainId": 1,
+          "decimals": 18,
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "markdown_projection": null,
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+        "sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+        "solidity_projection": null,
+        "source": "https://tokens.uniswap.org",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://tokens.uniswap.org"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://app.uniswap.org/",
+      "protocol_id": "2197",
+      "protocol_name": "Uniswap V2",
+      "protocol_networks": [
+        "Ethereum",
+        "Arbitrum",
+        "Polygon",
+        "OP Mainnet",
+        "Base",
+        "BSC",
+        "Avalanche",
+        "Zora",
+        "Blast",
+        "Unichain",
+        "Monad",
+        "X Layer",
+        "Ink",
+        "Tempo",
+        "Robinhood Chain",
+        "Arc",
+        "Elysium"
+      ],
+      "status": "Verified",
+      "symbol": "UNI",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Uniswap",
+      "verified_at": "2026-12-17T15:45:53.029098+00:00"
+    },
+    "2198": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "b536f73dde81dba6fb8c57975056f959849da14ee63e5de58009a875c5cf5ea1",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "network": "ethereum",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "source": "https://ethereum-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "1000000000000000000000000000"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-17T15:45:53.029098+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "json_projection": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "chainId": 1,
+          "decimals": 18,
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "markdown_projection": null,
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+        "sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+        "solidity_projection": null,
+        "source": "https://tokens.uniswap.org",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://tokens.uniswap.org"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://app.uniswap.org/",
+      "protocol_id": "2198",
+      "protocol_name": "Uniswap V3",
+      "protocol_networks": [
+        "Ethereum",
+        "Arbitrum",
+        "OP Mainnet",
+        "Polygon",
+        "Celo",
+        "BSC",
+        "ZKsync Era",
+        "Sei",
+        "Taiko",
+        "Scroll",
+        "Rootstock",
+        "Filecoin",
+        "Boba",
+        "Moonbeam",
+        "Manta",
+        "Mantle",
+        "Linea",
+        "Avalanche",
+        "Base",
+        "Polygon zkEVM",
+        "Blast",
+        "Gnosis",
+        "BOB",
+        "Lisk",
+        "Corn",
+        "Unichain",
+        "Hemi",
+        "Saga",
+        "LightLink",
+        "GOAT",
+        "XDC",
+        "Lens",
+        "Telos",
+        "World Chain",
+        "Nibiru",
+        "Plasma",
+        "Monad",
+        "Etherlink",
+        "Sonic",
+        "Zora",
+        "X Layer",
+        "Robinhood Chain",
+        "Ink",
+        "Tempo",
+        "0G",
+        "Arc",
+        "Redbelly",
+        "Elysium"
+      ],
+      "status": "Verified",
+      "symbol": "UNI",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Uniswap",
+      "verified_at": "2026-12-17T15:45:53.029098+00:00"
+    },
+    "5690": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "b536f73dde81dba6fb8c57975056f959849da14ee63e5de58009a875c5cf5ea1",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "network": "ethereum",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "source": "https://ethereum-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "1000000000000000000000000000"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-17T15:45:53.029098+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "json_projection": {
+          "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+          "chainId": 1,
+          "decimals": 18,
+          "name": "Uniswap",
+          "symbol": "UNI"
+        },
+        "markdown_projection": null,
+        "observed_at": "2026-12-17T15:44:41.935348+00:00",
+        "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+        "sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+        "solidity_projection": null,
+        "source": "https://tokens.uniswap.org",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://tokens.uniswap.org"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://app.uniswap.org/",
+      "protocol_id": "5690",
+      "protocol_name": "Uniswap V4",
+      "protocol_networks": [
+        "Ethereum",
+        "Unichain",
+        "OP Mainnet",
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Blast",
+        "Zora",
+        "World Chain",
+        "Ink",
+        "Soneium",
+        "Avalanche",
+        "BSC",
+        "Monad",
+        "X Layer",
+        "MegaETH",
+        "Robinhood Chain",
+        "Celo",
+        "Tempo",
+        "Arc",
+        "Elysium"
+      ],
+      "status": "Verified",
+      "symbol": "UNI",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Uniswap",
+      "verified_at": "2026-12-17T15:45:53.029098+00:00"
+    }
+  },
+  "ledger": {
+    "byte_identical": true,
+    "sha256": "75988f980d556b151ca425bddfcadfef54f459903dd04b7428b3db6c3f7becd0",
+    "events": 129,
+    "last_day": "2026-12-16",
+    "notification_eligible": 0
+  },
+  "market": {
+    "acceptance_status": "incomplete",
+    "alerts_enabled": false,
+    "failed_protocols": [],
+    "incomplete_market_fields": {},
+    "missing_extended_fields": {
+      "111": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "118": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "1599": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "194": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "214": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2197": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2198": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2529": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2769": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2994": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "3": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "319": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "382": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "3905": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "4321": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "4449": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "5690": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "5936": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6074": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6133": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6643": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6694": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6735": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6751": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6893": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7141": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7594": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7768": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7883": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8009": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8261": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8404": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8691": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "9172": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "9583": [
+        "circulating_supply",
+        "max_supply"
+      ]
+    },
+    "mode": "live_provider_read_only",
+    "observed_at": "2026-12-17T15:45:53.029098+00:00",
+    "persistent_provider_cache": {
+      "cache_hits": 0,
+      "errors": [],
+      "repairs": [],
+      "requests": 0,
+      "scope": "CoinGecko raw responses; provider quote timestamps still checked"
+    },
+    "reviewed_count": 35,
+    "source_day": "2026-12-16",
+    "status": "passed"
+  },
+  "history": {
+    "complete": 997,
+    "incomplete": 379
+  },
+  "external_rpc_blocker": {
+    "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176614",
+    "failed_attempt_preserved": true,
+    "current_read_only_recheck": {
+      "alerts_enabled": false,
+      "burn_verified": false,
+      "calls": [
+        {
+          "method": "getGenesisHash",
+          "params": [],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
+          },
+          "retrieved_at": "2026-12-17T15:46:07.260153+00:00",
+          "source": "https://api.mainnet-beta.solana.com"
+        },
+        {
+          "method": "getAccountInfo",
+          "params": [
+            "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+            {
+              "commitment": "finalized",
+              "encoding": "jsonParsed"
+            }
+          ],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": {
+              "context": {
+                "apiVersion": "4.5.1",
+                "slot": 482660831
+              },
+              "value": {
+                "data": {
+                  "parsed": {
+                    "info": {
+                      "decimals": 6,
+                      "freezeAuthority": null,
+                      "isInitialized": true,
+                      "mintAuthority": null,
+                      "supply": "554997240019888"
+                    },
+                    "type": "mint"
+                  },
+                  "program": "spl-token",
+                  "space": 82
+                },
+                "executable": false,
+                "lamports": 346827788910,
+                "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "rentEpoch": 18446744073709551615,
+                "space": 82
+              }
+            }
+          },
+          "retrieved_at": "2026-12-17T15:46:07.401437+00:00",
+          "source": "https://api.mainnet-beta.solana.com"
+        },
+        {
+          "method": "getGenesisHash",
+          "params": [],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
+          },
+          "retrieved_at": "2026-12-17T15:46:07.508949+00:00",
+          "source": "https://api.mainnet-beta.solana.com"
+        },
+        {
+          "method": "getSignatureStatuses",
+          "params": [
+            [
+              "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R"
+            ],
+            {
+              "searchTransactionHistory": true
+            }
+          ],
+          "retrieved_at": "2026-12-17T15:46:07.615087+00:00",
+          "source": "https://api.mainnet-beta.solana.com"
+        },
+        {
+          "method": "getGenesisHash",
+          "params": [],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
+          },
+          "retrieved_at": "2026-12-17T15:46:37.707511+00:00",
+          "source": "https://solana-rpc.publicnode.com"
+        },
+        {
+          "method": "getAccountInfo",
+          "params": [
+            "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+            {
+              "commitment": "finalized",
+              "encoding": "jsonParsed"
+            }
+          ],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": {
+              "context": {
+                "apiVersion": "4.5.0",
+                "slot": 482660973
+              },
+              "value": {
+                "data": {
+                  "parsed": {
+                    "info": {
+                      "decimals": 6,
+                      "freezeAuthority": null,
+                      "isInitialized": true,
+                      "mintAuthority": null,
+                      "supply": "554997240019888"
+                    },
+                    "type": "mint"
+                  },
+                  "program": "spl-token",
+                  "space": 82
+                },
+                "executable": false,
+                "lamports": 346827788910,
+                "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+                "rentEpoch": 18446744073709551615,
+                "space": 82
+              }
+            }
+          },
+          "retrieved_at": "2026-12-17T15:46:37.830859+00:00",
+          "source": "https://solana-rpc.publicnode.com"
+        },
+        {
+          "method": "getGenesisHash",
+          "params": [],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d"
+          },
+          "retrieved_at": "2026-12-17T15:46:37.935789+00:00",
+          "source": "https://solana-rpc.publicnode.com"
+        },
+        {
+          "method": "getSignatureStatuses",
+          "params": [
+            [
+              "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R"
+            ],
+            {
+              "searchTransactionHistory": true
+            }
+          ],
+          "response": {
+            "id": 1,
+            "jsonrpc": "2.0",
+            "result": {
+              "context": {
+                "apiVersion": "4.5.0",
+                "slot": 482660975
+              },
+              "value": [
+                null
+              ]
+            }
+          },
+          "retrieved_at": "2026-12-17T15:46:38.074053+00:00",
+          "source": "https://solana-rpc.publicnode.com"
+        }
+      ],
+      "case": "ray-swap",
+      "distribution_verified": false,
+      "error": "No reviewed provider supplied complete finalized evidence",
+      "execution": null,
+      "mode": "live_read_only_onchain",
+      "provider_failures": [
+        {
+          "error": "The read operation timed out",
+          "source": "https://api.mainnet-beta.solana.com"
+        },
+        {
+          "error": "No finalized bounded execution evidence",
+          "source": "https://solana-rpc.publicnode.com"
+        }
+      ],
+      "revenue_funding_verified": false,
+      "status": "incomplete"
+    },
+    "auto_retry_without_changed_conditions": false,
+    "acceptance": "not_passed"
+  },
+  "protected": {
+    "main_sha": "f9517f09b26f7c6147bd4592c86aaf007135ce3f",
+    "pr_open_draft": true,
+    "merged": false,
+    "production_enabled": false
+  },
+  "delivery": {
+    "reserved_canary_resent": false,
+    "device_delivery_verified": false
+  }
+}

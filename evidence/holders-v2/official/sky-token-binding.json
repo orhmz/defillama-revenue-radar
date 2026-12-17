@@ -1,0 +1,16 @@
+{
+  "source": "https://raw.githubusercontent.com/sky-ecosystem/chainlog-ui/main/api/mainnet/active.json",
+  "raw_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
+  "projection": {
+    "SKY": "0x56072C95FAA701256059aa122697B133aDEd9279",
+    "MCD_GOV": "0x56072C95FAA701256059aa122697B133aDEd9279",
+    "MKR": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+    "MKR_SKY": "0xA1Ea1bA18E88C381C724a75F23a130420C403f9a"
+  },
+  "migration": {
+    "predecessor_address": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+    "converter_address": "0xA1Ea1bA18E88C381C724a75F23a130420C403f9a",
+    "source": "https://developers.sky.money/guides/upgrades/migrate-old-mkr-to-mkr/",
+    "execution_verified": false
+  }
+}

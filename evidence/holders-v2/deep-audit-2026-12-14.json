@@ -1,0 +1,238 @@
+{
+  "observed_at_utc": "2026-12-14T14:17:54.202659+00:00",
+  "reviewed_code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+  "fix_commits": [
+    "9c7280733b7a3654c964945344992fcf48982dc2",
+    "6022c56e5a4402234ce4521a7f0c424b128bda4d"
+  ],
+  "offline_regression_tests": 175,
+  "offline_added_tests": 14,
+  "offline_scope": "Invalid ledger/history, retrospective partial coverage and missing market values; synthetic failures are not live provider evidence.",
+  "before_fix_reproduction": [
+    {
+      "case": "unknown_ledger_version",
+      "unexpected_accepted_result": "same_period_preserved"
+    },
+    {
+      "case": "eligible_event_in_preview_ledger",
+      "unexpected_accepted_result": "same_period_preserved"
+    },
+    {
+      "case": "history_coverage_not_explicit",
+      "day": {
+        "day": "2026-12-13",
+        "complete_protocols": 981,
+        "candidate_events": 15,
+        "new_preview_events": 3,
+        "repeat_events": 0
+      },
+      "expected_protocols": 1367
+    }
+  ],
+  "state_quality": {
+    "state_valid": true,
+    "event_count": 117,
+    "eligible_events": 0,
+    "source_day": "2026-12-13",
+    "source_protocols": 1367,
+    "reviewed_protocol_mappings": 8,
+    "unique_reviewed_tokens": 3,
+    "unreviewed_source_protocols": 1359,
+    "latest_replay_coverage": {
+      "day": "2026-12-13",
+      "complete_protocols": 981,
+      "expected_protocols": 1367,
+      "coverage_status": "partial",
+      "candidate_events": 15,
+      "new_preview_events": 3,
+      "repeat_events": 0
+    },
+    "unknown_protocol_count": 386
+  },
+  "source_negative_observations": [
+    {
+      "protocol_id": "128",
+      "name": "Hegic",
+      "invalid_values": {
+        "2026-11-30": -75.0,
+        "2026-12-03": -71.0,
+        "2026-12-04": -3239.0,
+        "2026-12-05": -37.0,
+        "2026-12-06": -0.11
+      }
+    }
+  ],
+  "ci": [
+    {
+      "id": 49306702495,
+      "workflow": ".github/workflows/holders-live-readonly.yml",
+      "conclusion": "success",
+      "code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306702495"
+    },
+    {
+      "id": 49306702673,
+      "workflow": ".github/workflows/holders-market-validation.yml",
+      "conclusion": "success",
+      "code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306702673"
+    },
+    {
+      "id": 49306702537,
+      "workflow": ".github/workflows/holders-backtest-preview.yml",
+      "conclusion": "success",
+      "code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306702537"
+    },
+    {
+      "id": 49306702480,
+      "workflow": ".github/workflows/test.yml",
+      "conclusion": "success",
+      "code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306702480"
+    },
+    {
+      "id": 49306702568,
+      "workflow": ".github/workflows/holders-preview.yml",
+      "conclusion": "success",
+      "code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306702568"
+    }
+  ],
+  "shadow": {
+    "run_id": 49306741588,
+    "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306741588",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 151713127117,
+        "conclusion": "success",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306741588/job/151713127117"
+      }
+    ],
+    "code_sha": "6022c56e5a4402234ce4521a7f0c424b128bda4d",
+    "state_sha": "9f16c5b3008a39e4fc19816eac1c97d4d9889587",
+    "previous_state_sha": "dd6996193c01077d453110425431228456e13979",
+    "last_day": "2026-12-13",
+    "event_count": 117,
+    "notification_eligible_count": 0,
+    "ledger_unchanged": true,
+    "advance_results": [
+      "same_period_preserved",
+      "same_period_preserved"
+    ],
+    "changed_files": [
+      "state/holders-market-audit.json",
+      "state/holders-revision.json"
+    ],
+    "market_status": "passed",
+    "incomplete_market_fields": {},
+    "reviewed_market_mappings": 8,
+    "artifacts": [
+      {
+        "id": 16761531956,
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49306741588/artifacts/16761531956"
+      }
+    ]
+  },
+  "real_restart_ci": {
+    "mode": "real_source_isolated_restart",
+    "status": "passed",
+    "observed_at": "2026-12-14T14:16:19.302036+00:00",
+    "first_result": "same_period_preserved",
+    "repeat_result": "same_period_preserved",
+    "ledger_sha256": "ced1974ac1e9ce141732f5c9389743efd4938778b555f7e3f6a2f2aa36e30107",
+    "source_day": "2026-12-13",
+    "events_before": 117,
+    "events_after": 117,
+    "alerts_enabled": false
+  },
+  "bounded_onchain_ci": {
+    "mode": "live_read_only_onchain",
+    "alerts_enabled": false,
+    "execution": {
+      "status": "finalized_collector_swap",
+      "signature": "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R",
+      "slot": 479059156,
+      "collector": "PNLCQcVCD26aC7ZWgRyr5ptfaR7bBrWdTFgRWwu2tvF",
+      "input_mint": "So11111111111111111111111111111111111111112",
+      "input_spent_raw": "145155593",
+      "output_mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "output_received_raw": "7199997",
+      "revenue_funding_verified": false,
+      "burn_verified": false,
+      "distribution_verified": false,
+      "limitation": "Collector ownership must be reviewed against official docs. Full provenance of spent funds not traced.",
+      "notification_eligible": false
+    },
+    "status": "passed_bounded_execution_only"
+  },
+  "network_probes": [
+    {
+      "name": "robinhood",
+      "source": "https://robinhood-rpc.publicnode.com",
+      "method": "eth_chainId",
+      "expected_chain_id": 4663,
+      "observed_at": "2026-12-14T14:15:01.210258+00:00",
+      "market_adapter_supported": false,
+      "response": {
+        "jsonrpc": "2.0",
+        "result": "0x1237",
+        "id": 1
+      },
+      "chain_identity_verified": true
+    },
+    {
+      "name": "elysium_kinetiq",
+      "source": "https://rpc.elysium.kinetiq.xyz",
+      "method": "eth_chainId",
+      "expected_chain_id": 99901,
+      "observed_at": "2026-12-14T14:15:01.211156+00:00",
+      "market_adapter_supported": false,
+      "chain_identity_verified": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "elysium_alternative",
+      "source": "https://triport.io/public/elysium",
+      "method": "eth_chainId",
+      "expected_chain_id": 99901,
+      "observed_at": "2026-12-14T14:15:01.211731+00:00",
+      "market_adapter_supported": false,
+      "chain_identity_verified": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "canary": {
+    "event_id": "944e41d7-ff87-4de5-b9b5-7319eb8751e6",
+    "marker_status": "reserved_before_result",
+    "result_reemitted": false,
+    "device_delivery_verified": false,
+    "automation_history_coverage": "empty/partial; not proof of no earlier runs or delivery"
+  },
+  "protected_scope": {
+    "main_sha": "f9517f09b26f7c6147bd4592c86aaf007135ce3f",
+    "main_and_live_files_unchanged": [
+      "radar/core.py",
+      "radar/cli.py",
+      "radar/notify.py",
+      "radar/checkpoint.py",
+      "radar/source_snapshot.py",
+      ".github/workflows/radar.yml",
+      ".github/workflows/source-snapshot.yml",
+      ".github/workflows/api-diagnostic.yml"
+    ],
+    "pr": 35,
+    "draft": true,
+    "merged": false
+  },
+  "remaining_gates": [
+    "1359 current source protocol identities not reviewed; 8 mappings cover only 3 distinct tokens.",
+    "Full revenue funding provenance, burn and holder distribution not established by the bounded Raydium collector swap.",
+    "Missing/invalid protocol history remains unknown; replay is revised retrospective data, not verified missed notifications.",
+    "ChatGPT historical delivery import and device delivery remain unverified.",
+    "Robinhood and Elysium market adapters unsupported; Elysium RPC probes return HTTP 403.",
+    "Cloud startup/access failures remain an external reliability risk; six-hour task performs shadow scans, not development.",
+    "Earlier gap reviews still available only in Git history have not all been reimported into the current gap archive."
+  ]
+}

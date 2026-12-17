@@ -1,0 +1,1059 @@
+{
+  "observed_at": "2026-12-14T22:18:35.390190+00:00",
+  "implementation_commits": [
+    "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
+    "72115dc2822a6c1c2155930f55dab72e6dcf45a9"
+  ],
+  "regression_tests": 215,
+  "test_scope": "Offline negative cases plus separately labelled real provider/state/CI results. No physical delivery proof.",
+  "ci": [
+    {
+      "conclusion": "success",
+      "databaseId": 49348543804,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 direct capture preview",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348543804"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348021456,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 preview tests",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348021456"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348021477,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 live read-only validation",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348021477"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348021368,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 historical validation",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348021368"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348021334,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Tests",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348021334"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348021436,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 market adapter validation",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348021436"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348007494,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 market adapter validation",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348007494"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348007358,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 direct capture preview",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348007358"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 49348007448,
+      "headSha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+      "name": "Holders V2 preview tests",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348007448"
+    }
+  ],
+  "state_sha": "8cef040b4960af3c7aefe63d6aca08288470e0ee",
+  "source_day": "2026-12-13",
+  "event_count": 117,
+  "notification_eligible_count": 0,
+  "ledger_identical_to_prechange": true,
+  "research": {
+    "cache_hits": 85,
+    "changed_bindings": 0,
+    "classified": 1368,
+    "current_protocols": 1368,
+    "discovery_deferred": 1,
+    "discovery_jobs_this_run": 8,
+    "effective_market_mappings": 21,
+    "new_protocols": 0,
+    "protocols_with_discovery_attempt": 18,
+    "request_count": 6,
+    "statuses": {
+      "Insufficient evidence": 289,
+      "Pending review": 766,
+      "Unsupported network": 292,
+      "Verified": 21
+    },
+    "unique_verified_tokens": 7
+  },
+  "market": {
+    "acceptance_status": "incomplete",
+    "alerts_enabled": false,
+    "failed_protocols": [],
+    "incomplete_market_fields": {},
+    "missing_extended_fields": {
+      "382": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "4449": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "5936": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7768": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8404": [
+        "circulating_supply",
+        "max_supply"
+      ]
+    },
+    "mode": "live_provider_read_only",
+    "observed_at": "2026-12-14T17:30:42.788901+00:00",
+    "reviewed_count": 21,
+    "source_day": "2026-12-13",
+    "status": "passed"
+  },
+  "history_quality": {
+    "complete_protocols": 998,
+    "missing_or_invalid_protocols": 370,
+    "invalid_observations": {
+      "128": {
+        "2026-11-30": -75.0,
+        "2026-12-03": -71.0,
+        "2026-12-04": -3239.0,
+        "2026-12-05": -37.0,
+        "2026-12-06": -0.11
+      }
+    }
+  },
+  "state_runs": [
+    {
+      "state_sha": "1dbaf1494d42c344a59582ee28e7be12d5a55fb9",
+      "record": {
+        "code_sha": "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
+        "delivery_status": "disabled_preview",
+        "finished_at": "2026-12-14T17:20:19.112136+00:00",
+        "health": {
+          "alerts_enabled": false,
+          "blockers": [],
+          "delivery_status": "disabled_preview; device_delivery_unverified",
+          "ledger_events": 117,
+          "ledger_sha256": "748d949d3d8e61532ea7dfa06d72a2378877430f31678f376aa9ac4b39742409",
+          "observed_at": "2026-12-14T17:20:19.112136+00:00",
+          "quality": {
+            "complete_protocols": 998,
+            "invalid_observations": {
+              "128": {
+                "2026-11-30": -75.0,
+                "2026-12-03": -71.0,
+                "2026-12-04": -3239.0,
+                "2026-12-05": -37.0,
+                "2026-12-06": -0.11
+              }
+            },
+            "incomplete_protocol_count": 370
+          },
+          "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue",
+          "source_day": "2026-12-13",
+          "status": "degraded",
+          "total_protocols": 1368,
+          "version": 1,
+          "warnings": [
+            "partial_history",
+            "invalid_or_negative_observations",
+            "identity_coverage_partial",
+            "market_extended_fields_incomplete"
+          ]
+        },
+        "ledger_events": 117,
+        "new_events": 0,
+        "notification_eligible_count": 0,
+        "notification_event_id_is_not_delivery_id": true,
+        "previous_state_sha": "bebcb0face6c65ac297aa11d44292f4be6d27290",
+        "research_summary": {
+          "cache_hits": 41,
+          "changed_bindings": 0,
+          "classified": 1368,
+          "current_protocols": 1368,
+          "discovery_jobs_this_run": 8,
+          "effective_market_mappings": 17,
+          "new_protocols": 1368,
+          "protocols_with_discovery_attempt": 8,
+          "request_count": 41,
+          "statuses": {
+            "Insufficient evidence": 289,
+            "Pending review": 770,
+            "Unsupported network": 292,
+            "Verified": 17
+          },
+          "unique_verified_tokens": 6
+        },
+        "run_id": "49346268428",
+        "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49346268428",
+        "same_period_repeat_preserved": true,
+        "source_day": "2026-12-13",
+        "started_at": "2026-12-14T17:19:58.592272+00:00",
+        "state_sha_resolution": "Containing state commit; exact resulting SHA is in workflow commit-receipt artifact",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 41,
+            "changed_bindings": 0,
+            "classified": 1368,
+            "current_protocols": 1368,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 17,
+            "new_protocols": 1368,
+            "protocols_with_discovery_attempt": 8,
+            "request_count": 41,
+            "statuses": {
+              "Insufficient evidence": 289,
+              "Pending review": 770,
+              "Unsupported network": 292,
+              "Verified": 17
+            },
+            "unique_verified_tokens": 6
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 210
+          }
+        }
+      }
+    },
+    {
+      "state_sha": "2b7e1889b0292391c5f411d855a943a36c5ac795",
+      "record": {
+        "code_sha": "9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
+        "delivery_status": "disabled_preview",
+        "finished_at": "2026-12-14T17:22:06.266139+00:00",
+        "health": {
+          "alerts_enabled": false,
+          "blockers": [],
+          "delivery_status": "disabled_preview; device_delivery_unverified",
+          "ledger_events": 117,
+          "ledger_sha256": "748d949d3d8e61532ea7dfa06d72a2378877430f31678f376aa9ac4b39742409",
+          "observed_at": "2026-12-14T17:22:06.266139+00:00",
+          "quality": {
+            "complete_protocols": 998,
+            "invalid_observations": {
+              "128": {
+                "2026-11-30": -75.0,
+                "2026-12-03": -71.0,
+                "2026-12-04": -3239.0,
+                "2026-12-05": -37.0,
+                "2026-12-06": -0.11
+              }
+            },
+            "incomplete_protocol_count": 370
+          },
+          "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue",
+          "source_day": "2026-12-13",
+          "status": "degraded",
+          "total_protocols": 1368,
+          "version": 1,
+          "warnings": [
+            "partial_history",
+            "invalid_or_negative_observations",
+            "identity_coverage_partial",
+            "market_extended_fields_incomplete"
+          ]
+        },
+        "ledger_events": 117,
+        "new_events": 0,
+        "notification_eligible_count": 0,
+        "notification_event_id_is_not_delivery_id": true,
+        "previous_state_sha": "1dbaf1494d42c344a59582ee28e7be12d5a55fb9",
+        "research_summary": {
+          "cache_hits": 75,
+          "changed_bindings": 0,
+          "classified": 1368,
+          "current_protocols": 1368,
+          "discovery_jobs_this_run": 8,
+          "effective_market_mappings": 17,
+          "new_protocols": 0,
+          "protocols_with_discovery_attempt": 16,
+          "request_count": 0,
+          "statuses": {
+            "Insufficient evidence": 289,
+            "Pending review": 770,
+            "Unsupported network": 292,
+            "Verified": 17
+          },
+          "unique_verified_tokens": 6
+        },
+        "run_id": "49346689070",
+        "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49346689070",
+        "same_period_repeat_preserved": true,
+        "source_day": "2026-12-13",
+        "started_at": "2026-12-14T17:21:57.336909+00:00",
+        "state_sha_resolution": "Containing state commit; exact resulting SHA is in workflow commit-receipt artifact",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 75,
+            "changed_bindings": 0,
+            "classified": 1368,
+            "current_protocols": 1368,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 17,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 16,
+            "request_count": 0,
+            "statuses": {
+              "Insufficient evidence": 289,
+              "Pending review": 770,
+              "Unsupported network": 292,
+              "Verified": 17
+            },
+            "unique_verified_tokens": 6
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 210
+          }
+        }
+      }
+    },
+    {
+      "state_sha": "e12db5aa1b3da8ebad5e9d3911ca10d0681fa420",
+      "record": {
+        "code_sha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+        "delivery_status": "disabled_preview",
+        "finished_at": "2026-12-14T17:28:12.873079+00:00",
+        "health": {
+          "alerts_enabled": false,
+          "blockers": [],
+          "delivery_status": "disabled_preview; device_delivery_unverified",
+          "ledger_events": 117,
+          "ledger_sha256": "748d949d3d8e61532ea7dfa06d72a2378877430f31678f376aa9ac4b39742409",
+          "observed_at": "2026-12-14T17:28:12.873079+00:00",
+          "quality": {
+            "complete_protocols": 998,
+            "invalid_observations": {
+              "128": {
+                "2026-11-30": -75.0,
+                "2026-12-03": -71.0,
+                "2026-12-04": -3239.0,
+                "2026-12-05": -37.0,
+                "2026-12-06": -0.11
+              }
+            },
+            "incomplete_protocol_count": 370
+          },
+          "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue",
+          "source_day": "2026-12-13",
+          "status": "degraded",
+          "total_protocols": 1368,
+          "version": 1,
+          "warnings": [
+            "partial_history",
+            "invalid_or_negative_observations",
+            "identity_coverage_partial",
+            "market_extended_fields_incomplete"
+          ]
+        },
+        "ledger_events": 117,
+        "new_events": 0,
+        "notification_eligible_count": 0,
+        "notification_event_id_is_not_delivery_id": true,
+        "previous_state_sha": "2b7e1889b0292391c5f411d855a943a36c5ac795",
+        "research_summary": {
+          "cache_hits": 74,
+          "changed_bindings": 4,
+          "classified": 1368,
+          "current_protocols": 1368,
+          "discovery_deferred": 4,
+          "discovery_jobs_this_run": 8,
+          "effective_market_mappings": 21,
+          "new_protocols": 0,
+          "protocols_with_discovery_attempt": 11,
+          "request_count": 24,
+          "statuses": {
+            "Insufficient evidence": 289,
+            "Pending review": 766,
+            "Unsupported network": 292,
+            "Verified": 21
+          },
+          "unique_verified_tokens": 7
+        },
+        "run_id": "49348007358",
+        "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348007358",
+        "same_period_repeat_preserved": true,
+        "source_day": "2026-12-13",
+        "started_at": "2026-12-14T17:28:07.440965+00:00",
+        "state_sha_resolution": "Containing state commit; exact resulting SHA is in workflow commit-receipt artifact",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 74,
+            "changed_bindings": 4,
+            "classified": 1368,
+            "current_protocols": 1368,
+            "discovery_deferred": 4,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 21,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 11,
+            "request_count": 24,
+            "statuses": {
+              "Insufficient evidence": 289,
+              "Pending review": 766,
+              "Unsupported network": 292,
+              "Verified": 21
+            },
+            "unique_verified_tokens": 7
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 215
+          }
+        }
+      }
+    },
+    {
+      "state_sha": "8cef040b4960af3c7aefe63d6aca08288470e0ee",
+      "record": {
+        "code_sha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
+        "delivery_status": "disabled_preview",
+        "finished_at": "2026-12-14T17:30:47.814951+00:00",
+        "health": {
+          "alerts_enabled": false,
+          "blockers": [],
+          "delivery_status": "disabled_preview; device_delivery_unverified",
+          "ledger_events": 117,
+          "ledger_sha256": "748d949d3d8e61532ea7dfa06d72a2378877430f31678f376aa9ac4b39742409",
+          "observed_at": "2026-12-14T17:30:47.814951+00:00",
+          "quality": {
+            "complete_protocols": 998,
+            "invalid_observations": {
+              "128": {
+                "2026-11-30": -75.0,
+                "2026-12-03": -71.0,
+                "2026-12-04": -3239.0,
+                "2026-12-05": -37.0,
+                "2026-12-06": -0.11
+              }
+            },
+            "incomplete_protocol_count": 370
+          },
+          "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue",
+          "source_day": "2026-12-13",
+          "status": "degraded",
+          "total_protocols": 1368,
+          "version": 1,
+          "warnings": [
+            "partial_history",
+            "invalid_or_negative_observations",
+            "identity_coverage_partial",
+            "market_extended_fields_incomplete"
+          ]
+        },
+        "ledger_events": 117,
+        "new_events": 0,
+        "notification_eligible_count": 0,
+        "notification_event_id_is_not_delivery_id": true,
+        "previous_state_sha": "e12db5aa1b3da8ebad5e9d3911ca10d0681fa420",
+        "research_summary": {
+          "cache_hits": 85,
+          "changed_bindings": 0,
+          "classified": 1368,
+          "current_protocols": 1368,
+          "discovery_deferred": 1,
+          "discovery_jobs_this_run": 8,
+          "effective_market_mappings": 21,
+          "new_protocols": 0,
+          "protocols_with_discovery_attempt": 18,
+          "request_count": 6,
+          "statuses": {
+            "Insufficient evidence": 289,
+            "Pending review": 766,
+            "Unsupported network": 292,
+            "Verified": 21
+          },
+          "unique_verified_tokens": 7
+        },
+        "run_id": "49348543804",
+        "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348543804",
+        "same_period_repeat_preserved": true,
+        "source_day": "2026-12-13",
+        "started_at": "2026-12-14T17:30:42.788901+00:00",
+        "state_sha_resolution": "Containing state commit; exact resulting SHA is in workflow commit-receipt artifact",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 85,
+            "changed_bindings": 0,
+            "classified": 1368,
+            "current_protocols": 1368,
+            "discovery_deferred": 1,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 21,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 18,
+            "request_count": 6,
+            "statuses": {
+              "Insufficient evidence": 289,
+              "Pending review": 766,
+              "Unsupported network": 292,
+              "Verified": 21
+            },
+            "unique_verified_tokens": 7
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 215
+          }
+        }
+      }
+    }
+  ],
+  "old_scheduled_run": {
+    "trigger": "scheduled_chat_task_message",
+    "automation_id": "Automation_9c0ebb7a4a2c8191b9632af0de5ff17c",
+    "code_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
+    "previous_state_sha": "9f16c5b3008a39e4fc19816eac1c97d4d9889587",
+    "previous_run_ids": [
+      49306741588,
+      49303854928,
+      49272305595,
+      49217204808,
+      49176855558,
+      48895252049,
+      48770273959,
+      48669459794,
+      48601069053,
+      48357848413
+    ],
+    "canary_event_id": "944e41d7-ff87-4de5-b9b5-7319eb8751e6",
+    "canary_status": "reserved_before_result",
+    "canary_reemitted": false,
+    "device_delivery_verified": false,
+    "run_id": 49343763792,
+    "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49343763792",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "id": 151845875740,
+        "conclusion": "success"
+      }
+    ],
+    "state_sha": "bebcb0face6c65ac297aa11d44292f4be6d27290",
+    "last_day": "2026-12-13",
+    "events": 117
+  },
+  "deferred_counter_bug": {
+    "run_id": 49346689070,
+    "request_count": 0,
+    "miscounted_deferred_records": [
+      {
+        "protocol_id": "118",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "1462",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "148",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "3",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "3905",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "4304",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "4449",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "6735",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "6751",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "6893",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "7891",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "7966",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      },
+      {
+        "protocol_id": "8691",
+        "attempts": 1,
+        "errors": [
+          "Provider cooling down: api.coingecko.com",
+          "Provider cooling down: api.dexscreener.com"
+        ],
+        "evidence": []
+      }
+    ]
+  },
+  "gap_provenance": {
+    "alerts_enabled": false,
+    "commits": {
+      "4a51bf34b13016c9978925faa9ea423ce59ef6d1": {
+        "delivery_verified": false,
+        "review_id": "f8a678b3d01588d19678a9f3d05b2355ec94ef98dc52abb44be96ce360cd355a",
+        "source": "https://github.com/orhmz/defillama-revenue-radar/blob/4a51bf34b13016c9978925faa9ea423ce59ef6d1/state/holders-gap-review.json",
+        "status": "retrospective_only"
+      },
+      "f92a190d11be1fcc4f8e0060d7f984a6f64a5947": {
+        "delivery_verified": false,
+        "review_id": "eca28e33382f060cfac756f98c1c4a3691d948f7001f650809e483e608c69eaa",
+        "source": "https://github.com/orhmz/defillama-revenue-radar/blob/f92a190d11be1fcc4f8e0060d7f984a6f64a5947/state/holders-gap-review.json",
+        "status": "retrospective_only"
+      }
+    },
+    "version": 1
+  },
+  "networks": {
+    "arbitrum": {
+      "chain_id": 42161,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://arbiscan.io",
+      "label": "Arbitrum",
+      "market": "arbitrum",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0xa4b1",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://arbitrum-one-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://arbitrum-one-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://arbitrum-one-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "avax": {
+      "chain_id": 43114,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://snowtrace.io",
+      "label": "Avalanche",
+      "market": "avalanche",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0xa86a",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://avalanche-c-chain-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://avalanche-c-chain-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://avalanche-c-chain-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "base": {
+      "chain_id": 8453,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://basescan.org",
+      "label": "Base",
+      "market": "base",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0x2105",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://base-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://base-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://base-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "bsc": {
+      "chain_id": 56,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://bscscan.com",
+      "label": "BSC",
+      "market": "bsc",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0x38",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://bsc-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://bsc-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://bsc-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "elysium": {
+      "chain_id": 99901,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://elysium.kinetiq.xyz",
+      "label": "Elysium",
+      "market": null,
+      "market_status": "unsupported",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0x1863d",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://rpc.elysium.kinetiq.xyz"
+        }
+      ],
+      "rpc": [
+        "https://rpc.elysium.kinetiq.xyz",
+        "https://triport.io/public/elysium"
+      ],
+      "rpc_verified_url": "https://rpc.elysium.kinetiq.xyz",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "ethereum": {
+      "chain_id": 1,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://etherscan.io",
+      "label": "Ethereum",
+      "market": "ethereum",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0x1",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://ethereum-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://ethereum-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://ethereum-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "optimism": {
+      "chain_id": 10,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://optimistic.etherscan.io",
+      "label": "OP Mainnet",
+      "market": "optimism",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0xa",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://optimism-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://optimism-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://optimism-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "polygon": {
+      "chain_id": 137,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://polygonscan.com",
+      "label": "Polygon",
+      "market": "polygon",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0x89",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://polygon-bor-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://polygon-bor-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://polygon-bor-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "robinhood": {
+      "chain_id": 4663,
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": null,
+      "label": "Robinhood Chain",
+      "market": null,
+      "market_status": "unsupported",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "0x1237",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://robinhood-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://robinhood-rpc.publicnode.com"
+      ],
+      "rpc_verified_url": "https://robinhood-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    },
+    "solana": {
+      "chain_id": "solana:mainnet",
+      "configuration_source": "config reviewed against evidence/holders-v2/network-coverage.json; no auto-adopted RPCs",
+      "explorer": "https://solscan.io",
+      "label": "Solana",
+      "market": "solana",
+      "market_status": "reviewed_tokens_only",
+      "probes": [
+        {
+          "chain_verified": true,
+          "observed": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+          "observed_at": "2026-12-14T17:19:58.592272+00:00",
+          "source": "https://solana-rpc.publicnode.com"
+        }
+      ],
+      "rpc": [
+        "https://solana-rpc.publicnode.com",
+        "https://api.mainnet-beta.solana.com"
+      ],
+      "rpc_verified_url": "https://solana-rpc.publicnode.com",
+      "status": "reachable_verified_chain",
+      "token_identity_verified": false
+    }
+  },
+  "mechanism_watch": {
+    "alerts_enabled": false,
+    "documents": {
+      "2cf57295b09d4c40a5ea3b9272c765785fe4ce5bf2600f04d3456ec32fca0917": {
+        "burn_verified": false,
+        "checked_at": "2026-12-14T17:20:19.230332+00:00",
+        "distribution_verified": false,
+        "execution_verified": false,
+        "funding_verified": false,
+        "kind": "fee_distribution",
+        "notification_eligible": false,
+        "official_claim": null,
+        "protocol_ids": [
+          "214",
+          "6074",
+          "9583"
+        ],
+        "sha256": "412b49d5cd769abb1fb33f02b60304b76d12cd7baf09406dd7a9db3abffda840",
+        "source": "https://docs.raydium.io/ray/protocol-fees.md",
+        "status": "changed_document_needs_review"
+      },
+      "b0249f95dc58f2c7afdc7e85a68cfae3ff4c019b063356dcaefdc947324ef928": {
+        "burn_verified": false,
+        "checked_at": "2026-12-14T17:20:19.230332+00:00",
+        "distribution_verified": false,
+        "execution_verified": false,
+        "funding_verified": false,
+        "kind": "buyback",
+        "notification_eligible": false,
+        "official_claim": null,
+        "protocol_ids": [
+          "214",
+          "6074",
+          "9583"
+        ],
+        "sha256": "2f2736ed7eb86337231041a0291457f781179e3b1ecfe9eb0aa45f9df642701c",
+        "source": "https://docs.raydium.io/ray/ray-buybacks.md",
+        "status": "changed_document_needs_review"
+      },
+      "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606": {
+        "burn_verified": false,
+        "checked_at": "2026-12-14T17:28:12.998206+00:00",
+        "distribution_verified": false,
+        "execution_verified": false,
+        "funding_verified": false,
+        "kind": "buyback_and_burn",
+        "notification_eligible": false,
+        "official_claim": null,
+        "protocol_ids": [
+          "4449",
+          "5936",
+          "7768",
+          "8404"
+        ],
+        "sha256": "ebf16645eedf9db75f05ab1f869160270abd2ada025e05adf611cd73537780c9",
+        "source": "https://pump.fun/pump-token",
+        "status": "changed_document_needs_review"
+      }
+    },
+    "observed_at": "2026-12-14T17:30:47.953564+00:00",
+    "queue": {
+      "03d9e80b2fe9f46809addc6826791f8f442ca68fef4e38f23498f9feba4f7848": {
+        "created_at": "2026-12-14T17:20:19.230332+00:00",
+        "document": "b0249f95dc58f2c7afdc7e85a68cfae3ff4c019b063356dcaefdc947324ef928",
+        "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+        "source_sha256": "2f2736ed7eb86337231041a0291457f781179e3b1ecfe9eb0aa45f9df642701c",
+        "status": "needs_official_claim_review"
+      },
+      "56feffbced9dada5936fa19cb25c51b8774961a70cc2ee0eae2c094db97d401f": {
+        "created_at": "2026-12-14T17:28:12.998206+00:00",
+        "document": "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606",
+        "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+        "source_sha256": "ebf16645eedf9db75f05ab1f869160270abd2ada025e05adf611cd73537780c9",
+        "status": "needs_official_claim_review"
+      },
+      "5cbe6a1c1a8b8afcd9c0ca05a4a2268c8568fdb3eceb07cd6a790c95952abdcf": {
+        "created_at": "2026-12-14T17:20:19.230332+00:00",
+        "document": "2cf57295b09d4c40a5ea3b9272c765785fe4ce5bf2600f04d3456ec32fca0917",
+        "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+        "source_sha256": "412b49d5cd769abb1fb33f02b60304b76d12cd7baf09406dd7a9db3abffda840",
+        "status": "needs_official_claim_review"
+      }
+    },
+    "version": 1
+  },
+  "delivery": {
+    "event_id": "944e41d7-ff87-4de5-b9b5-7319eb8751e6",
+    "canary_reemitted": false,
+    "device_delivery_verified": false,
+    "automation_history": "empty/partial; not evidence of no earlier delivery"
+  },
+  "protected_scope": {
+    "main_sha": "f9517f09b26f7c6147bd4592c86aaf007135ce3f",
+    "pr_open_draft": true,
+    "merged": false,
+    "deployed": false
+  }
+}

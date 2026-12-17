@@ -1,0 +1,96 @@
+name: Holders V2 direct capture preview
+on:
+  push:
+    branches: [holders-v2-preview]
+    paths:
+      - '.github/workflows/holders-capture-preview.yml'
+      - 'radar/holders_*.py'
+      - 'config/holders-*-sources.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: holders-v2-state-preview-writer
+  cancel-in-progress: false
+jobs:
+  capture:
+    if: github.ref == 'refs/heads/holders-v2-preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Guard open draft and current preview head
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m radar.holders_workflow_guard
+      - uses: actions/checkout@v5
+        with:
+          ref: holders-v2-state-preview
+          path: checkpoint-repo
+          fetch-depth: 0
+      - name: Check preview regression suite
+        run: |
+          mkdir -p out
+          python - <<'PY'
+          import json, unittest
+          from pathlib import Path
+          suite = unittest.defaultTestLoader.discover('tests')
+          result = unittest.TextTestRunner(verbosity=1).run(suite)
+          Path('out/test-result.json').write_text(json.dumps({'tests': result.testsRun,
+              'failures': len(result.failures), 'errors': len(result.errors), 'successful': result.wasSuccessful()}))
+          raise SystemExit(0 if result.wasSuccessful() else 1)
+          PY
+      - name: Record baseline and recover historical reviews
+        run: |
+          echo "HOLDERS_PREVIOUS_STATE_SHA=$(git -C checkpoint-repo rev-parse HEAD)" >> "$GITHUB_ENV"
+          python -m radar.holders_gap_recovery checkpoint-repo > out/gap-recovery.json
+      - name: Capture research and compare validated global holders data
+        run: |
+          cp config/holders-identity-registry.json checkpoint-repo/state/holders-identity-registry.json
+          python -m radar.holders_shadow checkpoint-repo/state
+          python -m radar.holders_mechanism_watch checkpoint-repo/state
+      - name: Observe preview CI with existing workflow credential
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m radar.holders_ci_health checkpoint-repo/state
+      - name: Persist validated capture only
+        run: |
+          cd checkpoint-repo
+          test "$(git branch --show-current)" = holders-v2-state-preview
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- state/holders-*.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store validated holders preview snapshot'
+            git push origin HEAD:refs/heads/holders-v2-state-preview
+          fi
+          git rev-parse HEAD > ../out/resulting-state-sha.txt
+      - name: Record exact commit receipt and provider outcome
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          result = json.loads(Path('out/completion.json').read_text())
+          ci_health = json.loads(Path('checkpoint-repo/state/holders-ci-health.json').read_text())
+          receipt = {'run_id': os.environ['GITHUB_RUN_ID'], 'code_sha': os.environ['GITHUB_SHA'],
+              'previous_state_sha': os.environ['HOLDERS_PREVIOUS_STATE_SHA'],
+              'resulting_state_sha': Path('out/resulting-state-sha.txt').read_text().strip(),
+              'run_url': os.environ['GITHUB_SERVER_URL']+'/'+os.environ['GITHUB_REPOSITORY']+'/actions/runs/'+os.environ['GITHUB_RUN_ID'],
+              'completion': result, 'ci_health_status': ci_health['status'], 'device_delivery_verified': False}
+          Path('out/commit-receipt.json').write_text(json.dumps(receipt, indent=2))
+          raise SystemExit(1 if result['critical_provider_failure'] or ci_health['source_status'] != 'observed' else 0)
+          PY
+      - name: Preserve preview evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: holders-v2-shadow-evidence
+          path: |
+            checkpoint-repo/state/holders-*.json
+            out/*.json
+          retention-days: 30

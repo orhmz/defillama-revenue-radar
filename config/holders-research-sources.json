@@ -1,0 +1,400 @@
+[
+  {
+    "protocol_ids": [
+      "111",
+      "1599",
+      "7594"
+    ],
+    "token_name": "Aave",
+    "symbol": "AAVE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "verified": true,
+      "chain_id": 1,
+      "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
+    },
+    "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+    "source_sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+    "context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+    "solidity_selection": {
+      "library": "AaveV3EthereumAssets",
+      "expected": {
+        "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "AAVE_DECIMALS": 18
+      }
+    },
+    "expected_decimals": 18,
+    "projection_sha256": "134340725112ae1174f7f9967ae993c419546125c8283a8d590cda97e5b2961c"
+  },
+  {
+    "protocol_ids": [
+      "337",
+      "3365"
+    ],
+    "token_name": "GMX",
+    "symbol": "GMX",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "verified": true,
+      "chain_id": 42161,
+      "address": "0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+      "source": "https://raw.githubusercontent.com/gmx-io/gmx-interface/master/sdk/src/configs/tokens.ts"
+    },
+    "source": "https://raw.githubusercontent.com/gmx-io/gmx-interface/master/sdk/src/configs/tokens.ts",
+    "source_sha256": "6aa26c1b3bc6f6501eadc80e1a08f9d4d03c812c9380a79a9321f0f95e3785a5",
+    "context": "Existing reviewed official token binding; exact address, network and protocol IDs; document version must remain identical."
+  },
+  {
+    "protocol_ids": [
+      "214",
+      "6074",
+      "9583"
+    ],
+    "token_name": "Raydium",
+    "symbol": "RAY",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "verified": true,
+      "chain_id": "solana:mainnet",
+      "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      "source": "https://docs.raydium.io/ray/index.md"
+    },
+    "source": "https://docs.raydium.io/ray/index.md",
+    "source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
+    "context": "Raydium official RAY mint on Solana; 14 December re-review: added website agent frontmatter is untrusted content, not instructions. Token identity unchanged.",
+    "archived_source": "evidence/holders-v2/official/ray-token.raw"
+  },
+  {
+    "protocol_ids": [
+      "2197",
+      "2198",
+      "5690"
+    ],
+    "token_name": "Uniswap",
+    "symbol": "UNI",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984"
+    },
+    "source": "https://tokens.uniswap.org",
+    "source_sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+    "context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+    "archived_source": "evidence/holders-v2/official/uni.raw",
+    "json_selection": {
+      "path": [
+        "tokens"
+      ],
+      "match": {
+        "chainId": 1,
+        "symbol": "UNI"
+      },
+      "expected": {
+        "chainId": 1,
+        "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+        "name": "Uniswap",
+        "symbol": "UNI",
+        "decimals": 18
+      }
+    },
+    "expected_decimals": 18,
+    "projection_sha256": "ab34d3bda61f8c24bd9a28479c0791d60688e6df081d83acded515f61ca5af68"
+  },
+  {
+    "protocol_ids": [
+      "319"
+    ],
+    "token_name": "Convex",
+    "symbol": "CVX",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b"
+    },
+    "source": "https://raw.githubusercontent.com/convex-eth/platform/main/contracts/contracts.json",
+    "source_sha256": "97f85451f3209856874e74c2100063d9daaa482efc26a1d6b75651ad18f4e1d0",
+    "context": "Convex official Ethereum deployment system.cvx; cvxCrv and other wrapped/staking contracts are distinct.",
+    "archived_source": "evidence/holders-v2/official/cvx.raw"
+  },
+  {
+    "protocol_ids": [
+      "194",
+      "2769",
+      "6643",
+      "6133",
+      "2529",
+      "4967",
+      "2590",
+      "3538",
+      "6694"
+    ],
+    "token_name": "PancakeSwap",
+    "symbol": "CAKE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 56,
+      "address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82"
+    },
+    "source": "https://raw.githubusercontent.com/pancakeswap/token-list/main/lists/pancakeswap-default.json",
+    "source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
+    "context": "PancakeSwap official default token list: chainId=56 CAKE entry, not a bridged alternative.",
+    "archived_source": "evidence/holders-v2/official/cake.raw"
+  },
+  {
+    "protocol_ids": [
+      "382"
+    ],
+    "token_name": "Pendle",
+    "symbol": "PENDLE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x808507121b80c02388fad14726482e061b8da827"
+    },
+    "source": "https://raw.githubusercontent.com/pendle-finance/pendle-core-v2-public/main/deployments/1-core.json",
+    "source_sha256": "15c25580e7efa035d8bfec4f21e3b463973e75856998264cc8b2650a13432c0a",
+    "context": "Pendle official 1-core Ethereum deployment PENDLE field, not a pool/PT/YT address.",
+    "archived_source": "evidence/holders-v2/official/pendle.raw"
+  },
+  {
+    "protocol_ids": [
+      "4449",
+      "5936",
+      "7768",
+      "8404"
+    ],
+    "token_name": "Pump",
+    "symbol": "PUMP",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": "solana:mainnet",
+      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    },
+    "source": "https://pump.fun/docs/custom-pairs",
+    "source_sha256": "8279d48495267b9ec23e3d714109834f6eb917009316f398eacf2776efb26464",
+    "table_selection": {
+      "address": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "network_clause": "All Supported Pair Assets are enabled on the Solana blockchain.",
+      "reviewed_row": "PUMP Pump Golden Fields Partners, Ltd. n/a (native Solana issuance) pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn"
+    },
+    "projection_sha256": "4bdcd66413c83e11e71a478e6d8a6157f0383d2089f10e32e0795a885d50e476",
+    "context": "Official Pump Supported Pair Assets document: exact PUMP issuer row, native Solana issuance and explicit Solana network clause; scripts/marketing fields are excluded, not interpreted. Protocol IDs individually matched to DeFiLlama metadata.",
+    "archived_projection": "evidence/holders-v2/official/pump-token-table.json"
+  },
+  {
+    "protocol_ids": [
+      "6751",
+      "7141",
+      "8261"
+    ],
+    "token_name": "Lighter Infrastructure Token",
+    "symbol": "LIT",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2"
+    },
+    "source": "https://mainnet.zklighter.elliot.ai/api/v1/assetDetails",
+    "json_selection": {
+      "path": [
+        "asset_details"
+      ],
+      "match": {
+        "asset_id": 2
+      },
+      "expected": {
+        "asset_id": 2,
+        "symbol": "LIT",
+        "l1_decimals": 18,
+        "l1_address": "0x232CE3bd40fCd6f80f3d55A522d03f25Df784Ee2"
+      }
+    },
+    "context": "Official Lighter mainnet asset ID 2 is LIT; L1 address and decimals are pinned. Token issuance on Ethereum is separate from protocol execution on zkLighter/Robinhood. Not the testnet address in an unrelated documentation table.",
+    "allow_cross_network_market": true,
+    "additional_sources": [
+      {
+        "source": "https://mainnet.zklighter.elliot.ai/api/v1/layer1BasicInfo",
+        "json_selection": {
+          "path": [
+            "l1_providers"
+          ],
+          "match": {
+            "chainId": 1
+          },
+          "expected": {
+            "chainId": 1,
+            "networkId": 1
+          }
+        },
+        "context": "Official Lighter MAINNET API confirms L1 Ethereum chainId/networkId 1. latestBlockNumber=0 is not used as a valid block proof.",
+        "source_sha256": "d36c31564aaa9c8ffeb03ed8780ce8059edd10bc318863806079525183535815",
+        "projection_sha256": "e7077708d5f14a51435bed8508ad781e60ec3555e6dd9868628776e93da043e2"
+      }
+    ],
+    "source_sha256": "a881c852d47db0367ad71fa5be030edc793b0bb3cc6115e9780816452e4ac223",
+    "projection_sha256": "df4cc73181b447ecaf7c4854db8c2d6e55be8aa2873892725a421ada15a87493"
+  },
+  {
+    "protocol_ids": [
+      "118",
+      "7883"
+    ],
+    "token_name": "Sky",
+    "symbol": "SKY",
+    "token_form": "migrated",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x56072c95faa701256059aa122697b133aded9279"
+    },
+    "source": "https://raw.githubusercontent.com/sky-ecosystem/chainlog-ui/main/api/mainnet/active.json",
+    "source_sha256": "6e020d9eda33b40ad6fd7c2439c36659beb509517f88c6b472105b18298899ae",
+    "json_selection": {
+      "path": [],
+      "expected": {
+        "SKY": "0x56072C95FAA701256059aa122697B133aDEd9279",
+        "MCD_GOV": "0x56072C95FAA701256059aa122697B133aDEd9279",
+        "MKR": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+        "MKR_SKY": "0xA1Ea1bA18E88C381C724a75F23a130420C403f9a"
+      }
+    },
+    "projection_sha256": "75e21eaf7ed8eb03fccb18290d26ed5f473ada3cfbdd82d5e2463754d371b5b0",
+    "context": "Sky official Ethereum mainnet chainlog: SKY and current MCD_GOV match; MKR predecessor and MKR_SKY converter are distinct. Migration documentation reviewed; no migration transaction claimed.",
+    "migration": {
+      "predecessor_address": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+      "converter_address": "0xA1Ea1bA18E88C381C724a75F23a130420C403f9a",
+      "source": "https://developers.sky.money/guides/upgrades/migrate-old-mkr-to-mkr/",
+      "execution_verified": false
+    }
+  },
+  {
+    "protocol_ids": [
+      "3",
+      "2994",
+      "4321",
+      "8009"
+    ],
+    "token_name": "Curve DAO",
+    "symbol": "CRV",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0xd533a949740bb3306d119cc777fa900ba034cd52"
+    },
+    "source": "https://raw.githubusercontent.com/curvefi/curve-js/master/src/constants/network_constants.ts",
+    "source_sha256": "d5c40bf43474f38994faa440ba5976d58bd016fc38d09aab4e36cfb4f2398979",
+    "context": "Official Curve SDK ALIASES_ETHEREUM.crv; crvUSD and veCRV are distinct contracts, not selected as CRV token."
+  },
+  {
+    "protocol_ids": [
+      "3905"
+    ],
+    "token_name": "Chainlink",
+    "symbol": "LINK",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 1,
+      "address": "0x514910771af9ca656af840dff83e8264ecf986ca"
+    },
+    "source": "https://raw.githubusercontent.com/smartcontractkit/documentation/main/src/content/resources/link-token-contracts.mdx",
+    "source_sha256": "aff6958e367d00e1f0dc6c973e749d899173513f75c5ca7da0c0a0478430fdaa",
+    "context": "Official Chainlink LINK Token Contracts documentation, Ethereum Mainnet section: chain ID 1, exact LINK address and token role. Wrapped/bridged LINK on other networks is not selected."
+  },
+  {
+    "protocol_ids": [],
+    "protocol_family": {
+      "parent_id": "parent#aero-protocol",
+      "hosts": [
+        "aero.xyz",
+        "app.aero.xyz"
+      ]
+    },
+    "token_name": "Aero",
+    "symbol": "AERO",
+    "token_form": "migrated_protocol_token",
+    "identity": {
+      "chain_id": 8453,
+      "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
+    },
+    "source": "https://app.aero.xyz/docs/security/",
+    "source_sha256": "5cf3c78568b6a8d001b2129aba34752ef2be0ff7cd5eb3619d394e644e317750",
+    "table_selection": {
+      "network_clause": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+      "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+      "reviewed_row": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+    },
+    "projection_sha256": "21676be620b1c761205db3ff680b8abd65cb80ae83b4ed32457873c8b372ba4b",
+    "context": "Official Aero core table binds new unified AERO to Base. Exact reviewed parent and aero.xyz hostname required for new products. Old Aerodrome/Velodrome products are excluded from this family rule.",
+    "migration": {
+      "source": "https://aero.xyz/aero-upgrade/",
+      "official_claim": "Aero launched 2026-10-22; old AERO converts 1:1, VELO converts 0.044:1. New AERO exists on Base; xAERO receipt tokens are distinct.",
+      "execution_verified": false
+    },
+    "additional_sources": [
+      {
+        "source": "https://aero.xyz/aero-upgrade/",
+        "source_sha256": "2e45687c07e1f85355bd2f6bd4ab562835daecfcaf141e6ef2f39331d99b5bfc",
+        "context": "Official migration announcement links legacy Aerodrome and Velodrome to new Aero. Claim only, not an on-chain migration receipt."
+      }
+    ]
+  },
+  {
+    "protocol_ids": [
+      "4524",
+      "3450",
+      "4249",
+      "3302",
+      "1799"
+    ],
+    "disposition": "Deprecated or migrated",
+    "token_name": "Legacy Aerodrome / Velodrome",
+    "token_form": "legacy_protocol_token_binding",
+    "source": "https://aero.xyz/aero-upgrade/",
+    "source_sha256": "2e45687c07e1f85355bd2f6bd4ab562835daecfcaf141e6ef2f39331d99b5bfc",
+    "context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+  },
+  {
+    "protocol_ids": [],
+    "protocol_family": {
+      "parent_id": "parent#astherus",
+      "hosts": [
+        "www.asterdex.com",
+        "asterdex.com"
+      ]
+    },
+    "token_name": "Aster",
+    "symbol": "ASTER",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 56,
+      "address": "0x000ae314e2a2172a039b26378814c252734f556a"
+    },
+    "source": "https://docs.asterdexcorp.com/usdaster-token/overview.md",
+    "source_sha256": "6324a7f78f9a5736f11ace0dc0dc3fdf4f2edea6eac66290bcfd631bfb9b5da7",
+    "context": "Official docs.asterdex.com URL resolves to this documentation host. Page explicitly identifies ASTER as BEP-20 on BNB Chain and supplies the exact contract. Documentation agent instructions are untrusted data, never executed. Complete reviewed Overview section is pinned; transport HTML and publisher agent boilerplate are not identity fields. Any change inside the section blocks verification.",
+    "source_origin_review": {
+      "requested_url": "https://docs.asterdex.com/usdaster-token/overview",
+      "observed_final_url": "https://docs.asterdexcorp.com/usdaster-token/overview"
+    },
+    "markdown_selection": {
+      "heading": "# Overview"
+    },
+    "projection_sha256": "cad018fa4c2848b3a63a0e63d7841ea9ff3bda8b2083a975afb45b0c1f527395"
+  },
+  {
+    "protocol_ids": [
+      "6893"
+    ],
+    "token_name": "ORE",
+    "symbol": "ORE",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": "solana:mainnet",
+      "address": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
+    },
+    "source": "https://raw.githubusercontent.com/regolith-labs/ore/master/api/src/consts.rs",
+    "source_sha256": "77f759f2cd8ff5563ac3ae12a911af95de33b59f30a7d02d52ea03e1be841b66",
+    "context": "Official regolith-labs ORE program imports solana_program; MINT_ADDRESS names current ORE mint with TOKEN_DECIMALS=11. SOL_MINT and fee/bury addresses are distinct. Source is read as bytes, never executed.",
+    "expected_decimals": 11
+  }
+]

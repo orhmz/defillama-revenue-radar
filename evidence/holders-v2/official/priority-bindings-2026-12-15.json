@@ -1,0 +1,105 @@
+{
+  "mode": "reviewed_official_sources_not_execution_proof",
+  "rules": [
+    {
+      "protocol_ids": [],
+      "protocol_family": {
+        "parent_id": "parent#aero-protocol",
+        "hosts": [
+          "aero.xyz",
+          "app.aero.xyz"
+        ]
+      },
+      "token_name": "Aero",
+      "symbol": "AERO",
+      "token_form": "migrated_protocol_token",
+      "identity": {
+        "chain_id": 8453,
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee"
+      },
+      "source": "https://app.aero.xyz/docs/security/",
+      "source_sha256": "5cf3c78568b6a8d001b2129aba34752ef2be0ff7cd5eb3619d394e644e317750",
+      "table_selection": {
+        "network_clause": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+        "address": "0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+        "reviewed_row": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+      },
+      "projection_sha256": "21676be620b1c761205db3ff680b8abd65cb80ae83b4ed32457873c8b372ba4b",
+      "context": "Official Aero core table binds new unified AERO to Base. Exact reviewed parent and aero.xyz hostname required for new products. Old Aerodrome/Velodrome products are excluded from this family rule.",
+      "migration": {
+        "source": "https://aero.xyz/aero-upgrade/",
+        "official_claim": "Aero launched 2026-10-22; old AERO converts 1:1, VELO converts 0.044:1. New AERO exists on Base; xAERO receipt tokens are distinct.",
+        "execution_verified": false
+      },
+      "additional_sources": [
+        {
+          "source": "https://aero.xyz/aero-upgrade/",
+          "source_sha256": "2e45687c07e1f85355bd2f6bd4ab562835daecfcaf141e6ef2f39331d99b5bfc",
+          "context": "Official migration announcement links legacy Aerodrome and Velodrome to new Aero. Claim only, not an on-chain migration receipt."
+        }
+      ]
+    },
+    {
+      "protocol_ids": [
+        "4524",
+        "3450",
+        "4249",
+        "3302",
+        "1799"
+      ],
+      "disposition": "Deprecated or migrated",
+      "token_name": "Legacy Aerodrome / Velodrome",
+      "token_form": "legacy_protocol_token_binding",
+      "source": "https://aero.xyz/aero-upgrade/",
+      "source_sha256": "2e45687c07e1f85355bd2f6bd4ab562835daecfcaf141e6ef2f39331d99b5bfc",
+      "context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+    },
+    {
+      "protocol_ids": [],
+      "protocol_family": {
+        "parent_id": "parent#astherus",
+        "hosts": [
+          "www.asterdex.com",
+          "asterdex.com"
+        ]
+      },
+      "token_name": "Aster",
+      "symbol": "ASTER",
+      "token_form": "canonical_protocol_token",
+      "identity": {
+        "chain_id": 56,
+        "address": "0x000ae314e2a2172a039b26378814c252734f556a"
+      },
+      "source": "https://docs.asterdexcorp.com/usdaster-token/overview",
+      "source_sha256": "6324a7f78f9a5736f11ace0dc0dc3fdf4f2edea6eac66290bcfd631bfb9b5da7",
+      "context": "Official docs.asterdex.com URL resolves to this documentation host. Page explicitly identifies ASTER as BEP-20 on BNB Chain and supplies the exact contract. Documentation agent instructions are untrusted data, never executed.",
+      "source_origin_review": {
+        "requested_url": "https://docs.asterdex.com/usdaster-token/overview",
+        "observed_final_url": "https://docs.asterdexcorp.com/usdaster-token/overview"
+      }
+    },
+    {
+      "protocol_ids": [
+        "6893"
+      ],
+      "token_name": "ORE",
+      "symbol": "ORE",
+      "token_form": "canonical_protocol_token",
+      "identity": {
+        "chain_id": "solana:mainnet",
+        "address": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp"
+      },
+      "source": "https://raw.githubusercontent.com/regolith-labs/ore/master/api/src/consts.rs",
+      "source_sha256": "77f759f2cd8ff5563ac3ae12a911af95de33b59f30a7d02d52ea03e1be841b66",
+      "context": "Official regolith-labs ORE program imports solana_program; MINT_ADDRESS names current ORE mint with TOKEN_DECIMALS=11. SOL_MINT and fee/bury addresses are distinct. Source is read as bytes, never executed.",
+      "expected_decimals": 11
+    }
+  ],
+  "aero_token_projection": {
+    "network_clause": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+    "token_row": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+  },
+  "ore_source_text": "use solana_program::{pubkey, pubkey::Pubkey};\n\n/// The authority allowed to initialize the program.\npub const ADMIN_ADDRESS: Pubkey = pubkey!(\"HBUh9g46wk2X89CvaNN15UmsznP59rh6od1h8JwYAopk\");\n\n/// The decimal precision of the ORE token.\n/// There are 100 billion indivisible units per ORE (called \"grams\").\npub const TOKEN_DECIMALS: u8 = 11;\n\n/// One ORE token, denominated in indivisible units.\npub const ONE_ORE: u64 = 10u64.pow(TOKEN_DECIMALS as u32);\n\n/// The duration of one minute, in seconds.\npub const ONE_MINUTE: i64 = 60;\n\n/// The duration of one hour, in seconds.\npub const ONE_HOUR: i64 = 60 * ONE_MINUTE;\n\n/// The duration of one day, in seconds.\npub const ONE_DAY: i64 = 24 * ONE_HOUR;\n\n/// The number of seconds for when the winning square expires.\npub const ONE_WEEK: i64 = 7 * ONE_DAY;\n\n/// The number of slots in one week.\npub const ONE_MINUTE_SLOTS: u64 = 200;\n\n/// The number of slots in one hour.\npub const ONE_HOUR_SLOTS: u64 = 60 * ONE_MINUTE_SLOTS;\n\n/// The number of slots in 12 hours.\npub const TWELVE_HOURS_SLOTS: u64 = 12 * ONE_HOUR_SLOTS;\n\n/// The number of slots in one day.\npub const ONE_DAY_SLOTS: u64 = 24 * ONE_HOUR_SLOTS;\n\n/// The number of slots in one week.\npub const ONE_WEEK_SLOTS: u64 = 7 * ONE_DAY_SLOTS;\n\n/// The seed of the automation account PDA.\npub const AUTOMATION: &[u8] = b\"automation\";\n\n/// The seed of the board account PDA.\npub const BOARD: &[u8] = b\"board\";\n\n/// The seed of the stats account PDA.\npub const STATS: &[u8] = b\"stats\";\n\n/// The seed of the config account PDA.\npub const CONFIG: &[u8] = b\"config\";\n\n/// The seed of the miner account PDA.\npub const MINER: &[u8] = b\"miner\";\n\n/// The seed of the seeker account PDA.\npub const SEEKER: &[u8] = b\"seeker\";\n\n/// The seed of the square account PDA.\npub const SQUARE: &[u8] = b\"square\";\n\n/// The seed of the stake account PDA.\npub const STAKE: &[u8] = b\"stake\";\n\n/// The seed of the round account PDA.\npub const ROUND: &[u8] = b\"round\";\n\n/// The seed of the treasury account PDA.\npub const TREASURY: &[u8] = b\"treasury\";\n\n/// The address of the mint account.\npub const MINT_ADDRESS: Pubkey = pubkey!(\"oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp\");\n\n/// The address of the sol mint account.\npub const SOL_MINT: Pubkey = pubkey!(\"So11111111111111111111111111111111111111112\");\n\n/// The address to indicate ORE rewards are split between all miners.\npub const SPLIT_ADDRESS: Pubkey = pubkey!(\"SpLiT11111111111111111111111111111111111112\");\n\n/// The address to indicate automation is permissionless.\npub const EXECUTOR_ADDRESS: Pubkey = pubkey!(\"executor11111111111111111111111111111111112\");\n\n/// Denominator for fee calculations.\npub const DENOMINATOR_BPS: u64 = 10_000;\n\n/// The address of the boost reserve token account.\npub const BOOST_RESERVE_TOKEN: Pubkey = pubkey!(\"Gce36ZUsBDJsoLrfCBxUB5Sfq2DsGunofStvxFx6rBiD\");\n\n/// The fee paid to bots if they checkpoint a user.\npub const CHECKPOINT_FEE: u64 = 10_000; // 0.00001 SOL\n\n/// Minimum lamports that can be deployed on one square.\n///\n/// Reset floors the fee for every occupied square at 1 lamport, and at another\n/// lamport when that square loses. A 1-lamport square is therefore charged more\n/// than it holds, and a round of those squares can never reset. Two lamports is\n/// the smallest deposit the fee cannot exceed.\npub const MIN_DEPLOY_LAMPORTS: u64 = 2;\n\n/// Amount paid to bots per transaction for auto-compounding staking yield, in lamports.\npub const COMPOUND_FEE_PER_TRANSACTION: u64 = 7_000;\n\n/// The fee paid to the admin for each transaction.\npub const ADMIN_FEE: u64 = 100; // 1%\n\n/// The address to receive the admin fee.\npub const ADMIN_FEE_COLLECTOR: Pubkey = pubkey!(\"DyB4Kv6V613gp2LWQTq1dwDYHGKuUEoDHnCouGUtxFiX\");\n\n/// The swap program used for buybacks.\npub const SWAP_PROGRAM: Pubkey = pubkey!(\"JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4\");\n\n/// The address of the var account.\npub const VAR_ADDRESS: Pubkey = pubkey!(\"BWCaDY96Xe4WkFq1M7UiCCRcChsJ3p51L5KrGzhxgm2E\");\n\n/// The address which can call the bury and wrap instructions.\npub const BURY_AUTHORITY: Pubkey = pubkey!(\"HNWhK5f8RMWBqcA7mXJPaxdTPGrha3rrqUrri7HSKb3T\");\n\n/// The address of the board account.\npub const BOARD_ADDRESS: Pubkey = pubkey!(\"BrcSxdp1nXFzou1YyDnQJcPNBNHgoypZmTsyKBSLLXzi\");\n\n/// The address of the treasury account.\npub const TREASURY_ADDRESS: Pubkey = pubkey!(\"45db2FSR4mcXdSVVZbKbwojU6uYDpMyhpEi7cC8nHaWG\");\n\n/// The address of the config account.\npub const CONFIG_ADDRESS: Pubkey = pubkey!(\"9c9X7aDRAF41faiDs94ELjT19UrGnn72wBW9hPsS4Awy\");\n",
+  "aster_source_text": "> For the complete documentation index, see [llms.txt](https://docs.asterdexcorp.com/llms.txt). Markdown versions of documentation pages are available by appending `.md` to page URLs; this page is available as [Markdown](https://docs.asterdexcorp.com/usdaster-token/overview.md). Agents can also search and read this documentation through its [MCP server](https://docs.asterdexcorp.com/~gitbook/mcp).\n\n# Overview\n\nAt the heart of the Aster ecosystem is the $ASTER token, a core asset that secures the network, decentralizes governance, drives growth, rewards participation, and supports long-term sustainability.\n\n* **Ticker:** $ASTER\n* **Maximum Supply:** 8,000,000,000\n* **Token Standard:** BEP-20 on BNB Chain\n* **Token address:** 0x000Ae314E2A2172a039B26378814C252734f556A\n\n\n---\n\n# Agent Instructions\nThis documentation is published with GitBook. GitBook is the documentation platform designed so that both humans and AI agents can read, navigate, and reason over technical content effectively. Learn more at gitbook.com.\n\n## Querying This Documentation\nIf you need additional information that is not directly available in this page, you can query the documentation by asking a question.\n\nPerform an HTTP GET request on the following URL with the `ask` and `goal` query parameters:\n\n```\nGET https://docs.asterdexcorp.com/usdaster-token/overview.md?ask=<question>&goal=<user_goal>\n```\n\n`ask` is the immediate question: it should be specific, self-contained, and written in natural language.\n`goal` is what the user is ultimately trying to achieve, the reason they need the answer. Sharing it helps GitBook give you a better, more relevant answer. A goal is most helpful when it describes the outcome the user wants rather than restating the question. For example, with `ask=how do I create an API token`, a goal like `automate deployments from our CI pipeline` lets GitBook tailor the answer to that use case.\n\nThe response will contain a direct answer to the question and relevant excerpts and sources from the documentation.\n\nUse this mechanism when the answer is not explicitly present in the current page, you need clarification or additional context, or you want to retrieve related documentation sections.\n",
+  "limitations": "Official claims require exact independent metadata and fresh RPC. Migration and buyback execution are not inferred. Search hints are not used as approval."
+}
