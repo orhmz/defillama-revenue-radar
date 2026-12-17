@@ -15,8 +15,17 @@
       "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol"
     },
     "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
-    "source_sha256": "ffeba816559cfbfd10e953a98c78028ea815810a16a4df3e8153464ea9170cb9",
-    "context": "Existing reviewed official token binding; exact address, network and protocol IDs; document version must remain identical."
+    "source_sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+    "context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+    "solidity_selection": {
+      "library": "AaveV3EthereumAssets",
+      "expected": {
+        "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "AAVE_DECIMALS": 18
+      }
+    },
+    "expected_decimals": 18,
+    "projection_sha256": "134340725112ae1174f7f9967ae993c419546125c8283a8d590cda97e5b2961c"
   },
   {
     "protocol_ids": [
@@ -70,9 +79,27 @@
       "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984"
     },
     "source": "https://tokens.uniswap.org",
-    "source_sha256": "46bde08dab2a3721dec9da4e48fce0bba34048803c339210b0b3f9163271ea80",
-    "context": "Official Uniswap token list: exact Ethereum chainId=1 UNI address; bridgeInfo is distinct and not selected.",
-    "archived_source": "evidence/holders-v2/official/uni.raw"
+    "source_sha256": "cc9ca84436250bd40bd07a7d5214b7924be97432127df9ffd763470ca2705b78",
+    "context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+    "archived_source": "evidence/holders-v2/official/uni.raw",
+    "json_selection": {
+      "path": [
+        "tokens"
+      ],
+      "match": {
+        "chainId": 1,
+        "symbol": "UNI"
+      },
+      "expected": {
+        "chainId": 1,
+        "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+        "name": "Uniswap",
+        "symbol": "UNI",
+        "decimals": 18
+      }
+    },
+    "expected_decimals": 18,
+    "projection_sha256": "ab34d3bda61f8c24bd9a28479c0791d60688e6df081d83acded515f61ca5af68"
   },
   {
     "protocol_ids": [
