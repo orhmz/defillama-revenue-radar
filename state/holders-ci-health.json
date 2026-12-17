@@ -1,30 +1,43 @@
 {
   "alerts_enabled": false,
-  "checksum": "427e787039a8f3a19ad38878cc0f22ce25200b1ec3f5986d8cfea617b2e892f5",
-  "code_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+  "checksum": "5dc826e8e896c859d5520aa11b7432c30e272fc3b13bd78a3a7ea1d36f80004f",
+  "code_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
   "coverage": "bounded_recent_100_runs",
-  "current_code_failures": [],
+  "current_code_failures": [
+    {
+      "conclusion": "failure",
+      "created_at": "2026-12-17T15:48:11Z",
+      "event": "pull_request",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092990926",
+      "id": 50092990926,
+      "name": "Holders V2 market adapter validation",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:48:56Z"
+    }
+  ],
   "error": null,
   "last_successful_observation": {
-    "data_sha256": "57323022eed35049f4e3176e806d4c769753b57a3abfa3064f6fda3d70951480",
-    "expires_at": "2026-12-17T15:45:58.806921+00:00",
-    "observed_at": "2026-12-17T15:44:58.806921+00:00",
-    "source_sha256": "997aeccbe2b18aa0832f3122757256ecc46147213e9a277c48a56685db30522b",
+    "data_sha256": "cc9156a60d0f07b3a83a43b67d7e0939fedb277ff63195e20a97af51ba19a38b",
+    "expires_at": "2026-12-17T17:09:34.912963+00:00",
+    "observed_at": "2026-12-17T17:08:34.912963+00:00",
+    "source_sha256": "8941050f3a8f7fd53c293098a45ec426183de49e0d1a8e09c7d760a2cc2cc219",
     "url": "https://api.github.com/repos/orhmz/defillama-revenue-radar/actions/runs?branch=holders-v2-preview&per_page=100"
   },
   "latest_successful_capture": {
     "conclusion": "success",
-    "created_at": "2026-12-17T11:08:09Z",
+    "created_at": "2026-12-17T15:45:35Z",
     "event": "workflow_dispatch",
-    "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
-    "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50038729029",
-    "id": 50038729029,
+    "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+    "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+    "id": 50092433200,
     "name": "Holders V2 direct capture preview",
     "run_attempt": 1,
     "status": "completed",
-    "updated_at": "2026-12-17T11:08:34Z"
+    "updated_at": "2026-12-17T15:46:04Z"
   },
-  "observed_at": "2026-12-17T15:45:57.947405+00:00",
+  "observed_at": "2026-12-17T17:08:34.912963+00:00",
   "repair_queue": {
     "49526312043:1": {
       "automatic_code_changes_allowed": false,
@@ -32,15 +45,15 @@
       "first_observed_at": "2026-12-15T11:14:21.009988+00:00",
       "latest_later_success": {
         "conclusion": "success",
-        "created_at": "2026-12-17T11:08:09Z",
+        "created_at": "2026-12-17T15:45:35Z",
         "event": "workflow_dispatch",
-        "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
-        "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50038729029",
-        "id": 50038729029,
+        "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+        "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+        "id": 50092433200,
         "name": "Holders V2 direct capture preview",
         "run_attempt": 1,
         "status": "completed",
-        "updated_at": "2026-12-17T11:08:34Z"
+        "updated_at": "2026-12-17T15:46:04Z"
       },
       "required_gates": [
         "reproduce",
@@ -107,20 +120,160 @@
       },
       "status": "needs_root_cause_and_regression_test",
       "task_id": "CI-49581917549:1"
+    },
+    "50092176614:1": {
+      "automatic_code_changes_allowed": false,
+      "automatic_fix_attempts": 0,
+      "first_observed_at": "2026-12-17T17:08:34.912963+00:00",
+      "required_gates": [
+        "reproduce",
+        "regression_test",
+        "isolated_fix",
+        "tests",
+        "real_ci",
+        "evidence"
+      ],
+      "resume_condition": "new_code_sha_or_new_run_attempt_or_reviewed_cause_change",
+      "run": {
+        "conclusion": "failure",
+        "created_at": "2026-12-17T15:44:23Z",
+        "event": "push",
+        "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+        "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176614",
+        "id": 50092176614,
+        "name": "Holders V2 market adapter validation",
+        "run_attempt": 1,
+        "status": "completed",
+        "updated_at": "2026-12-17T15:45:09Z"
+      },
+      "status": "needs_root_cause_and_regression_test",
+      "task_id": "CI-50092176614:1"
+    },
+    "50092990926:1": {
+      "automatic_code_changes_allowed": false,
+      "automatic_fix_attempts": 0,
+      "first_observed_at": "2026-12-17T17:08:34.912963+00:00",
+      "required_gates": [
+        "reproduce",
+        "regression_test",
+        "isolated_fix",
+        "tests",
+        "real_ci",
+        "evidence"
+      ],
+      "resume_condition": "new_code_sha_or_new_run_attempt_or_reviewed_cause_change",
+      "run": {
+        "conclusion": "failure",
+        "created_at": "2026-12-17T15:48:11Z",
+        "event": "pull_request",
+        "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+        "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092990926",
+        "id": 50092990926,
+        "name": "Holders V2 market adapter validation",
+        "run_attempt": 1,
+        "status": "completed",
+        "updated_at": "2026-12-17T15:48:56Z"
+      },
+      "status": "needs_root_cause_and_regression_test",
+      "task_id": "CI-50092990926:1"
     }
   },
   "runs": [
     {
+      "conclusion": null,
+      "created_at": "2026-12-17T17:08:16Z",
+      "event": "workflow_dispatch",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50109825735",
+      "id": 50109825735,
+      "name": "Holders V2 direct capture preview",
+      "run_attempt": 1,
+      "status": "in_progress",
+      "updated_at": "2026-12-17T17:08:21Z"
+    },
+    {
       "conclusion": "success",
-      "created_at": "2026-12-17T15:44:29Z",
+      "created_at": "2026-12-17T15:48:11Z",
       "event": "pull_request",
-      "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092193009",
-      "id": 50092193009,
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092991195",
+      "id": 50092991195,
       "name": "Holders V2 live read-only validation",
       "run_attempt": 1,
       "status": "completed",
-      "updated_at": "2026-12-17T15:44:42Z"
+      "updated_at": "2026-12-17T15:48:24Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:48:11Z",
+      "event": "pull_request",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092990796",
+      "id": 50092990796,
+      "name": "Tests",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:48:22Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:48:11Z",
+      "event": "pull_request",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092990652",
+      "id": 50092990652,
+      "name": "Holders V2 preview tests",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:48:24Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:48:11Z",
+      "event": "pull_request",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092990946",
+      "id": 50092990946,
+      "name": "Holders V2 historical validation",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:48:23Z"
+    },
+    {
+      "conclusion": "failure",
+      "created_at": "2026-12-17T15:48:11Z",
+      "event": "pull_request",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092990926",
+      "id": 50092990926,
+      "name": "Holders V2 market adapter validation",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:48:56Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:48:06Z",
+      "event": "push",
+      "head_sha": "de78d76e3a2ef5eb7190eb048fcfd097a167b213",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092971011",
+      "id": 50092971011,
+      "name": "Holders V2 preview tests",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:48:15Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:45:35Z",
+      "event": "workflow_dispatch",
+      "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
+      "id": 50092433200,
+      "name": "Holders V2 direct capture preview",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:46:04Z"
     },
     {
       "conclusion": "success",
@@ -133,6 +286,18 @@
       "run_attempt": 1,
       "status": "completed",
       "updated_at": "2026-12-17T15:44:54Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:44:29Z",
+      "event": "pull_request",
+      "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092193009",
+      "id": 50092193009,
+      "name": "Holders V2 live read-only validation",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:44:42Z"
     },
     {
       "conclusion": "success",
@@ -171,19 +336,7 @@
       "updated_at": "2026-12-17T15:44:43Z"
     },
     {
-      "conclusion": null,
-      "created_at": "2026-12-17T15:44:23Z",
-      "event": "push",
-      "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176584",
-      "id": 50092176584,
-      "name": "Holders V2 direct capture preview",
-      "run_attempt": 1,
-      "status": "in_progress",
-      "updated_at": "2026-12-17T15:44:28Z"
-    },
-    {
-      "conclusion": null,
+      "conclusion": "failure",
       "created_at": "2026-12-17T15:44:23Z",
       "event": "push",
       "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
@@ -191,8 +344,20 @@
       "id": 50092176614,
       "name": "Holders V2 market adapter validation",
       "run_attempt": 1,
-      "status": "in_progress",
-      "updated_at": "2026-12-17T15:44:28Z"
+      "status": "completed",
+      "updated_at": "2026-12-17T15:45:09Z"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-17T15:44:23Z",
+      "event": "push",
+      "head_sha": "f0091d33dc1b34fa787b7ceeb80943bccd3df786",
+      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092176584",
+      "id": 50092176584,
+      "name": "Holders V2 direct capture preview",
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-17T15:45:09Z"
     },
     {
       "conclusion": "success",
@@ -1213,106 +1378,10 @@
       "run_attempt": 1,
       "status": "completed",
       "updated_at": "2026-12-14T22:30:41Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:30:10Z",
-      "event": "push",
-      "head_sha": "fd13d772c49926fc3b06e007016a1f842ac4e620",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49409250144",
-      "id": 49409250144,
-      "name": "Holders V2 market adapter validation",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:30:33Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:18:58Z",
-      "event": "pull_request",
-      "head_sha": "04cd47a3beb628fcb85eb8662ece12bfb73a23f6",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49407156753",
-      "id": 49407156753,
-      "name": "Holders V2 preview tests",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:19:08Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:18:58Z",
-      "event": "pull_request",
-      "head_sha": "04cd47a3beb628fcb85eb8662ece12bfb73a23f6",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49407156756",
-      "id": 49407156756,
-      "name": "Holders V2 live read-only validation",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:19:11Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:18:58Z",
-      "event": "pull_request",
-      "head_sha": "04cd47a3beb628fcb85eb8662ece12bfb73a23f6",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49407156826",
-      "id": 49407156826,
-      "name": "Holders V2 historical validation",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:19:10Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:18:58Z",
-      "event": "pull_request",
-      "head_sha": "04cd47a3beb628fcb85eb8662ece12bfb73a23f6",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49407156904",
-      "id": 49407156904,
-      "name": "Tests",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:19:15Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:18:58Z",
-      "event": "pull_request",
-      "head_sha": "04cd47a3beb628fcb85eb8662ece12bfb73a23f6",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49407156741",
-      "id": 49407156741,
-      "name": "Holders V2 market adapter validation",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:19:17Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T22:18:53Z",
-      "event": "push",
-      "head_sha": "04cd47a3beb628fcb85eb8662ece12bfb73a23f6",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49407141438",
-      "id": 49407141438,
-      "name": "Holders V2 preview tests",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T22:19:05Z"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-12-14T17:30:30Z",
-      "event": "workflow_dispatch",
-      "head_sha": "72115dc2822a6c1c2155930f55dab72e6dcf45a9",
-      "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49348543804",
-      "id": 49348543804,
-      "name": "Holders V2 direct capture preview",
-      "run_attempt": 1,
-      "status": "completed",
-      "updated_at": "2026-12-14T17:30:56Z"
     }
   ],
   "scan_freshness": "recent_capture",
   "source_status": "observed",
-  "status": "observed_no_current_failure",
+  "status": "degraded",
   "version": 1
 }
