@@ -108,3 +108,7 @@ UNI token-list timestamp ve Aave başka varlık sabitleri kimlik alanı değildi
 ## Aero makale ve Venice kimlik kanıtı
 
 Aero upgrade sayfasında tek article, tek h1, makalenin bütün metni ve bütün href'ler incelenmiş projeksiyona bağlıdır. Script/style ve article dışı chrome kimlik alanı değildir; değişen uyarı/oran/tarih/link inceleme gerektirir. Tam makale dışından bulunan yeni iddia self-approve edilmez. Venice VVV için Base header + exact token table row, metadata exact ID/adres ve finalized token RPC kapıları zorunludur; DIEM/sVVV ile eşleşmez.
+
+## V2 özel Solana arşiv erişimi
+
+GitHub repository secret `HOLDERS_V2_SOLANA_ARCHIVE_RPC`, mevcut Helius mainnet endpoint URL'sidir. Değeri sohbete, komut satırı argümanına veya Git'e yazmayın. `holders-market-validation.yml` yalnız iki on-chain adımına env olarak geçirir; `--require-archive` eksik/bozuk credential durumunda fail-closed çalışır. Geçerli private ayarında public fallback yok. Yeni sağlayıcı/URL biçimi ayrı kaynak ve güvenlik incelemesi ister. Anahtar yenilemesi GitHub secret üzerinde yapılır; kod/registry/state'e kopyalanmaz. Eski başarısız CI kayıtları korunur.

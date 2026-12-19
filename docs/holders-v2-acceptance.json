@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T20:52:47.818019+00:00",
+  "updated_at": "2026-12-19T21:25:00.576068+00:00",
   "release_accepted": false,
   "production_alerts_enabled": false,
   "baseline_code_sha": "7d556575eacc4c391bdf690886e1fac127e516f1",
@@ -175,10 +175,10 @@
         "ID-001",
         "NET-001"
       ],
-      "last_attempt": "2026-12-15T15:57:23.485265+00:00",
+      "last_attempt": "2026-12-19T21:25:00.576068+00:00",
       "root_cause": "Official claim and full funding trace not established across protocols.",
-      "change": "Token-2022 exact program/mint/decimals and finalized transaction validation added; two actual PUMP transfers archived; CI rechecks one transfer and existing Raydium collector swap.",
-      "test_result": "267 offline regressions; 8/8 real implementation CI. Real state receipt 49582428956 and independent Python restart; ledger unchanged.",
+      "change": "Token-2022 exact program/mint/decimals and finalized transaction validation added; two actual PUMP transfers archived; CI rechecks one transfer and existing Raydium collector swap. Authenticated archive RPC independently rechecked known Raydium collector swap and PUMP Token-2022 transfer; still no full revenue-funding claim.",
+      "test_result": "298 regressions, 8/8 implementation CI; authenticated archival proofs remain bounded execution only.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -209,7 +209,8 @@
       "acceptance_evidence": [
         "evidence/holders-v2/automation-development-2026-12-14.json",
         "evidence/holders-v2/acceptance-2026-12-15.json",
-        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json"
+        "evidence/holders-v2/solana-provider-recovery-2026-12-15.json",
+        "evidence/holders-v2/authenticated-archive-validation.json"
       ],
       "remaining_blocker": "Neither transfer nor wallet label proves revenue funding, burn, or distribution. Version-1 transaction parser remains unsupported."
     },
@@ -514,7 +515,7 @@
         "evidence/holders-v2/priority-acceptance-2026-12-15.json",
         "evidence/holders-v2/research-acceptance-2026-12-19.json"
       ],
-      "remaining_blocker": "Current4493979 only has push capture; a6b6634 has push/manual independent repeat. Await next independently timed new-code observation."
+      "remaining_blocker": "Current d89e3a2 has a push state capture; independently timed new-code observation still pending. Existing shadow automation unchanged."
     },
     {
       "task_id": "CHATGPT-001",
@@ -552,10 +553,10 @@
       "priority": 0,
       "status": "implementation_verified",
       "dependencies": [],
-      "last_attempt": "2026-12-19T20:52:47.818019+00:00",
+      "last_attempt": "2026-12-19T21:25:00.576068+00:00",
       "root_cause": "Main/live preservation is mandatory.",
       "change": "Main SHA unchanged, PR open/draft; all new changes V2 only. No production radar, existing automation, merge or deploy change.",
-      "test_result": "286 offline tests. a6b6634: 8/8 real CI; final 4493979: 7/7 real CI. State receipts and independent repeat archived.",
+      "test_result": "298 regressions, 8/8 implementation CI; authenticated archival proofs remain bounded execution only.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/9b64c784c99b9159e300fd7ed1e25b83e8b14c0f",
         "https://github.com/orhmz/defillama-revenue-radar/commit/72115dc2822a6c1c2155930f55dab72e6dcf45a9",
@@ -611,7 +612,8 @@
         "evidence/holders-v2/acceptance-2026-12-15.json",
         "evidence/holders-v2/priority-acceptance-2026-12-15.json",
         "evidence/holders-v2/solana-provider-recovery-2026-12-15.json",
-        "evidence/holders-v2/research-acceptance-2026-12-19.json"
+        "evidence/holders-v2/research-acceptance-2026-12-19.json",
+        "evidence/holders-v2/authenticated-archive-validation.json"
       ],
       "remaining_blocker": "Production acceptance and deployment require separate user approval."
     },
@@ -661,19 +663,20 @@
     {
       "task_id": "RPC-ARCHIVE-001",
       "priority": 2,
-      "status": "partial",
+      "status": "implementation_verified",
       "dependencies": [
         "NET-001"
       ],
-      "last_attempt": "2026-12-19T20:52:47.818019+00:00",
+      "last_attempt": "2026-12-19T21:25:00.576068+00:00",
       "root_cause": "Primary mainnet-beta historical RPC times out; reviewed publicnode has no finalized historical status for fixed Raydium transaction.",
-      "change": "Official OnFinality endpoint provenance reviewed; actual probes returned HTTP429, so no provider adoption. Publicnode returned null historical status and transaction. Latest current CI did succeed using existing reviewed providers; this is bounded execution proof, not an archive availability guarantee.",
-      "test_result": "286 offline tests. a6b6634: 8/8 real CI; final 4493979: 7/7 real CI. State receipts and independent repeat archived.",
+      "change": "User-provided GitHub secret wired only to two V2 read-only CI steps. Reviewed Helius mainnet URL required; no redirects/public fallback. Genesis, mint/program/decimals, finalized status and complete execution independently observed in push and PR jobs. Credential-safe evidence archived.",
+      "test_result": "298 offline regressions; 12 new auth/redaction/redirect/missing-secret/error boundary cases; real authenticated Raydium swap slot479059156 and Token-2022 transfer slot481573955 verified in two CI runs.",
       "commit_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/commit/f0091d33dc1b34fa787b7ceeb80943bccd3df786",
         "https://github.com/orhmz/defillama-revenue-radar/commit/fb8b6f97e8711e28e7e54f23e96240f32c0c14da",
         "https://github.com/orhmz/defillama-revenue-radar/commit/a6b6634969d242b44f0b76852bafec12e4ec7fca",
-        "https://github.com/orhmz/defillama-revenue-radar/commit/4493979c08d8a79e358eef109583217cd386b6a3"
+        "https://github.com/orhmz/defillama-revenue-radar/commit/4493979c08d8a79e358eef109583217cd386b6a3",
+        "https://github.com/orhmz/defillama-revenue-radar/commit/d89e3a2e39de294412816f30624ad1f28b077c3d"
       ],
       "ci_urls": [
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50092433200",
@@ -692,17 +695,20 @@
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538149557",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538143528",
         "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538143488",
-        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538063384"
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538063384",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50541299604",
+        "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50541305842"
       ],
       "acceptance_evidence": [
         "evidence/holders-v2/official/source-drift-review-2026-12-17.json",
         "evidence/holders-v2/source-drift-acceptance-2026-12-17.json",
-        "evidence/holders-v2/research-acceptance-2026-12-19.json"
+        "evidence/holders-v2/research-acceptance-2026-12-19.json",
+        "evidence/holders-v2/authenticated-archive-validation.json"
       ],
-      "remaining_blocker": "Durable historical RPC access not established. If stable authenticated archive service is supplied, validate its required slot/method scope securely before integration. No secrets in chat, Git or evidence."
+      "remaining_blocker": "RPC integration acceptance closed for the tested endpoints/methods/two executions. General SLA/full history, revenue funding/burn/distribution and release acceptance are not implied."
     }
   ],
-  "resume_from": "Resume after 4493979 implementation and state d83660e25fd6116cea50aec259ace2f60628893a. Aero article identity is repaired and Venice VVV verified. Prioritize remaining revenue issuers, extended market coverage, provenance and historical RPC reliability. Preserve queue, history, failures and reserved canary; never infer device delivery.",
-  "current_implementation_sha": "4493979c08d8a79e358eef109583217cd386b6a3",
-  "current_state_sha": "d83660e25fd6116cea50aec259ace2f60628893a"
+  "resume_from": "Continue from d89e3a2 implementation/state 2a29398dff2cb8728f522c4ebf2936e3f9d2461d. Authenticated Helius historical RPC integration and two finalized cases verified. Do not request the key again, read/decrypt it, log it or replay reserved canary. Remaining priorities: supply coverage, unreviewed priority identities, funding provenance, latest timed-code scan and real delivery receipt.",
+  "current_implementation_sha": "d89e3a2e39de294412816f30624ad1f28b077c3d",
+  "current_state_sha": "2a29398dff2cb8728f522c4ebf2936e3f9d2461d"
 }
