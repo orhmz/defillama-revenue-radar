@@ -104,3 +104,7 @@ Resmî Markdown için açık `.md` kaynağının incelenmiş bölümünün tamam
 ## Tam belge değişimi ile token kimliği ayrımı
 
 UNI token-list timestamp ve Aave başka varlık sabitleri kimlik alanı değildir. Yalnız incelenmiş kaynak kuralında alan/bölüm seçimi yapılır; aday kaynağı yeni projeksiyonu kendisi oluşturamaz. İlgili token adı/sembolü/adres/ağ/decimals değişimi veya ambiguity doğrulamayı durdurur. Ham kaynak SHA her gerçek okumada arşivlenir. Sağlayıcı erişimi ve tam fon akışı ayrı kabul kapılarıdır.
+
+## Aero makale ve Venice kimlik kanıtı
+
+Aero upgrade sayfasında tek article, tek h1, makalenin bütün metni ve bütün href'ler incelenmiş projeksiyona bağlıdır. Script/style ve article dışı chrome kimlik alanı değildir; değişen uyarı/oran/tarih/link inceleme gerektirir. Tam makale dışından bulunan yeni iddia self-approve edilmez. Venice VVV için Base header + exact token table row, metadata exact ID/adres ve finalized token RPC kapıları zorunludur; DIEM/sVVV ile eşleşmez.

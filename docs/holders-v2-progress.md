@@ -2,11 +2,11 @@
 
 V2 **preview** olarak kalır. PR #35 draft; main, canlı radarlar ve mevcut otomasyonlar değiştirilmez. Bu dosya gerçek sağlayıcı kanıtını offline/fixture testinden ayırır. Kritik kriterlerin tamamı henüz geçmedi; canlıya alma onayı istenmiyor.
 
-**En güncel geliştirme checkpoint'i — 17 Aralık 2026 UTC:**
-[kapsam gerilemesi düzeltmesi](holders-v2-source-drift-2026-12-17.md), [tek kabul matrisi](holders-v2-acceptance.json), [gerçek CI/state kanıtı](../evidence/holders-v2/source-drift-acceptance-2026-12-17.json).
-`f0091d3`: 276 test; altı AAVE/UNI protokol bağı yeniden doğrulandı. Kapsam 35 eşleşme / 14 token, 1376 protokol.
-129 preview olay, veri günü 16 Aralık; gerçek state yazımı ve ayrı tekrar başarılı.
-7/8 ilk CI başarılı; bir push Solana RPC kanıt kontrolü incomplete. Nihai kabul açık; aşağıdaki kayıtlar tarihseldir.
+**En güncel geliştirme checkpoint'i — 19 Aralık 2026 UTC:**
+[geliştirme ve gerçek doğrulama raporu](holders-v2-development-2026-12-19.md), [tek kabul matrisi](holders-v2-acceptance.json), [CI/state kanıtı](../evidence/holders-v2/research-acceptance-2026-12-19.json).
+4493979: 286 test, 7/7 gerçek CI; önceki a6b6634 8/8. Aero kaybı giderildi, Venice VVV eklendi.
+1384 sınıflandırılmış protokol; 36 Verified eşleşme / 15 token. 137 olay / 0 uygun bildirim, veri günü 18 Aralık.
+Arz, fon akışı, kalıcı historical RPC erişimi ve gerçek cihaz teslimatı kabul kapıları açık. Aşağıdaki kayıtlar tarihseldir.
 
 ## Güncel durum — 14 Aralık 2026 UTC
 
