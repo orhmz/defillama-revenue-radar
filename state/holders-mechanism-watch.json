@@ -3,7 +3,7 @@
   "documents": {
     "2cf57295b09d4c40a5ea3b9272c765785fe4ce5bf2600f04d3456ec32fca0917": {
       "burn_verified": false,
-      "checked_at": "2026-12-18T11:08:48.347720+00:00",
+      "checked_at": "2026-12-19T20:47:31.840168+00:00",
       "distribution_verified": false,
       "execution_verified": false,
       "funding_verified": false,
@@ -21,7 +21,7 @@
     },
     "b0249f95dc58f2c7afdc7e85a68cfae3ff4c019b063356dcaefdc947324ef928": {
       "burn_verified": false,
-      "checked_at": "2026-12-18T11:08:48.347720+00:00",
+      "checked_at": "2026-12-19T20:47:31.840168+00:00",
       "distribution_verified": false,
       "execution_verified": false,
       "funding_verified": false,
@@ -39,7 +39,7 @@
     },
     "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606": {
       "burn_verified": false,
-      "checked_at": "2026-12-18T11:08:48.347720+00:00",
+      "checked_at": "2026-12-19T20:47:31.840168+00:00",
       "distribution_verified": false,
       "execution_verified": false,
       "funding_verified": false,
@@ -52,7 +52,7 @@
         "7768",
         "8404"
       ],
-      "sha256": "6ac4852218bfd7b432d36c6a2c56c17012d0ace5722228c0f18c7822cc5ee050",
+      "sha256": "7dbda4ade17181a4e671a203464bbfbeee445de66cccb4fd582540868bd56155",
       "source": "https://pump.fun/pump-token",
       "status": "changed_document_needs_review"
     }
@@ -114,9 +114,28 @@
       "sha256": "fa0de4bc26248c9fe30b2f7c740aa5c6dfce30fa02c933a3458337de8e8256d4",
       "source": "https://pump.fun/pump-token",
       "status": "changed_document_needs_review"
+    },
+    "c35c4cbad28fd21ecb43ef9a17650930a57481d4dc3d57bf790207e34bae9a76": {
+      "burn_verified": false,
+      "checked_at": "2026-12-18T11:08:48.347720+00:00",
+      "distribution_verified": false,
+      "execution_verified": false,
+      "funding_verified": false,
+      "kind": "buyback_and_burn",
+      "notification_eligible": false,
+      "official_claim": null,
+      "protocol_ids": [
+        "4449",
+        "5936",
+        "7768",
+        "8404"
+      ],
+      "sha256": "6ac4852218bfd7b432d36c6a2c56c17012d0ace5722228c0f18c7822cc5ee050",
+      "source": "https://pump.fun/pump-token",
+      "status": "changed_document_needs_review"
     }
   },
-  "observed_at": "2026-12-19T11:08:34.045045+00:00",
+  "observed_at": "2026-12-19T20:47:31.840168+00:00",
   "queue": {
     "03d9e80b2fe9f46809addc6826791f8f442ca68fef4e38f23498f9feba4f7848": {
       "created_at": "2026-12-14T17:20:19.230332+00:00",
@@ -144,6 +163,13 @@
       "document": "2cf57295b09d4c40a5ea3b9272c765785fe4ce5bf2600f04d3456ec32fca0917",
       "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
       "source_sha256": "412b49d5cd769abb1fb33f02b60304b76d12cd7baf09406dd7a9db3abffda840",
+      "status": "needs_official_claim_review"
+    },
+    "7769514250aa89e7e2da8f1211ea1c9a7ac2de94572ad95a65cf784e1af0874c": {
+      "created_at": "2026-12-19T20:47:31.840168+00:00",
+      "document": "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606",
+      "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+      "source_sha256": "7dbda4ade17181a4e671a203464bbfbeee445de66cccb4fd582540868bd56155",
       "status": "needs_official_claim_review"
     },
     "9d9d4919eeda7ae636ad2a2bb620c1abb13639e07b5553f695d48f04279606ae": {
