@@ -195,7 +195,7 @@ def research(snapshot, previous, rules, client, signal_ids=()):
         revenue = row.get('current_7d_usd')
         return (ident not in signal_ids, not (number(revenue) and revenue > 0),
                 -(revenue if number(revenue) else 0), ident)
-    queue = []
+    queue, discovery_work = [], []
     for ident, row in sorted(rows.items(), key=priority):
         meta = metas.get(ident, {})
         rule, binding_selection = select_rule(ident, meta, indexed_rules)
@@ -308,10 +308,18 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                                'status': 'deferred_without_provider_request', 'retry_after': stamp}
         record['discovery'] = prior_discovery
         if found and found['supported'] and not rule:
-            record['discovery'], record['token_discovery_key'] = token_queue.lookup(found, lambda value: discover(client, value))
+            discovery_work.append((ident, found))
         protocols[ident] = record
         if status != 'Verified':
             queue.append(ident)
+    # Discovery is optional provider research. All current official bindings and
+    # exact-address RPC gates run first, even for zero/missing revenue products.
+    # Neither expired evidence nor an earlier Verified status bypasses a gate.
+    verification_requests = client.used
+    for ident, found in discovery_work:
+        record = protocols[ident]
+        record['discovery'], record['token_discovery_key'] = token_queue.lookup(
+            found, lambda value: discover(client, value))
     # Removed protocols are retained, never silently deleted or called migrated.
     for ident in old_rows.keys() - rows.keys():
         protocols[ident] = {**old_rows[ident], 'in_current_universe': False}
@@ -326,6 +334,8 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                               (r['candidate']['chain_id'], r['candidate']['address']) for r in protocols.values()
                               if r['in_current_universe'] and r['status'] == 'Verified'}),
                           'request_count': client.used, 'cache_hits': client.hits,
+                          'verification_phase_requests': verification_requests,
+                          'discovery_phase_requests': client.used - verification_requests,
                           'discovery_jobs_this_run': token_queue.jobs,
                           'unique_token_discovery_records': len(token_queue.items),
                           'unique_tokens_with_discovery_attempt': sum(x['discovery']['attempts'] > 0 for x in token_queue.items.values()),

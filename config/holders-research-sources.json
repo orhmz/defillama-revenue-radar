@@ -62,8 +62,14 @@
     },
     "source": "https://docs.raydium.io/ray/index.md",
     "source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-    "context": "Raydium official RAY mint on Solana; 14 December re-review: added website agent frontmatter is untrusted content, not instructions. Token identity unchanged.",
-    "archived_source": "evidence/holders-v2/official/ray-token.raw"
+    "context": "Reviewed full RAY body through end, including Solana canonical mint, decimals, supply, warnings, code examples and every trailing link. Publisher preamble is untrusted data; changes within the reviewed body fail closed. Independent exact-address metadata and finalized Solana RPC remain mandatory.",
+    "archived_source": "evidence/holders-v2/official/ray-token.raw",
+    "markdown_selection": {
+      "heading": "# RAY",
+      "through_end": true
+    },
+    "projection_sha256": "80c813a83dfb4488da50ee519ec588124fecb14ca1ba5b37216f25c3b5776417",
+    "expected_decimals": 6
   },
   {
     "protocol_ids": [

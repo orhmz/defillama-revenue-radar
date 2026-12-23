@@ -5,6 +5,27 @@ def project_markdown(raw, selection):
     heading = selection['heading']
     if not isinstance(heading, str) or not heading.startswith('# '):
         raise ValueError('Only reviewed top-level Markdown sections are supported')
+    if selection.get('through_end') is True:
+        # Reviewed complete document body, including code examples and all
+        # trailing warnings/links. Code is literal data, never executed.
+        lines = raw.splitlines()
+        starts, fence = [], None
+        for i, line in enumerate(lines):
+            stripped = line.strip()
+            if fence:
+                if stripped and set(stripped) == {fence[0]} and len(stripped) >= fence[1]:
+                    fence = None
+                continue
+            if stripped.startswith(('```', '~~~')):
+                char = stripped[0]
+                length = len(stripped) - len(stripped.lstrip(char))
+                fence = (char, length)
+                continue
+            if line == heading:
+                starts.append(i)
+        if fence or len(starts) != 1:
+            raise ValueError('Official Markdown body missing, ambiguous or unterminated')
+        return {'heading': heading, 'body': '\n'.join(lines[starts[0] + 1:]).strip()}
     lines = raw.splitlines()
     starts, fenced = [], False
     for i, line in enumerate(lines):
