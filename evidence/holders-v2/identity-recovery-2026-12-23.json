@@ -1,0 +1,910 @@
+{
+  "observed_at": "2026-12-23T17:28:02.066402+00:00",
+  "implementation_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
+  "kind": "real_provider_and_GitHub_CI_evidence",
+  "release_accepted": false,
+  "alerts_enabled": false,
+  "baseline": {
+    "code_sha": "104eabaf0c9d4b3b2c7fa9cd4dd275f5b8121f0d",
+    "state_sha": "32e8500084a07fa9659bb6a438add5bba13c9f7e",
+    "verified_protocols": 30,
+    "unique_tokens": 13
+  },
+  "receipts": [
+    {
+      "run_id": "51392845221",
+      "code_sha": "0175736a5d00182415ad2689c3f566a91c0b8138",
+      "previous_state_sha": "32e8500084a07fa9659bb6a438add5bba13c9f7e",
+      "resulting_state_sha": "9a1c08d3d1fb5f2b497aadc5c4062acb43722d7e",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392845221",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 148,
+            "changed_bindings": 3,
+            "classified": 1388,
+            "current_protocols": 1388,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "discovery_phase_requests": 8,
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 211,
+            "request_count": 11,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 302,
+              "Pending review": 751,
+              "Unsupported network": 294,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 559,
+            "unique_tokens_with_discovery_attempt": 139,
+            "unique_verified_tokens": 15,
+            "verification_phase_requests": 3
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 306
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "51393166591",
+      "code_sha": "0175736a5d00182415ad2689c3f566a91c0b8138",
+      "previous_state_sha": "9a1c08d3d1fb5f2b497aadc5c4062acb43722d7e",
+      "resulting_state_sha": "1e13b4275b9fadc0ad8e95cae4d1bdc441cef503",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393166591",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 151,
+            "changed_bindings": 0,
+            "classified": 1388,
+            "current_protocols": 1388,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "discovery_phase_requests": 8,
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 211,
+            "request_count": 8,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 302,
+              "Pending review": 751,
+              "Unsupported network": 294,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 559,
+            "unique_tokens_with_discovery_attempt": 139,
+            "unique_verified_tokens": 15,
+            "verification_phase_requests": 0
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 306
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "51393609142",
+      "code_sha": "b90cf8a40fc5c9b5a0c375fea713faaf1f2d483f",
+      "previous_state_sha": "1e13b4275b9fadc0ad8e95cae4d1bdc441cef503",
+      "resulting_state_sha": "f745e486435ab3b9b69096d99c7696644be76e30",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393609142",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 151,
+            "changed_bindings": 0,
+            "classified": 1388,
+            "current_protocols": 1388,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "discovery_phase_requests": 8,
+            "discovery_provider_policy": "dexscreener_only; coingecko_reserved_for_market",
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 211,
+            "request_count": 8,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 302,
+              "Pending review": 751,
+              "Unsupported network": 294,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 559,
+            "unique_tokens_with_discovery_attempt": 139,
+            "unique_verified_tokens": 15,
+            "verification_phase_requests": 0
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 308
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "51393988928",
+      "code_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
+      "previous_state_sha": "2985fe72a82668c391acc973e436bd6d5544dc60",
+      "resulting_state_sha": "efdbdaeea846e4cbf166f6814be2774b5a469974",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988928",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 150,
+            "changed_bindings": 3,
+            "classified": 1388,
+            "current_protocols": 1388,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "discovery_phase_requests": 8,
+            "discovery_provider_policy": "dexscreener_only; coingecko_reserved_for_market",
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 215,
+            "request_count": 9,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 302,
+              "Pending review": 751,
+              "Unsupported network": 294,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 559,
+            "unique_tokens_with_discovery_attempt": 143,
+            "unique_verified_tokens": 15,
+            "verification_phase_requests": 1
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 308
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "51394328677",
+      "code_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
+      "previous_state_sha": "efdbdaeea846e4cbf166f6814be2774b5a469974",
+      "resulting_state_sha": "79d272364169373316b0af6186935249d0259dad",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394328677",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 151,
+            "changed_bindings": 0,
+            "classified": 1388,
+            "current_protocols": 1388,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "discovery_phase_requests": 8,
+            "discovery_provider_policy": "dexscreener_only; coingecko_reserved_for_market",
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 247,
+            "request_count": 8,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 302,
+              "Pending review": 751,
+              "Unsupported network": 294,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 559,
+            "unique_tokens_with_discovery_attempt": 151,
+            "unique_verified_tokens": 15,
+            "verification_phase_requests": 0
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 308
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    }
+  ],
+  "current": {
+    "state_sha": "79d272364169373316b0af6186935249d0259dad",
+    "last_day": "2026-12-22",
+    "event_count": 141,
+    "research_summary": {
+      "cache_hits": 151,
+      "changed_bindings": 0,
+      "classified": 1388,
+      "current_protocols": 1388,
+      "discovery_deferred": 0,
+      "discovery_jobs_this_run": 8,
+      "discovery_phase_requests": 8,
+      "discovery_provider_policy": "dexscreener_only; coingecko_reserved_for_market",
+      "effective_market_mappings": 36,
+      "new_protocols": 0,
+      "protocols_with_discovery_attempt": 247,
+      "request_count": 8,
+      "statuses": {
+        "Deprecated or migrated": 5,
+        "Insufficient evidence": 302,
+        "Pending review": 751,
+        "Unsupported network": 294,
+        "Verified": 36
+      },
+      "unique_token_discovery_records": 559,
+      "unique_tokens_with_discovery_attempt": 151,
+      "unique_verified_tokens": 15,
+      "verification_phase_requests": 0
+    },
+    "market_status": "passed",
+    "extended_acceptance": "incomplete",
+    "extended_missing_protocols": 36
+  },
+  "independent_repeat": {
+    "same_ledger_bytes": true,
+    "sha256": "82daefa8be3065676e2fc25a6572bfbb67f8c92033219f21be01e3a39168a944",
+    "same_period": "same_period_preserved"
+  },
+  "ci": [
+    {
+      "conclusion": "success",
+      "databaseId": 51394002272,
+      "event": "pull_request",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002272",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51394002295,
+      "event": "pull_request",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002295",
+      "workflowName": "Holders V2 historical validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51394002254,
+      "event": "pull_request",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002254",
+      "workflowName": "Tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51394002358,
+      "event": "pull_request",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002358",
+      "workflowName": "Holders V2 live read-only validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51394002229,
+      "event": "pull_request",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002229",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51393988906,
+      "event": "push",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988906",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51393988827,
+      "event": "push",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988827",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 51393988928,
+      "event": "push",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988928",
+      "workflowName": "Holders V2 direct capture preview"
+    }
+  ],
+  "regression": {
+    "offline_tests": 308,
+    "baseline_failure_reproduced": true,
+    "baseline_failure": "test_high_revenue_new_signal_discovery_cannot_starve_zero_revenue_review: Pending review != Verified",
+    "fixtures_are_not_live_proof": true
+  },
+  "empty_cache_live_research": {
+    "kind": "actual_live_empty_cache_research",
+    "code_sha": "0175736a5d00182415ad2689c3f566a91c0b8138",
+    "observed_at": "2026-12-23T17:21:20.411233+00:00",
+    "state_branch_modified": false,
+    "summary": {
+      "current_protocols": 1388,
+      "classified": 1388,
+      "statuses": {
+        "Verified": 36,
+        "Pending review": 751,
+        "Insufficient evidence": 302,
+        "Unsupported network": 294,
+        "Deprecated or migrated": 5
+      },
+      "effective_market_mappings": 36,
+      "unique_verified_tokens": 15,
+      "request_count": 80,
+      "cache_hits": 83,
+      "verification_phase_requests": 68,
+      "discovery_phase_requests": 12,
+      "discovery_jobs_this_run": 8,
+      "unique_token_discovery_records": 559,
+      "unique_tokens_with_discovery_attempt": 139,
+      "protocols_with_discovery_attempt": 211,
+      "discovery_deferred": 3,
+      "new_protocols": 0,
+      "changed_bindings": 0
+    },
+    "targets": [
+      {
+        "protocol_id": "214",
+        "status": "Verified",
+        "issues": [],
+        "official_evidence": {
+          "source": "https://docs.raydium.io/ray/index.md",
+          "sha256": "a68eed204f0113cb6c1467fd3df9b345afbb3ef128db3f690921a5ac835e7269",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "reviewed_context": "Reviewed full RAY body through end, including Solana canonical mint, decimals, supply, warnings, code examples and every trailing link. Publisher preamble is untrusted data; changes within the reviewed body fail closed. Independent exact-address metadata and finalized Solana RPC remain mandatory.",
+          "table_projection": null,
+          "json_projection": null,
+          "markdown_projection": {
+            "heading": "# RAY",
+            "body": "> RAY supply, mint address, emissions, allocation, vesting, utility, and safety checks.\n\n> [!NOTE]\n>\n> RAY is Raydium's native SPL token. Use this page for the canonical mint, fixed supply, allocation, emissions, vesting status, and how RAY connects to buybacks and staking.\n\n## Token facts\n\n| Field | Value |\n| - | - |\n| Token | RAY |\n| Chain | Solana |\n| Mint address | `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R` |\n| Decimals | 6 |\n| Maximum supply | 555,000,000 RAY |\n| Mint authority | Disabled |\n| Mining reserve | 188,700,000 RAY, or 34% of supply |\n| Current emissions | Approximately 1.9 million RAY per year from the mining reserve |\n| Team and seed vesting | Completed on February 21, 2024 |\n\n> [!WARNING]\n>\n> Always verify the mint address before interacting with RAY. Tickers, token names, and logos can be copied by anyone.\n\n## What RAY is used for\n\nRAY connects to Raydium in three user-facing ways:\n\n* **Protocol alignment:** a portion of Raydium trading fees is used to buy back RAY.\n* **Staking:** users can stake RAY in the Raydium app and claim RAY rewards.\n* **Liquidity:** RAY is a common base or quote asset across Raydium pools.\n\nYou do not need RAY to swap, provide liquidity, create pools, or use Raydium Perps.\n\n## Allocation\n\n| Allocation | Percentage | Amount | Address |\n| - | -: | -: | - |\n| Mining reserve | 34% | 188,700,000 RAY | `fArUAncZwVbMimiWv5cPUfFsapdLd8QMXZE4VXqFagR` |\n| Partnership & ecosystem | 30% | 166,500,000 RAY | `DmKR61BQk5zJTNCK9rrt8fM8HrDH6DSdE3Rt7sXKoAKb` |\n| Team | 20% | 111,000,000 RAY | `HoVhs7NAzcAaavr2tc2aaTynJ6kwhdfC2B2Z7EthKpeo` |\n| Liquidity | 8% | 44,400,000 RAY | `85WdjCsxksAoCo6NNZSU4rocjUHsJwXrzpHJScg8oVNZ` |\n| Community & seed | 6% | 33,300,000 RAY | `HuBBhoS81jyHTKMbhz8B3iYa8HSNShnRwXRzPzmFFuFr` |\n| Advisors | 2% | 11,100,000 RAY | `5unqG9sYX995czHCtHkkJvd2EaTE58jdvmjfz1nVvo5x` |\n| **Total** | **100%** | **555,000,000 RAY** | \u2014 |\n\n## Vesting\n\nTeam and seed allocations, representing 25.9% of total supply, were fully locked for the first 12 months after the token generation event.\n\nThey then unlocked linearly each day from months 13 through 36. Vesting concluded on February 21, 2024.\n\n## Emissions\n\nRAY emissions come from the mining reserve. Current emissions are approximately 1.9 million RAY per year.\n\nEmissions are distributed through Raydium reward programs. The exact reward rate depends on the specific farm or staking program.\n\n## How to verify RAY\n\nUse the mint address as the source of truth:\n\n```text theme={null}\n4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n```\n\nYou can verify the mint on Solscan, Solana Explorer, or with SPL Token tooling:\n\n```bash theme={null}\nspl-token supply 4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n```\n\n## Related pages\n\n* [`ray/ray-buybacks`](https://docs.raydium.io/ray/ray-buybacks)\n* [`ray/ray-staking`](https://docs.raydium.io/ray/ray-staking)\n* [`ray/protocol-fees`](https://docs.raydium.io/ray/protocol-fees)\n* [`ray/treasury`](https://docs.raydium.io/ray/treasury)\n* [`ray/ray-token-white-paper`](https://docs.raydium.io/ray/ray-token-white-paper)\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+          },
+          "solidity_projection": null,
+          "article_projection": null,
+          "additional_sources": []
+        },
+        "independent_evidence": {
+          "source": "https://solana-rpc.publicnode.com",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "chain_id": "solana:mainnet",
+          "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "status": "token_contract_observed",
+          "decimals": 6,
+          "total_supply_raw": "554997234421294",
+          "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof"
+        }
+      },
+      {
+        "protocol_id": "6074",
+        "status": "Verified",
+        "issues": [],
+        "official_evidence": {
+          "source": "https://docs.raydium.io/ray/index.md",
+          "sha256": "a68eed204f0113cb6c1467fd3df9b345afbb3ef128db3f690921a5ac835e7269",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "reviewed_context": "Reviewed full RAY body through end, including Solana canonical mint, decimals, supply, warnings, code examples and every trailing link. Publisher preamble is untrusted data; changes within the reviewed body fail closed. Independent exact-address metadata and finalized Solana RPC remain mandatory.",
+          "table_projection": null,
+          "json_projection": null,
+          "markdown_projection": {
+            "heading": "# RAY",
+            "body": "> RAY supply, mint address, emissions, allocation, vesting, utility, and safety checks.\n\n> [!NOTE]\n>\n> RAY is Raydium's native SPL token. Use this page for the canonical mint, fixed supply, allocation, emissions, vesting status, and how RAY connects to buybacks and staking.\n\n## Token facts\n\n| Field | Value |\n| - | - |\n| Token | RAY |\n| Chain | Solana |\n| Mint address | `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R` |\n| Decimals | 6 |\n| Maximum supply | 555,000,000 RAY |\n| Mint authority | Disabled |\n| Mining reserve | 188,700,000 RAY, or 34% of supply |\n| Current emissions | Approximately 1.9 million RAY per year from the mining reserve |\n| Team and seed vesting | Completed on February 21, 2024 |\n\n> [!WARNING]\n>\n> Always verify the mint address before interacting with RAY. Tickers, token names, and logos can be copied by anyone.\n\n## What RAY is used for\n\nRAY connects to Raydium in three user-facing ways:\n\n* **Protocol alignment:** a portion of Raydium trading fees is used to buy back RAY.\n* **Staking:** users can stake RAY in the Raydium app and claim RAY rewards.\n* **Liquidity:** RAY is a common base or quote asset across Raydium pools.\n\nYou do not need RAY to swap, provide liquidity, create pools, or use Raydium Perps.\n\n## Allocation\n\n| Allocation | Percentage | Amount | Address |\n| - | -: | -: | - |\n| Mining reserve | 34% | 188,700,000 RAY | `fArUAncZwVbMimiWv5cPUfFsapdLd8QMXZE4VXqFagR` |\n| Partnership & ecosystem | 30% | 166,500,000 RAY | `DmKR61BQk5zJTNCK9rrt8fM8HrDH6DSdE3Rt7sXKoAKb` |\n| Team | 20% | 111,000,000 RAY | `HoVhs7NAzcAaavr2tc2aaTynJ6kwhdfC2B2Z7EthKpeo` |\n| Liquidity | 8% | 44,400,000 RAY | `85WdjCsxksAoCo6NNZSU4rocjUHsJwXrzpHJScg8oVNZ` |\n| Community & seed | 6% | 33,300,000 RAY | `HuBBhoS81jyHTKMbhz8B3iYa8HSNShnRwXRzPzmFFuFr` |\n| Advisors | 2% | 11,100,000 RAY | `5unqG9sYX995czHCtHkkJvd2EaTE58jdvmjfz1nVvo5x` |\n| **Total** | **100%** | **555,000,000 RAY** | \u2014 |\n\n## Vesting\n\nTeam and seed allocations, representing 25.9% of total supply, were fully locked for the first 12 months after the token generation event.\n\nThey then unlocked linearly each day from months 13 through 36. Vesting concluded on February 21, 2024.\n\n## Emissions\n\nRAY emissions come from the mining reserve. Current emissions are approximately 1.9 million RAY per year.\n\nEmissions are distributed through Raydium reward programs. The exact reward rate depends on the specific farm or staking program.\n\n## How to verify RAY\n\nUse the mint address as the source of truth:\n\n```text theme={null}\n4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n```\n\nYou can verify the mint on Solscan, Solana Explorer, or with SPL Token tooling:\n\n```bash theme={null}\nspl-token supply 4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n```\n\n## Related pages\n\n* [`ray/ray-buybacks`](https://docs.raydium.io/ray/ray-buybacks)\n* [`ray/ray-staking`](https://docs.raydium.io/ray/ray-staking)\n* [`ray/protocol-fees`](https://docs.raydium.io/ray/protocol-fees)\n* [`ray/treasury`](https://docs.raydium.io/ray/treasury)\n* [`ray/ray-token-white-paper`](https://docs.raydium.io/ray/ray-token-white-paper)\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+          },
+          "solidity_projection": null,
+          "article_projection": null,
+          "additional_sources": []
+        },
+        "independent_evidence": {
+          "source": "https://solana-rpc.publicnode.com",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "chain_id": "solana:mainnet",
+          "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "status": "token_contract_observed",
+          "decimals": 6,
+          "total_supply_raw": "554997234421294",
+          "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof"
+        }
+      },
+      {
+        "protocol_id": "111",
+        "status": "Verified",
+        "issues": [],
+        "official_evidence": {
+          "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+          "sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+          "table_projection": null,
+          "json_projection": null,
+          "markdown_projection": null,
+          "solidity_projection": {
+            "library": "AaveV3EthereumAssets",
+            "fields": {
+              "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+              "AAVE_DECIMALS": 18
+            }
+          },
+          "article_projection": null,
+          "additional_sources": []
+        },
+        "independent_evidence": {
+          "source": "https://ethereum-rpc.publicnode.com",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "chain_id": 1,
+          "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+          "status": "token_contract_observed",
+          "decimals": 18,
+          "total_supply_raw": "16000000000000000000000000",
+          "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof"
+        }
+      },
+      {
+        "protocol_id": "1599",
+        "status": "Verified",
+        "issues": [],
+        "official_evidence": {
+          "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+          "sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+          "table_projection": null,
+          "json_projection": null,
+          "markdown_projection": null,
+          "solidity_projection": {
+            "library": "AaveV3EthereumAssets",
+            "fields": {
+              "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+              "AAVE_DECIMALS": 18
+            }
+          },
+          "article_projection": null,
+          "additional_sources": []
+        },
+        "independent_evidence": {
+          "source": "https://ethereum-rpc.publicnode.com",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "chain_id": 1,
+          "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+          "status": "token_contract_observed",
+          "decimals": 18,
+          "total_supply_raw": "16000000000000000000000000",
+          "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof"
+        }
+      },
+      {
+        "protocol_id": "7594",
+        "status": "Verified",
+        "issues": [],
+        "official_evidence": {
+          "source": "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+          "sha256": "dcee4d94bee0a903230aa02fec0291a4b9bbd9dc70b003058522574431fdabb7",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "reviewed_context": "Reviewed Ethereum mainnet token identity projection; protocol IDs, independent exact-address metadata and correct-chain finalized RPC remain mandatory. Unrelated source fields do not approve a migration. Changed/missing/ambiguous selected identity blocks verification.",
+          "table_projection": null,
+          "json_projection": null,
+          "markdown_projection": null,
+          "solidity_projection": {
+            "library": "AaveV3EthereumAssets",
+            "fields": {
+              "AAVE_UNDERLYING": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+              "AAVE_DECIMALS": 18
+            }
+          },
+          "article_projection": null,
+          "additional_sources": []
+        },
+        "independent_evidence": {
+          "source": "https://ethereum-rpc.publicnode.com",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "chain_id": 1,
+          "address": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+          "status": "token_contract_observed",
+          "decimals": 18,
+          "total_supply_raw": "16000000000000000000000000",
+          "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof"
+        }
+      },
+      {
+        "protocol_id": "9583",
+        "status": "Verified",
+        "issues": [],
+        "official_evidence": {
+          "source": "https://docs.raydium.io/ray/index.md",
+          "sha256": "a68eed204f0113cb6c1467fd3df9b345afbb3ef128db3f690921a5ac835e7269",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "reviewed_context": "Reviewed full RAY body through end, including Solana canonical mint, decimals, supply, warnings, code examples and every trailing link. Publisher preamble is untrusted data; changes within the reviewed body fail closed. Independent exact-address metadata and finalized Solana RPC remain mandatory.",
+          "table_projection": null,
+          "json_projection": null,
+          "markdown_projection": {
+            "heading": "# RAY",
+            "body": "> RAY supply, mint address, emissions, allocation, vesting, utility, and safety checks.\n\n> [!NOTE]\n>\n> RAY is Raydium's native SPL token. Use this page for the canonical mint, fixed supply, allocation, emissions, vesting status, and how RAY connects to buybacks and staking.\n\n## Token facts\n\n| Field | Value |\n| - | - |\n| Token | RAY |\n| Chain | Solana |\n| Mint address | `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R` |\n| Decimals | 6 |\n| Maximum supply | 555,000,000 RAY |\n| Mint authority | Disabled |\n| Mining reserve | 188,700,000 RAY, or 34% of supply |\n| Current emissions | Approximately 1.9 million RAY per year from the mining reserve |\n| Team and seed vesting | Completed on February 21, 2024 |\n\n> [!WARNING]\n>\n> Always verify the mint address before interacting with RAY. Tickers, token names, and logos can be copied by anyone.\n\n## What RAY is used for\n\nRAY connects to Raydium in three user-facing ways:\n\n* **Protocol alignment:** a portion of Raydium trading fees is used to buy back RAY.\n* **Staking:** users can stake RAY in the Raydium app and claim RAY rewards.\n* **Liquidity:** RAY is a common base or quote asset across Raydium pools.\n\nYou do not need RAY to swap, provide liquidity, create pools, or use Raydium Perps.\n\n## Allocation\n\n| Allocation | Percentage | Amount | Address |\n| - | -: | -: | - |\n| Mining reserve | 34% | 188,700,000 RAY | `fArUAncZwVbMimiWv5cPUfFsapdLd8QMXZE4VXqFagR` |\n| Partnership & ecosystem | 30% | 166,500,000 RAY | `DmKR61BQk5zJTNCK9rrt8fM8HrDH6DSdE3Rt7sXKoAKb` |\n| Team | 20% | 111,000,000 RAY | `HoVhs7NAzcAaavr2tc2aaTynJ6kwhdfC2B2Z7EthKpeo` |\n| Liquidity | 8% | 44,400,000 RAY | `85WdjCsxksAoCo6NNZSU4rocjUHsJwXrzpHJScg8oVNZ` |\n| Community & seed | 6% | 33,300,000 RAY | `HuBBhoS81jyHTKMbhz8B3iYa8HSNShnRwXRzPzmFFuFr` |\n| Advisors | 2% | 11,100,000 RAY | `5unqG9sYX995czHCtHkkJvd2EaTE58jdvmjfz1nVvo5x` |\n| **Total** | **100%** | **555,000,000 RAY** | \u2014 |\n\n## Vesting\n\nTeam and seed allocations, representing 25.9% of total supply, were fully locked for the first 12 months after the token generation event.\n\nThey then unlocked linearly each day from months 13 through 36. Vesting concluded on February 21, 2024.\n\n## Emissions\n\nRAY emissions come from the mining reserve. Current emissions are approximately 1.9 million RAY per year.\n\nEmissions are distributed through Raydium reward programs. The exact reward rate depends on the specific farm or staking program.\n\n## How to verify RAY\n\nUse the mint address as the source of truth:\n\n```text theme={null}\n4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n```\n\nYou can verify the mint on Solscan, Solana Explorer, or with SPL Token tooling:\n\n```bash theme={null}\nspl-token supply 4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R\n```\n\n## Related pages\n\n* [`ray/ray-buybacks`](https://docs.raydium.io/ray/ray-buybacks)\n* [`ray/ray-staking`](https://docs.raydium.io/ray/ray-staking)\n* [`ray/protocol-fees`](https://docs.raydium.io/ray/protocol-fees)\n* [`ray/treasury`](https://docs.raydium.io/ray/treasury)\n* [`ray/ray-token-white-paper`](https://docs.raydium.io/ray/ray-token-white-paper)\n\n\nThis documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+          },
+          "solidity_projection": null,
+          "article_projection": null,
+          "additional_sources": []
+        },
+        "independent_evidence": {
+          "source": "https://solana-rpc.publicnode.com",
+          "observed_at": "2026-12-23T17:21:20.411233+00:00",
+          "chain_id": "solana:mainnet",
+          "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+          "status": "token_contract_observed",
+          "decimals": 6,
+          "total_supply_raw": "554997234421294",
+          "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof"
+        }
+      }
+    ],
+    "errors": []
+  },
+  "supply_provider_probe": {
+    "source": "https://api.coingecko.com/api/v3/coins/ethereum/contract/0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+    "observed_at": "2026-12-23T17:22:12.479038+00:00",
+    "kind": "actual_live_provider_access_probe",
+    "http_status": 200,
+    "platforms": {
+      "ethereum": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+      "solana": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
+      "base": "0x63706e401c06ac8513145b7687a14804d17f814b",
+      "hydration": "asset_registry%2F1000624",
+      "harmony-shard-0": "0xcf323aad9e522b93f11c352caa519ad0e14eb40f",
+      "huobi-token": "0x202b4936fe1a82a4965220860ae46d7d3939bb25",
+      "fantom": "0x6a07a792ab2965c72a5b8088d3a069a7ac3a993b",
+      "near-protocol": "7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9.factory.bridge.near",
+      "energi": "0xa7f2f790355e0c32cab03f92f6eb7f488e6f049a",
+      "sora": "0x0091bd8d8295b25cab5a7b8b0e44498e678cfc15d872ede3215f7d4c7635ba36",
+      "polygon-pos": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+      "binance-smart-chain": "0xfb6115445bff7b52feb98650c87f44907e58f802",
+      "arbitrum-one": "0xba5ddd1f9d7f570dc94a51479a000e3bce967196",
+      "optimistic-ethereum": "0x76fb31fb4af56892a25e32cfc43de717950c9278",
+      "avalanche": "0x63a72806098bd3d9520cc43356dd78afe5d386d9"
+    },
+    "market_data_fields": [
+      "current_price",
+      "total_value_locked",
+      "mcap_to_tvl_ratio",
+      "fdv_to_tvl_ratio",
+      "roi",
+      "ath",
+      "ath_change_percentage",
+      "ath_date",
+      "atl",
+      "atl_change_percentage",
+      "atl_date",
+      "market_cap",
+      "market_cap_rank",
+      "outstanding_token_value_usd",
+      "market_cap_rank_with_rehypothecated",
+      "fully_diluted_valuation",
+      "market_cap_fdv_ratio",
+      "total_volume",
+      "high_24h",
+      "low_24h",
+      "price_change_24h",
+      "price_change_percentage_24h",
+      "price_change_percentage_7d",
+      "price_change_percentage_14d",
+      "price_change_percentage_30d",
+      "price_change_percentage_60d",
+      "price_change_percentage_200d",
+      "price_change_percentage_1y",
+      "market_cap_change_24h",
+      "market_cap_change_percentage_24h",
+      "price_change_24h_in_currency",
+      "price_change_percentage_1h_in_currency",
+      "price_change_percentage_24h_in_currency",
+      "price_change_percentage_7d_in_currency",
+      "price_change_percentage_14d_in_currency",
+      "price_change_percentage_30d_in_currency",
+      "price_change_percentage_60d_in_currency",
+      "price_change_percentage_200d_in_currency",
+      "price_change_percentage_1y_in_currency",
+      "market_cap_change_24h_in_currency",
+      "market_cap_change_percentage_24h_in_currency",
+      "total_supply",
+      "max_supply",
+      "max_supply_infinite",
+      "circulating_supply",
+      "outstanding_supply",
+      "last_updated"
+    ],
+    "supplies": {
+      "circulating_supply": 15446941.708230339,
+      "max_supply": 16000000.0,
+      "last_updated": "2026-12-23T17:20:53.000Z"
+    }
+  },
+  "limitations": [
+    "Cold live research ran on 0175736; later hardening adds explicit approved preambles and reserves CG quota, rechecked in actual CI/state runs.",
+    "Valid cache hits keep source observation timestamps; they are not new upstream retrievals.",
+    "Supply cooldowns persist and are not reset. A successful one-token probe is not complete universe supply acceptance.",
+    "Core market pass is not full extended supply acceptance.",
+    "Neither RAY document claims nor two authenticated execution cases prove full revenue funding/burn/distribution.",
+    "No real ChatGPT/device delivery receipt; existing reserved canary never replayed.",
+    "Workflow dispatch repeats are real execution/restart proof, not independent scheduler reliability proof."
+  ],
+  "phase_ci": {
+    "0175736a5d00182415ad2689c3f566a91c0b8138": [
+      {
+        "conclusion": "success",
+        "databaseId": 51392862452,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392862452",
+        "workflowName": "Holders V2 live read-only validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392862744,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392862744",
+        "workflowName": "Tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392862205,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392862205",
+        "workflowName": "Holders V2 preview tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392862206,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392862206",
+        "workflowName": "Holders V2 historical validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392862255,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392862255",
+        "workflowName": "Holders V2 market adapter validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392845395,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392845395",
+        "workflowName": "Holders V2 preview tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392845221,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392845221",
+        "workflowName": "Holders V2 direct capture preview"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51392845111,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51392845111",
+        "workflowName": "Holders V2 market adapter validation"
+      }
+    ],
+    "b90cf8a40fc5c9b5a0c375fea713faaf1f2d483f": [
+      {
+        "conclusion": "success",
+        "databaseId": 51393623069,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393623069",
+        "workflowName": "Holders V2 market adapter validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393623096,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393623096",
+        "workflowName": "Holders V2 historical validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393623097,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393623097",
+        "workflowName": "Holders V2 preview tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393623128,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393623128",
+        "workflowName": "Holders V2 live read-only validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393623130,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393623130",
+        "workflowName": "Tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393609220,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393609220",
+        "workflowName": "Holders V2 market adapter validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393609154,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393609154",
+        "workflowName": "Holders V2 preview tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393609142,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393609142",
+        "workflowName": "Holders V2 direct capture preview"
+      }
+    ],
+    "3b708272fc64428a49e9023c507d6ed2f02b91ef": [
+      {
+        "conclusion": "success",
+        "databaseId": 51394002272,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002272",
+        "workflowName": "Holders V2 preview tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51394002295,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002295",
+        "workflowName": "Holders V2 historical validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51394002254,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002254",
+        "workflowName": "Tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51394002358,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002358",
+        "workflowName": "Holders V2 live read-only validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51394002229,
+        "event": "pull_request",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002229",
+        "workflowName": "Holders V2 market adapter validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393988906,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988906",
+        "workflowName": "Holders V2 preview tests"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393988827,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988827",
+        "workflowName": "Holders V2 market adapter validation"
+      },
+      {
+        "conclusion": "success",
+        "databaseId": 51393988928,
+        "event": "push",
+        "status": "completed",
+        "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988928",
+        "workflowName": "Holders V2 direct capture preview"
+      }
+    ]
+  },
+  "pinned_GitHub_state_verified_against_artifact": [
+    "efdbdaeea846e4cbf166f6814be2774b5a469974",
+    "79d272364169373316b0af6186935249d0259dad"
+  ],
+  "provider_cooldown_preserved": {
+    "provider": "api.coingecko.com",
+    "http_status": 429,
+    "observed_at": "2026-12-23T17:08:33.494540+00:00",
+    "retry_after": "2026-12-23T17:28:33.494540+00:00",
+    "cache_not_reset": true
+  }
+}
