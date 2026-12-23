@@ -69,3 +69,29 @@ class PriorityTests(unittest.TestCase):
         self.assertFalse(registry)
         self.assertIsNone(result['protocols']['1']['verified_at'])
         self.assertIn('Research request budget exhausted',result['protocols']['1']['issues'])
+
+class ProviderReservationTests(unittest.TestCase):
+    def test_optional_discovery_does_not_spend_market_provider_quota(self):
+        from radar.holders_research import discover
+        calls=[]
+        found={'chain_id':1,'network':'ethereum','address':ADDRESS,'supported':True}
+        def opener(request, **kwargs):
+            calls.append(request.full_url)
+            if 'coingecko' in request.full_url: raise AssertionError('Market provider quota spent by optional discovery')
+            return io.BytesIO(json.dumps([{'chainId':'ethereum','baseToken':{'address':ADDRESS},'pairAddress':'offline','url':'https://untrusted.example'}]).encode())
+        c=Client({'version':1,'entries':{},'failures':{}},NOW,{'api.coingecko.com','api.dexscreener.com'},opener=opener)
+        result=discover(c,found,coingecko=False)
+        self.assertEqual(len(calls),1)
+        self.assertTrue(result['evidence'])
+        self.assertFalse(result['official_binding_verified'])
+        self.assertEqual(c.cache['failures'],{})
+
+    def test_existing_provider_retry_after_is_never_reset_by_reservation(self):
+        from radar.holders_research import discover
+        from datetime import timedelta
+        cache={'version':1,'entries':{},'failures':{'api.coingecko.com':{'scope':'provider','http_status':429,'retry_after':(NOW+timedelta(hours=1)).isoformat()}}}
+        c=Client(cache,NOW,{'api.coingecko.com','api.dexscreener.com'},opener=lambda *a,**k:io.BytesIO(b'[]'))
+        found={'chain_id':1,'network':'ethereum','address':ADDRESS,'supported':True}
+        discover(c,found,coingecko=False)
+        self.assertEqual(cache['failures']['api.coingecko.com']['http_status'],429)
+        with self.assertRaisesRegex(Unavailable,'cooling'): c.read('https://api.coingecko.com/token')

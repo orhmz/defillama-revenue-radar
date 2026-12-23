@@ -117,12 +117,13 @@ def validate_archive(doc):
         raise ValueError('Research archive checksum mismatch')
 
 
-def discover(client, found):
+def discover(client, found, *, coingecko=True):
     """Gather independent exact-contract evidence and official-link candidates.
 
     This is deliberately not a promotion gate. Provider homepages are discovery
-    hints, not permission to trust or crawl a site. Two bounded provider reads
-    make unattended progress through the queue without a paid search API.
+    hints, not permission to trust or crawl a site. The shadow pipeline reserves
+    CoinGecko network quota for market/supply observations; standalone research
+    can explicitly use both providers. Attempts remain bounded by TokenQueue.
     """
     chain, address = found['chain_id'], found['address']
     if chain not in PLATFORMS and not NETWORKS[found['network']]['market']:
@@ -130,7 +131,7 @@ def discover(client, found):
                 'status': 'unsupported_provider_network', 'official_binding_verified': False}
     requests_before = client.used
     evidence, errors = [], []
-    if chain in PLATFORMS:
+    if coingecko and chain in PLATFORMS:
         platform = PLATFORMS[chain]
         url = f'https://api.coingecko.com/api/v3/coins/{platform}/contract/{address}'
         def cg(raw):
@@ -178,7 +179,7 @@ def discover(client, found):
             'official_binding_verified': False}
 
 
-def research(snapshot, previous, rules, client, signal_ids=()):
+def research(snapshot, previous, rules, client, signal_ids=(), *, discovery_coingecko=True):
     validate_archive(previous)
     f, rows = feed(snapshot, client.now)
     stamp = client.now.isoformat()
@@ -319,7 +320,7 @@ def research(snapshot, previous, rules, client, signal_ids=()):
     for ident, found in discovery_work:
         record = protocols[ident]
         record['discovery'], record['token_discovery_key'] = token_queue.lookup(
-            found, lambda value: discover(client, value))
+            found, lambda value: discover(client, value) if discovery_coingecko else discover(client, value, coingecko=False))
     # Removed protocols are retained, never silently deleted or called migrated.
     for ident in old_rows.keys() - rows.keys():
         protocols[ident] = {**old_rows[ident], 'in_current_universe': False}
@@ -336,6 +337,7 @@ def research(snapshot, previous, rules, client, signal_ids=()):
                           'request_count': client.used, 'cache_hits': client.hits,
                           'verification_phase_requests': verification_requests,
                           'discovery_phase_requests': client.used - verification_requests,
+                          'discovery_provider_policy': 'coingecko_and_dexscreener' if discovery_coingecko else 'dexscreener_only; coingecko_reserved_for_market',
                           'discovery_jobs_this_run': token_queue.jobs,
                           'unique_token_discovery_records': len(token_queue.items),
                           'unique_tokens_with_discovery_attempt': sum(x['discovery']['attempts'] > 0 for x in token_queue.items.values()),
@@ -377,7 +379,7 @@ def active_registry(directory, now):
     return registry
 
 
-def run(snapshot, directory, rules, now, *, signal_ids=(), client_factory=Client):
+def run(snapshot, directory, rules, now, *, signal_ids=(), client_factory=Client, discovery_coingecko=True):
     with locked(directory):
         path = directory / FILENAME
         previous = json.loads(path.read_text()) if path.exists() else {
@@ -397,7 +399,7 @@ def run(snapshot, directory, rules, now, *, signal_ids=(), client_factory=Client
         if cache_repair:
             client.repairs.append(cache_repair)
         try:
-            result, registry = research(snapshot, previous, rules, client, signal_ids)
+            result, registry = research(snapshot, previous, rules, client, signal_ids, discovery_coingecko=discovery_coingecko)
         except Unavailable:
             # Preserve breakers even when metadata is unavailable; never replace
             # the previous classified universe or effective registry with empty.

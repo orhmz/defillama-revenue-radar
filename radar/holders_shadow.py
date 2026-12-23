@@ -24,7 +24,10 @@ def execute(directory, incoming, now, rules, *, research_runner=research_run, ma
     steps = {}
     registry = {}
     try:
-        result = research_runner(incoming, directory, rules, now,
+        # Optional token discovery must not consume the supply provider's quota
+        # before market enrichment. Existing breakers still expire naturally;
+        # no cache or retry-after is reset to force a request.
+        result = research_runner(incoming, directory, rules, now, discovery_coingecko=False,
             signal_ids={e['protocol_id'] for e in load(directory/'holders-preview.json')['events'].values()
                         if e['first_period'] == incoming['feeds']['holders_global']['last_completed_utc_day']})
         steps['research'] = 'classified_current_universe'
