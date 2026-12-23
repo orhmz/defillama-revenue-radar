@@ -9,7 +9,11 @@
   "projection_sha256": "80c813a83dfb4488da50ee519ec588124fecb14ca1ba5b37216f25c3b5776417",
   "selection": {
     "heading": "# RAY",
-    "through_end": true
+    "through_end": true,
+    "preamble_sha256": [
+      "fa67031c8a127cee1527ab15174d4cf91164604331cb12a33aec0904ed026ad0",
+      "75a795d3e3506f4be81b46edf4abaae391fb3be86e4332ee1dbb4708bf1f3843"
+    ]
   },
   "identity_body_equal": true,
   "diff": "--- \n+++ \n@@ -9,6 +9,11 @@\n > ## Documentation Index\n > Fetch the complete documentation index at: https://docs.raydium.io/llms.txt\n > Use this file to discover all available pages before exploring further.\n+\n+> ## Agent Instructions\n+> Use https://docs.raydium.io/user-flows/index.md to select the appropriate Raydium workflow.\n+> Use https://docs.raydium.io/skill.md for Raydium capabilities, integration guidance and constraints.\n+> Verify current SDK versions, program addresses, pool configurations and applicable fees before building transactions.\n \n # RAY\n \n",

@@ -1,4 +1,5 @@
 """Pin an entire reviewed Markdown section; ignore only publisher boilerplate."""
+import hashlib
 
 
 def project_markdown(raw, selection):
@@ -25,6 +26,9 @@ def project_markdown(raw, selection):
                 starts.append(i)
         if fence or len(starts) != 1:
             raise ValueError('Official Markdown body missing, ambiguous or unterminated')
+        preamble = '\n'.join(lines[:starts[0]]).strip()
+        if hashlib.sha256(preamble.encode()).hexdigest() not in selection.get('preamble_sha256', []):
+            raise ValueError('Official Markdown preamble changed; review new version')
         return {'heading': heading, 'body': '\n'.join(lines[starts[0] + 1:]).strip()}
     lines = raw.splitlines()
     starts, fenced = [], False

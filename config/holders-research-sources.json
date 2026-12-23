@@ -62,11 +62,15 @@
     },
     "source": "https://docs.raydium.io/ray/index.md",
     "source_sha256": "49410ed26c5dd3fe86a1fb9988b6602704ef85b916698397123ad8a7176c62d2",
-    "context": "Reviewed full RAY body through end, including Solana canonical mint, decimals, supply, warnings, code examples and every trailing link. Publisher preamble is untrusted data; changes within the reviewed body fail closed. Independent exact-address metadata and finalized Solana RPC remain mandatory.",
+    "context": "Reviewed full RAY body through end, including Solana canonical mint, decimals, supply, warnings, code examples and every trailing link. Publisher preamble is untrusted data; changes within the reviewed body fail closed. Independent exact-address metadata and finalized Solana RPC remain mandatory. Only the two explicitly reviewed publisher preambles are allowed; a new preamble or leading warning requires review.",
     "archived_source": "evidence/holders-v2/official/ray-token.raw",
     "markdown_selection": {
       "heading": "# RAY",
-      "through_end": true
+      "through_end": true,
+      "preamble_sha256": [
+        "fa67031c8a127cee1527ab15174d4cf91164604331cb12a33aec0904ed026ad0",
+        "75a795d3e3506f4be81b46edf4abaae391fb3be86e4332ee1dbb4708bf1f3843"
+      ]
     },
     "projection_sha256": "80c813a83dfb4488da50ee519ec588124fecb14ca1ba5b37216f25c3b5776417",
     "expected_decimals": 6
