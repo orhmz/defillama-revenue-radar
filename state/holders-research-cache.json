@@ -1864,6 +1864,47 @@
       "source_sha256": "504c1fc1a7462e23b8528ce49712a306fdf5d0ddb8d99fa3a21912a3b6bfcd71",
       "url": "https://api.dexscreener.com/token-pairs/v1/solana/ttH5rJWVxCFBdjd3x2AnBxtYDJtRCFa9ty4QpmUpump"
     },
+    "2b0413159a432379bacc207c688b058691170cc59742801f37e25d08d5046479": {
+      "data": {
+        "address": "0xdbdb4d16eda451d0503b854cf79d55697f90c8df",
+        "chain_id": 1,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0xdBdb4d16EdA451D0503b854CF79D55697F90c8DF",
+              "name": "Alchemix",
+              "symbol": "ALCX"
+            },
+            "pair_address": "0xC3f279090a47e80990Fe3a9c30d24Cb117EF91a8",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xc3f279090a47e80990fe3a9c30d24cb117ef91a8"
+          },
+          {
+            "base_token": {
+              "address": "0xdBdb4d16EdA451D0503b854CF79D55697F90c8DF",
+              "name": "Alchemix",
+              "symbol": "ALCX"
+            },
+            "pair_address": "0x4149d1038575CE235E03E03B39487a80FD709D31",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x4149d1038575ce235e03e03b39487a80fd709d31"
+          },
+          {
+            "base_token": {
+              "address": "0xdBdb4d16EdA451D0503b854CF79D55697F90c8DF",
+              "name": "Alchemix",
+              "symbol": "ALCX"
+            },
+            "pair_address": "0x17474E83216942d6D7BCE129eF5957C94194C716",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x17474e83216942d6d7bce129ef5957c94194c716"
+          }
+        ]
+      },
+      "data_sha256": "60306604bb7575b4e4fafc6670e0c3fd3e398e5b4328fa3f20d841e688061ac1",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "c94a87a406fc9a39e092182185fd72d5b781707ea47aade71b58a012c8da45c2",
+      "url": "https://api.dexscreener.com/token-pairs/v1/ethereum/0xdbdb4d16eda451d0503b854cf79d55697f90c8df"
+    },
     "2b184ad4a58f982855dabfb812ea67ba730279b5fdcc8df92f137550ec3c3644": {
       "data": {
         "article_projection": null,
@@ -2182,6 +2223,110 @@
       "observed_at": "2026-12-17T11:08:19.702040+00:00",
       "source_sha256": "67dd4385265ae160611c6edfc7efb035972f9c6471f58f396b9ee006863e7b19",
       "url": "https://api.coingecko.com/api/v3/coins/ethereum/contract/0xd7c49cee7e9188cca6ad8ff264c1da2e69d4cf3b"
+    },
+    "3056cd591bdb2049a36e1b380ec3839f7a3fc1907a6721f6b7f913aa6ae4e93f": {
+      "data": {
+        "address": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+        "chain_id": 1,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0xfaA318479b7755b2dBfDD34dC306cb28B420Ad12",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xfaa318479b7755b2dbfdd34dc306cb28b420ad12"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x1281c215BD70BEf88430d2000DA193CAb5e7f87a",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x1281c215bd70bef88430d2000da193cab5e7f87a"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0xb86F8e45E12bFf145FA4e23fA173A1f09dcd1351",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xb86f8e45e12bff145fa4e23fa173a1f09dcd1351"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x1d42064Fc4Beb5F8aAF85F4617AE8b3b5B8Bd801",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x1d42064fc4beb5f8aaf85f4617ae8b3b5b8bd801"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x9a5c1d2f4a7a7962a63259de6fcc1afb1d0aa1abdf5d19c23d22fd78953c5167",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x9a5c1d2f4a7a7962a63259de6fcc1afb1d0aa1abdf5d19c23d22fd78953c5167"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x053f6a47ccba79e7d5d623173ed6dd5a31cf19c28bae0fb8276f4506295f90da",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x053f6a47ccba79e7d5d623173ed6dd5a31cf19c28bae0fb8276f4506295f90da"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x3470447f3CecfFAc709D3e783A307790b0208d60",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x3470447f3cecffac709d3e783a307790b0208d60"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0xd3d2E2692501A5c9Ca623199D38826e513033a17",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x8F0CB37cdFF37E004E0088f563E5fe39E05CCC5B",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x8f0cb37cdff37e004e0088f563e5fe39e05ccc5b"
+          },
+          {
+            "base_token": {
+              "address": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+              "name": "Uniswap",
+              "symbol": "UNI"
+            },
+            "pair_address": "0x360b9726186C0F62cc719450685ce70280774Dc8",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x360b9726186c0f62cc719450685ce70280774dc8"
+          }
+        ]
+      },
+      "data_sha256": "e102ab095dd284f538e9426f520fe4b1ad2a2dbd3e50695633b9252efc2ef6ad",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "b3c9089b4b9127e852144ecdab7dbef74dfbbbbe813eda73c655a6d89b0f1c7b",
+      "url": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x1f9840a85d5af5bf1d1762f925bdaddc4201f984"
     },
     "3269265de743c2d2f2baf78f83ac4a424bb64697bdf229421b12abf1b1463d30": {
       "data": {
@@ -89746,6 +89891,110 @@
       "source_sha256": "efd34967e5151ccb79cdec3f8733bfbfa58579edc3790b2bf16a63f2f528e7d5",
       "url": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x090185f2135308bad17527004364ebcc2d37e5f6"
     },
+    "88930761770d6324915821ce69bce5256b52f97fc35b8508164ad44753faef5f": {
+      "data": {
+        "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+        "chain_id": "solana:mainnet",
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+            "source_url_unverified": "https://dexscreener.com/solana/3ndjn1njvukgrjbc1hhvper6kwtzkhdydrpycjyx3cxk"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "2nJjE2ba3iGtefN4UNM1KN5FdYCwssU4Bzhc8URceqh6",
+            "source_url_unverified": "https://dexscreener.com/solana/2njje2ba3igtefn4unm1kn5fdycwssu4bzhc8urceqh6"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "5E2cHo3DQnRjB3zWHKUs86RPqCeLboMgKV9WjxFwUjhV",
+            "source_url_unverified": "https://dexscreener.com/solana/5e2cho3dqnrjb3zwhkus86rpqcelbomgkv9wjxfwujhv"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "5LziHU8Z1iKadAmPFWQi2Rn2MvTvXYKVFt1ZDevbvKFx",
+            "source_url_unverified": "https://dexscreener.com/solana/5lzihu8z1ikadampfwqi2rn2mvtvxykvft1zdevbvkfx"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "6tpEjdVoV7spGbE4RdXNxmRXbw4wb5ouLupDWpLYZyNH",
+            "source_url_unverified": "https://dexscreener.com/solana/6tpejdvov7spgbe4rdxnxmrxbw4wb5oulupdwplyzynh"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "EwjCEwdri8DyiMD3QbsKRawko5SGXwfKUDTpDVwfP7NX",
+            "source_url_unverified": "https://dexscreener.com/solana/ewjcewdri8dyimd3qbskrawko5sgxwfkudtpdvwfp7nx"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "4UopaeYzxPyHtSYcvb1Cj9U3Z8uUf3yngsrTExqi2JAh",
+            "source_url_unverified": "https://dexscreener.com/solana/4uopaeyzxpyhtsycvb1cj9u3z8uuf3yngsrtexqi2jah"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "JDELdNKDVFQqAodu79QcgnYbZJA8H3HXKxLQ7MzxByZb",
+            "source_url_unverified": "https://dexscreener.com/solana/jdeldnkdvfqqaodu79qcgnybzja8h3hxkxlq7mzxbyzb"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "C6CPvrwyhsN5MR5931r4cuoNhnsfV3mVqQT9as1vNcRX",
+            "source_url_unverified": "https://dexscreener.com/solana/c6cpvrwyhsn5mr5931r4cuonhnsfv3mvqqt9as1vncrx"
+          },
+          {
+            "base_token": {
+              "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+              "name": "Kamino",
+              "symbol": "KMNO"
+            },
+            "pair_address": "3JAM9qgRCcAmECiXGekojjBgkZfTQFi9eRUtUf5GyH5f",
+            "source_url_unverified": "https://dexscreener.com/solana/3jam9qgrccamecixgekojjbgkzftqfi9erutuf5gyh5f"
+          }
+        ]
+      },
+      "data_sha256": "544d8596eecedc92988b3792d23ca609f32f6404de8fa3ac5b70baeef97eba4f",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "b0b73f7489a30151faa54d63311c04f9c54bd8d758bb2e8d8d927406a6352bba",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS"
+    },
     "899145d295168850d35f8585584fa64d8fb7650d4b3aca69a58739703f557174": {
       "data": {
         "json_projection": null,
@@ -95267,15 +95516,15 @@
         "runs": [
           {
             "conclusion": null,
-            "created_at": "2026-12-23T17:25:34Z",
-            "event": "pull_request",
+            "created_at": "2026-12-23T17:27:09Z",
+            "event": "workflow_dispatch",
             "head_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002358",
-            "id": 51394002358,
-            "name": "Holders V2 live read-only validation",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394328677",
+            "id": 51394328677,
+            "name": "Holders V2 direct capture preview",
             "run_attempt": 1,
             "status": "in_progress",
-            "updated_at": "2026-12-23T17:25:43Z"
+            "updated_at": "2026-12-23T17:27:19Z"
           },
           {
             "conclusion": "success",
@@ -95302,18 +95551,6 @@
             "updated_at": "2026-12-23T17:25:48Z"
           },
           {
-            "conclusion": null,
-            "created_at": "2026-12-23T17:25:34Z",
-            "event": "pull_request",
-            "head_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002229",
-            "id": 51394002229,
-            "name": "Holders V2 market adapter validation",
-            "run_attempt": 1,
-            "status": "in_progress",
-            "updated_at": "2026-12-23T17:25:49Z"
-          },
-          {
             "conclusion": "success",
             "created_at": "2026-12-23T17:25:34Z",
             "event": "pull_request",
@@ -95326,16 +95563,28 @@
             "updated_at": "2026-12-23T17:25:52Z"
           },
           {
-            "conclusion": null,
-            "created_at": "2026-12-23T17:25:30Z",
-            "event": "push",
+            "conclusion": "success",
+            "created_at": "2026-12-23T17:25:34Z",
+            "event": "pull_request",
             "head_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988928",
-            "id": 51393988928,
-            "name": "Holders V2 direct capture preview",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002358",
+            "id": 51394002358,
+            "name": "Holders V2 live read-only validation",
             "run_attempt": 1,
-            "status": "in_progress",
-            "updated_at": "2026-12-23T17:25:39Z"
+            "status": "completed",
+            "updated_at": "2026-12-23T17:25:58Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-23T17:25:34Z",
+            "event": "pull_request",
+            "head_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51394002229",
+            "id": 51394002229,
+            "name": "Holders V2 market adapter validation",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-23T17:25:58Z"
           },
           {
             "conclusion": "success",
@@ -95360,6 +95609,18 @@
             "run_attempt": 1,
             "status": "completed",
             "updated_at": "2026-12-23T17:25:49Z"
+          },
+          {
+            "conclusion": "success",
+            "created_at": "2026-12-23T17:25:30Z",
+            "event": "push",
+            "head_sha": "3b708272fc64428a49e9023c507d6ed2f02b91ef",
+            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/51393988928",
+            "id": 51393988928,
+            "name": "Holders V2 direct capture preview",
+            "run_attempt": 1,
+            "status": "completed",
+            "updated_at": "2026-12-23T17:26:08Z"
           },
           {
             "conclusion": "success",
@@ -96452,26 +96713,14 @@
             "run_attempt": 1,
             "status": "completed",
             "updated_at": "2026-12-15T23:09:06Z"
-          },
-          {
-            "conclusion": "success",
-            "created_at": "2026-12-15T17:08:06Z",
-            "event": "workflow_dispatch",
-            "head_sha": "655a5661000d4686e12d958f0a3515f8890f4866",
-            "html_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/49598385624",
-            "id": 49598385624,
-            "name": "Holders V2 direct capture preview",
-            "run_attempt": 1,
-            "status": "completed",
-            "updated_at": "2026-12-15T17:08:34Z"
           }
         ],
-        "total_count": 539
+        "total_count": 540
       },
-      "data_sha256": "b1592144bb37307fb91d319f6777ad14c190be92baeeafe0ebb2547f5513ea6b",
-      "expires_at": "2026-12-23T17:26:57.559002+00:00",
-      "observed_at": "2026-12-23T17:25:57.559002+00:00",
-      "source_sha256": "fc4cf2b9560a02115f71b6036db81966955acff1ec301fa4646c3ff9de22a3dc",
+      "data_sha256": "257afb09c11a22dc9f31a01fb10f2e89a58287410450b2b0ffe5055f3e353262",
+      "expires_at": "2026-12-23T17:28:33.734809+00:00",
+      "observed_at": "2026-12-23T17:27:33.734809+00:00",
+      "source_sha256": "0d889a8302a59683be6580527eb29a206ea2466fa2cc97062b53d36bcc7cb622",
       "url": "https://api.github.com/repos/orhmz/defillama-revenue-radar/actions/runs?branch=holders-v2-preview&per_page=100"
     },
     "907bb47e1856445a874e165815588ccd73b412c4f20c440fdede16ca1e4a96a1": {
@@ -103044,6 +103293,110 @@
       "source_sha256": "842fb2da315a1fe68d2267b382f39e8d52d8db0a0aa848c658aa6a1ce34b2139",
       "url": "https://api.dexscreener.com/token-pairs/v1/bsc/0xf4c8e32eadec4bfe97e0f595add0f4450a863a11"
     },
+    "b3909e9487e0c064f7e0d8a0d4af41d65e8c9010614b984e38ac6527dcb55507": {
+      "data": {
+        "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+        "chain_id": "solana:mainnet",
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+            "source_url_unverified": "https://dexscreener.com/solana/c1mglojnlwbkadvu9bhdtgzz1ozx4dz5zgdgcgvvw8wz"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+            "source_url_unverified": "https://dexscreener.com/solana/ezvkebowexygtq8lmyenhyxdf5wpyrtexrnh9uwb1qyw"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+            "source_url_unverified": "https://dexscreener.com/solana/4ui9qddnuuaagqcpcdsp191qrixlzqilxj1gnqvz3szp"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+            "source_url_unverified": "https://dexscreener.com/solana/hfgjzdmexhfvd28vkb1nbqwwexp3udcvtlpjsghmrhhl"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+            "source_url_unverified": "https://dexscreener.com/solana/hdsfgjjy46twfkjqhquyt2bnrs4xco1haexts5csnpru"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+            "source_url_unverified": "https://dexscreener.com/solana/augbdznob9s8mivhm4qruqz3vszgoqtmznszv45judbl"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+            "source_url_unverified": "https://dexscreener.com/solana/eio6haiegtamkgfvbefbnxke6o5kfed74tqhm2z9sfjf"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "Hb4ksMUbnsw5ssXdC1ANf3A49djUnxSLd48HxHwjHVNF",
+            "source_url_unverified": "https://dexscreener.com/solana/hb4ksmubnsw5ssxdc1anf3a49djunxsld48hxhwjhvnf"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "hPkPt9Mvu3f6Bpky38ekfqRb37DSFnHtdjnFpfF86wY",
+            "source_url_unverified": "https://dexscreener.com/solana/hpkpt9mvu3f6bpky38ekfqrb37dsfnhtdjnfpff86wy"
+          },
+          {
+            "base_token": {
+              "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+              "name": "Jupiter",
+              "symbol": "JUP"
+            },
+            "pair_address": "FYmLrqgfrZ6u1Qvfo48wnhGp4HxXeQP7SQB5USQyQCPQ",
+            "source_url_unverified": "https://dexscreener.com/solana/fymlrqgfrz6u1qvfo48wnhgp4hxxeqp7sqb5usqyqcpq"
+          }
+        ]
+      },
+      "data_sha256": "c539e3dfd58be1570fdf8d4f9aba5f8a33e28f5e7449902761a9f0b68dbe7251",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "3f32173d9d5aff474cc50e588cb728800a94f5f64b8ed45ec728dd0d14c281e2",
+      "url": "https://api.dexscreener.com/token-pairs/v1/solana/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+    },
     "b5072937b2a90e4eb41a211dbefb5991af150034620a1aec6898bc1d2a625bb4": {
       "data": {
         "article_projection": null,
@@ -104586,6 +104939,110 @@
       "observed_at": "2026-12-23T17:08:33.494540+00:00",
       "source_sha256": "91a950147615d1e67791f1b5fbebdd8e2e76cfcf83d781717b534cfe4eab0d71",
       "url": "https://arbitrum-one-rpc.publicnode.com"
+    },
+    "d98216a70adf5a46afcdfe7070447d9ba419e68dd13851855c8fff960c18d198": {
+      "data": {
+        "address": "0xc748673057861a797275cd8a068abb95a902e8de",
+        "chain_id": 56,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0xBF7cd39D07aDAa953E1E0bE47F97315955c9381B",
+            "source_url_unverified": "https://dexscreener.com/bsc/0xbf7cd39d07adaa953e1e0be47f97315955c9381b"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0xc736cA3d9b1E90Af4230BD8F9626528B3D4e0Ee0",
+            "source_url_unverified": "https://dexscreener.com/bsc/0xc736ca3d9b1e90af4230bd8f9626528b3d4e0ee0"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0x61db764C20a2EBfB7e8a7a5AFb0b2Dd85A4CEF5f",
+            "source_url_unverified": "https://dexscreener.com/bsc/0x61db764c20a2ebfb7e8a7a5afb0b2dd85a4cef5f"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0x0536c8b0c3685b6e3C62A7b5c4E8b83f938f12D1",
+            "source_url_unverified": "https://dexscreener.com/bsc/0x0536c8b0c3685b6e3c62a7b5c4e8b83f938f12d1"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0x4a161985cd81509aEAB2f35f7Ffb10f8C6Bac29d",
+            "source_url_unverified": "https://dexscreener.com/bsc/0x4a161985cd81509aeab2f35f7ffb10f8c6bac29d"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0xbed24d194AfE26169a1F4a419E381dd4e99f9C1f",
+            "source_url_unverified": "https://dexscreener.com/bsc/0xbed24d194afe26169a1f4a419e381dd4e99f9c1f"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0xED3F52c46280ad96485323Fb6a51242cb4CA45F5",
+            "source_url_unverified": "https://dexscreener.com/bsc/0xed3f52c46280ad96485323fb6a51242cb4ca45f5"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0xCF25533B5f358B9922AA6e161A2A8fd15C6620E5",
+            "source_url_unverified": "https://dexscreener.com/bsc/0xcf25533b5f358b9922aa6e161a2a8fd15c6620e5"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0x2310412042620007D39d597bb74cEB37a14d5105",
+            "source_url_unverified": "https://dexscreener.com/bsc/0x2310412042620007d39d597bb74ceb37a14d5105"
+          },
+          {
+            "base_token": {
+              "address": "0xc748673057861a797275CD8A068AbB95A902e8de",
+              "name": "Baby Doge Coin",
+              "symbol": "BabyDoge"
+            },
+            "pair_address": "0xbF958DB5Ba81a9dF6F70aAfEEedE20D55e2155A6",
+            "source_url_unverified": "https://dexscreener.com/bsc/0xbf958db5ba81a9df6f70aafeeede20d55e2155a6"
+          }
+        ]
+      },
+      "data_sha256": "74a7989401597df5ff1f7b00d2b886bbb87942700215a4d06c2da4c25812fba2",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "ed34c008fbe56413208893260bf5b5685eddf00a51d65306a2f8e51a02b4bed6",
+      "url": "https://api.dexscreener.com/token-pairs/v1/bsc/0xc748673057861a797275cd8a068abb95a902e8de"
     },
     "dd615ea61854aa8f9aee9e3c25fed833c666424086beebe4f93d5c717beee159": {
       "data": {
@@ -110388,6 +110845,65 @@
       "source_sha256": "9c494f5ce246deb4f54f6928aa71f12425fce38369c77292fb63dcba5f58299e",
       "url": "https://raw.githubusercontent.com/pancakeswap/token-list/main/lists/pancakeswap-default.json"
     },
+    "fb39125570eaf3d1dbda97686ba997bcf05a164ad3f3233faf82d2e786963517": {
+      "data": {
+        "address": "0x1db2466d9f5e10d7090e7152b68d62703a2245f0",
+        "chain_id": 10,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x1DB2466d9F5e10D7090E7152B68d62703a2245F0",
+              "name": "Sonne",
+              "symbol": "SONNE"
+            },
+            "pair_address": "0xc899C4D73ED8dF2eAd1543AB915888B0Bf7d57a2",
+            "source_url_unverified": "https://dexscreener.com/optimism/0xc899c4d73ed8df2ead1543ab915888b0bf7d57a2"
+          },
+          {
+            "base_token": {
+              "address": "0x1DB2466d9F5e10D7090E7152B68d62703a2245F0",
+              "name": "Sonne",
+              "symbol": "SONNE"
+            },
+            "pair_address": "0xC4270d957C218d263e7FAE5a3bEEDC1E98B6012D",
+            "source_url_unverified": "https://dexscreener.com/optimism/0xc4270d957c218d263e7fae5a3beedc1e98b6012d"
+          },
+          {
+            "base_token": {
+              "address": "0x1DB2466d9F5e10D7090E7152B68d62703a2245F0",
+              "name": "Sonne",
+              "symbol": "SONNE"
+            },
+            "pair_address": "0xBbFBF2Fbe80A28bf6919716BDaFBf56eAF7Bf886",
+            "source_url_unverified": "https://dexscreener.com/optimism/0xbbfbf2fbe80a28bf6919716bdafbf56eaf7bf886"
+          },
+          {
+            "base_token": {
+              "address": "0x1DB2466d9F5e10D7090E7152B68d62703a2245F0",
+              "name": "Sonne",
+              "symbol": "SONNE"
+            },
+            "pair_address": "0x94e55FC6be3e6Bb3F01fB5e99af442029df99389",
+            "source_url_unverified": "https://dexscreener.com/optimism/0x94e55fc6be3e6bb3f01fb5e99af442029df99389"
+          },
+          {
+            "base_token": {
+              "address": "0x1DB2466d9F5e10D7090E7152B68d62703a2245F0",
+              "name": "Sonne",
+              "symbol": "SONNE"
+            },
+            "pair_address": "0xf8Bfd2C99409cfa2AbfB94448ab967288010399e",
+            "source_url_unverified": "https://dexscreener.com/optimism/0xf8bfd2c99409cfa2abfb94448ab967288010399e"
+          }
+        ]
+      },
+      "data_sha256": "9ed88e92f8c39625e5ae6126c265938c47fdba2c649682c1b2d2eeb6ddd65ad4",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "27efda4be382c21301959b62f931db07ff629cd0bd0938382d164dddf7b373de",
+      "url": "https://api.dexscreener.com/token-pairs/v1/optimism/0x1db2466d9f5e10d7090e7152b68d62703a2245f0"
+    },
     "fba88a92e36e5bc524a19b3656c213f8e43043f022e85d5f24cc3eed48f333b9": {
       "data": {
         "address": "0x555fff48549c1a25a723bd8e7ed10870d82e8379",
@@ -110410,6 +110926,110 @@
       "observed_at": "2026-12-15T15:51:10.894361+00:00",
       "source_sha256": "8f75ca2d576bd8e6b1474976b2e60aaec8d871538dd5710f2d035c03cf8cba00",
       "url": "https://api.dexscreener.com/token-pairs/v1/base/0x555fff48549c1a25a723bd8e7ed10870d82e8379"
+    },
+    "fcfd1f1c552e44a364029331a71d0a1aed75e6085d8c872357e1370b0ba839b8": {
+      "data": {
+        "address": "0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0",
+        "chain_id": 1,
+        "limitation": "Pair existence is not official protocol ownership evidence",
+        "matching_pairs": [
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0x03B59Bd1c8B9F6C265bA0c3421923B93f15036Fa",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x03b59bd1c8b9f6c265ba0c3421923b93f15036fa"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xE1573B9D29e2183B1AF0e743Dc2754979A40D237",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xe1573b9d29e2183b1af0e743dc2754979a40d237"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xbac8997722a9fc095e0a206392a22f8aeaeadfaf6a75011b7dfd03902c44e69f",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xbac8997722a9fc095e0a206392a22f8aeaeadfaf6a75011b7dfd03902c44e69f"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0x49FD21C5C8813B1bAE4e5507C556391D6Dd9e9f1",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x49fd21c5c8813b1bae4e5507c556391d6dd9e9f1"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xCD8286b48936cDAC20518247dBD310ab681A9fBf",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xcd8286b48936cdac20518247dbd310ab681a9fbf"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xecBa967D84fCF0405F6b32Bc45F4d36BfDBB2E81",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xecba967d84fcf0405f6b32bc45f4d36bfdbb2e81"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0x941Eb6F616114e4Ecaa85377945EA306002612FE",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0x941eb6f616114e4ecaa85377945ea306002612fe"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xfb8b95Fb2296a0Ad4b6b1419fdAA5AA5F13e4009",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xfb8b95fb2296a0ad4b6b1419fdaa5aa5f13e4009"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xb64508B9f7b81407549e13DB970DD5BB5C19107F",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xb64508b9f7b81407549e13db970dd5bb5c19107f"
+          },
+          {
+            "base_token": {
+              "address": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+              "name": "Frax Share",
+              "symbol": "FXS"
+            },
+            "pair_address": "0xc218001e3D102e3d1De9bf2c0F7D9626d76C6f30",
+            "source_url_unverified": "https://dexscreener.com/ethereum/0xc218001e3d102e3d1de9bf2c0f7d9626d76c6f30"
+          }
+        ]
+      },
+      "data_sha256": "dd384e458ff95ca88f61d9954b07fa76eacfa26066955dc4731e01fd3e5d71e1",
+      "expires_at": "2026-12-24T17:27:26.310207+00:00",
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "source_sha256": "8aa303ab1cad31e8b60e727e6ae2594261d79dd048af72c3e0c61ec8505d417a",
+      "url": "https://api.dexscreener.com/token-pairs/v1/ethereum/0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0"
     },
     "ff40b41226537bfe64fc25ab9bec98a87f9c5af5b833a2d836f33e02cff96c7f": {
       "data": {
@@ -110659,6 +111279,14 @@
       "http_status": 404,
       "observed_at": "2026-12-23T17:08:33.494540+00:00",
       "retry_after": "2026-12-23T17:28:33.494540+00:00",
+      "scope": "resource"
+    },
+    "request:6472e73ea4e731dd8ee1fd82137f698159cf2e7587c7a81735c9ffbf97a305c4": {
+      "attempts": 1,
+      "error": "ValueError",
+      "http_status": null,
+      "observed_at": "2026-12-23T17:27:26.310207+00:00",
+      "retry_after": "2026-12-23T17:47:26.310207+00:00",
       "scope": "resource"
     },
     "request:6514c2fe0901ebf243c3cfee9bd191e97d3c51403308f2a2f6511092f92e16a6": {
