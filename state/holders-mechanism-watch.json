@@ -3,7 +3,7 @@
   "documents": {
     "2cf57295b09d4c40a5ea3b9272c765785fe4ce5bf2600f04d3456ec32fca0917": {
       "burn_verified": false,
-      "checked_at": "2026-12-20T23:08:36.813438+00:00",
+      "checked_at": "2026-12-23T17:08:51.009330+00:00",
       "distribution_verified": false,
       "execution_verified": false,
       "funding_verified": false,
@@ -15,11 +15,50 @@
         "6074",
         "9583"
       ],
-      "sha256": "a067a5af930806522802c1608147c6bbbef51eb0d3e6a8b75eb5c36714212f2b",
+      "sha256": "9550b63413b2aa4ca03d6f897091a391446302070ff43be9a39a28bbae5ed0dc",
       "source": "https://docs.raydium.io/ray/protocol-fees.md",
       "status": "changed_document_needs_review"
     },
     "b0249f95dc58f2c7afdc7e85a68cfae3ff4c019b063356dcaefdc947324ef928": {
+      "burn_verified": false,
+      "checked_at": "2026-12-23T17:08:51.009330+00:00",
+      "distribution_verified": false,
+      "execution_verified": false,
+      "funding_verified": false,
+      "kind": "buyback",
+      "notification_eligible": false,
+      "official_claim": null,
+      "protocol_ids": [
+        "214",
+        "6074",
+        "9583"
+      ],
+      "sha256": "55c632623c8980228a45f0833c3bf87d947507942b8e475ca2f87c1bfbfdb486",
+      "source": "https://docs.raydium.io/ray/ray-buybacks.md",
+      "status": "changed_document_needs_review"
+    },
+    "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606": {
+      "burn_verified": false,
+      "checked_at": "2026-12-23T17:08:51.009330+00:00",
+      "distribution_verified": false,
+      "execution_verified": false,
+      "funding_verified": false,
+      "kind": "buyback_and_burn",
+      "notification_eligible": false,
+      "official_claim": null,
+      "protocol_ids": [
+        "4449",
+        "5936",
+        "7768",
+        "8404"
+      ],
+      "sha256": "1bd3ab150eba10f532e8db684953fd7f6ed312115f15c6b89a8dfc2d22c2ec42",
+      "source": "https://pump.fun/pump-token",
+      "status": "changed_document_needs_review"
+    }
+  },
+  "history": {
+    "19e8fee97e335d2901a9c7b097afb00fa73523607ac9efbdc0416ddde270564b": {
       "burn_verified": false,
       "checked_at": "2026-12-20T23:08:36.813438+00:00",
       "distribution_verified": false,
@@ -37,27 +76,6 @@
       "source": "https://docs.raydium.io/ray/ray-buybacks.md",
       "status": "changed_document_needs_review"
     },
-    "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606": {
-      "burn_verified": false,
-      "checked_at": "2026-12-20T23:08:36.813438+00:00",
-      "distribution_verified": false,
-      "execution_verified": false,
-      "funding_verified": false,
-      "kind": "buyback_and_burn",
-      "notification_eligible": false,
-      "official_claim": null,
-      "protocol_ids": [
-        "4449",
-        "5936",
-        "7768",
-        "8404"
-      ],
-      "sha256": "5023a8c9c254963bd525330d16a4e00c6321318b0efbc6a9d95bdc4ff41e10ea",
-      "source": "https://pump.fun/pump-token",
-      "status": "changed_document_needs_review"
-    }
-  },
-  "history": {
     "40e8418478cb27e40e90bedbdb0293f82e8f4e7210debd49ab83cd5ee95a8592": {
       "burn_verified": false,
       "checked_at": "2026-12-19T20:47:31.840168+00:00",
@@ -133,6 +151,24 @@
       "source": "https://pump.fun/pump-token",
       "status": "changed_document_needs_review"
     },
+    "8e3f1b6c961f8b3508dbcec8bd1762a89940a24998565b43c4540392deec7079": {
+      "burn_verified": false,
+      "checked_at": "2026-12-20T23:08:36.813438+00:00",
+      "distribution_verified": false,
+      "execution_verified": false,
+      "funding_verified": false,
+      "kind": "fee_distribution",
+      "notification_eligible": false,
+      "official_claim": null,
+      "protocol_ids": [
+        "214",
+        "6074",
+        "9583"
+      ],
+      "sha256": "a067a5af930806522802c1608147c6bbbef51eb0d3e6a8b75eb5c36714212f2b",
+      "source": "https://docs.raydium.io/ray/protocol-fees.md",
+      "status": "changed_document_needs_review"
+    },
     "c35c4cbad28fd21ecb43ef9a17650930a57481d4dc3d57bf790207e34bae9a76": {
       "burn_verified": false,
       "checked_at": "2026-12-18T11:08:48.347720+00:00",
@@ -149,6 +185,25 @@
         "8404"
       ],
       "sha256": "6ac4852218bfd7b432d36c6a2c56c17012d0ace5722228c0f18c7822cc5ee050",
+      "source": "https://pump.fun/pump-token",
+      "status": "changed_document_needs_review"
+    },
+    "c97ca10c0b6ba78e1036c8327c11a56a7637bcf909150c919c1f48d084621bee": {
+      "burn_verified": false,
+      "checked_at": "2026-12-20T23:08:36.813438+00:00",
+      "distribution_verified": false,
+      "execution_verified": false,
+      "funding_verified": false,
+      "kind": "buyback_and_burn",
+      "notification_eligible": false,
+      "official_claim": null,
+      "protocol_ids": [
+        "4449",
+        "5936",
+        "7768",
+        "8404"
+      ],
+      "sha256": "5023a8c9c254963bd525330d16a4e00c6321318b0efbc6a9d95bdc4ff41e10ea",
       "source": "https://pump.fun/pump-token",
       "status": "changed_document_needs_review"
     },
@@ -172,7 +227,7 @@
       "status": "changed_document_needs_review"
     }
   },
-  "observed_at": "2026-12-20T23:08:36.813438+00:00",
+  "observed_at": "2026-12-23T17:08:51.009330+00:00",
   "queue": {
     "03d9e80b2fe9f46809addc6826791f8f442ca68fef4e38f23498f9feba4f7848": {
       "created_at": "2026-12-14T17:20:19.230332+00:00",
@@ -202,6 +257,20 @@
       "source_sha256": "412b49d5cd769abb1fb33f02b60304b76d12cd7baf09406dd7a9db3abffda840",
       "status": "needs_official_claim_review"
     },
+    "6a5c90169b08b6d1b90bef825484b7d85a2072e25eccb3976f23ae27bfb9a3db": {
+      "created_at": "2026-12-23T17:08:51.009330+00:00",
+      "document": "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606",
+      "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+      "source_sha256": "1bd3ab150eba10f532e8db684953fd7f6ed312115f15c6b89a8dfc2d22c2ec42",
+      "status": "needs_official_claim_review"
+    },
+    "7753298ac1c22354b4bab51f03ae8584e5e82c9250a20e3473fc77588789ff4c": {
+      "created_at": "2026-12-23T17:08:51.009330+00:00",
+      "document": "b0249f95dc58f2c7afdc7e85a68cfae3ff4c019b063356dcaefdc947324ef928",
+      "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+      "source_sha256": "55c632623c8980228a45f0833c3bf87d947507942b8e475ca2f87c1bfbfdb486",
+      "status": "needs_official_claim_review"
+    },
     "7769514250aa89e7e2da8f1211ea1c9a7ac2de94572ad95a65cf784e1af0874c": {
       "created_at": "2026-12-19T20:47:31.840168+00:00",
       "document": "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606",
@@ -214,6 +283,13 @@
       "document": "e9b0ffd739e5accbee7b4e1f73feb2f8cf012da2bac0cccfd1835e2b6daba606",
       "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
       "source_sha256": "6ac4852218bfd7b432d36c6a2c56c17012d0ace5722228c0f18c7822cc5ee050",
+      "status": "needs_official_claim_review"
+    },
+    "cdf31fd3c7c4fd0c601759aa2d6ab4489b15fb30e7223b1900508d674416d0ba": {
+      "created_at": "2026-12-23T17:08:51.009330+00:00",
+      "document": "2cf57295b09d4c40a5ea3b9272c765785fe4ce5bf2600f04d3456ec32fca0917",
+      "reason": "A token transfer or swap alone is not revenue-funded buyback proof",
+      "source_sha256": "9550b63413b2aa4ca03d6f897091a391446302070ff43be9a39a28bbae5ed0dc",
       "status": "needs_official_claim_review"
     },
     "e58418d039d72fa1e4411f6898fef17a5ba734490cab054bb3d02681f55f6ec0": {
