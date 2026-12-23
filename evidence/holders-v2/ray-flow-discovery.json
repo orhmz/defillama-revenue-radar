@@ -1,0 +1,353 @@
+{
+  "ray-ata-signatures": {
+    "source": "https://api.mainnet-beta.solana.com",
+    "method": "getSignaturesForAddress",
+    "params": [
+      "BEVT2yGq2rvvPCnMipktFWxJaouidExC7scW9GHhMuzi",
+      {
+        "limit": 30,
+        "commitment": "finalized"
+      }
+    ],
+    "retrieved_at": "2026-12-08T16:32:59.330604+00:00",
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "blockTime": 1795377841,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3i5EVsoQMgsPCfo1bStJNmSTtwFfk19T8CYNV7qUMXvmh8yckDtzwsWVBAqptbzhqqfvAZWkf8G4MijX58fW6ejs",
+          "slot": 472668012,
+          "transactionIndex": 280
+        },
+        {
+          "blockTime": 1795374214,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "26hxxyEW6W1dTKvSGRh2r6xqehLdSDNWbmLUhf7Pjni1DxEBWB3zNVnXkiKPyxwDTZVcEtx13fuXxeUzEo7xWx7z",
+          "slot": 472651188,
+          "transactionIndex": 92
+        },
+        {
+          "blockTime": 1795370592,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5uSUgRns6uzsqaVz5H4AG9553vnaVxqxwfU91XGxzDamSt5y1bQipLQyP5jFXZJkh4irBqbWL8TuASNvYrxien6K",
+          "slot": 472634363,
+          "transactionIndex": 200
+        },
+        {
+          "blockTime": 1795366968,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3SVam9fU5NjtLGyEF6mq61HdQZwth7WDCDovCtQLabz88UqaxQytqmLfxun2xrzqs1waUQRL8Bcp2m3Xc1uUpQ8j",
+          "slot": 472617465,
+          "transactionIndex": 223
+        },
+        {
+          "blockTime": 1795363341,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5EmF2DQhJVUGxt2FoyujWMVgViEBjfNC2UzCRAbo2yJPnrk4R2TyNZCJDbMen7HvyK18vLWkFGp621jmgPQoGcsq",
+          "slot": 472600566,
+          "transactionIndex": 281
+        },
+        {
+          "blockTime": 1795359706,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "21aXrXCKNboumGXuwKBwF4p773vRZKTvHAutHyQxxoNeqw9i2jF9VKrYc9isVnoFYJD2UiqYZN3tEXyPcxMQGDHi",
+          "slot": 472583632,
+          "transactionIndex": 172
+        },
+        {
+          "blockTime": 1795356102,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3hVdwgiocZmbivyq16Cnvc4ssEdd2zdoxY4e5MbwWmmEgLKJhxWNtdch3bhVfJWYshTxpqjxCxNPuA9Ttmum3b6N",
+          "slot": 472566858,
+          "transactionIndex": 246
+        },
+        {
+          "blockTime": 1795352482,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "q4TiPEgiNN1gRhsTTQJnqQzjUADdDW6cw4fvow5btPPn1un5sNbA9sXfzCkSqC2JYgniGjLDo3xXRDjP51eGXd3",
+          "slot": 472550060,
+          "transactionIndex": 105
+        },
+        {
+          "blockTime": 1795348855,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "4uAwAAheZScZbGr7MQdymm4YoPCGuvSkA38jrxpNTi5reQnNHu7uDSzgUoGsuc9rJgbaBFLsdpmTRp7mjA3UPuTx",
+          "slot": 472533178,
+          "transactionIndex": 152
+        },
+        {
+          "blockTime": 1795345207,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5Dc54TvHWKnSTVa4uAsJRFcGktFq9MzNJaZ6fdw4rSBqhLv4B2XxamkTYNXx64NHTvmYyjNnv5kQr4reHEF9MYEQ",
+          "slot": 472516235,
+          "transactionIndex": 249
+        },
+        {
+          "blockTime": 1795341615,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5Q5JyAfomxNtBpttasJdHg8vyqEHTP2hkDoNvQoMPfzuyesVUtn5TcpDzi63anpYvxuDeTBoc6FZsdXNDePbhA2m",
+          "slot": 472499533,
+          "transactionIndex": 126
+        },
+        {
+          "blockTime": 1795338004,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "4hjASWLTpTNrJnMPqNxyfEhsJDn4VYNyrB4miBsdPRjtobkAZpmoWdeqjcVDCKbGWS2bThRW83DNFKBc2xzE1w8g",
+          "slot": 472482697,
+          "transactionIndex": 135
+        },
+        {
+          "blockTime": 1795334358,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5xVZopBMzqWGK6x11TwEzTonrwtKcFcT7UGdiGr1rkLMLMwoat2v9hydfVC2rnmpTXQduSkwViV1oYMPbs2FQDpa",
+          "slot": 472465730,
+          "transactionIndex": 156
+        },
+        {
+          "blockTime": 1795330742,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3GnvJnTuS11zPvLXW4ygbpS1idoFGm19HALSTqbGNZBN2gGYfgLbygY6dUgKeU2HwyTy4KdVyasBV9X3JgHissBY",
+          "slot": 472448912,
+          "transactionIndex": 58
+        },
+        {
+          "blockTime": 1795327104,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "521HT319Px7aur3AhsFyMJAuBpb9YjuqKC8fJQfpVbsqZwse6ngvXZZDgxaXMqebY17SSPy5trFDXYt4iceNgoN1",
+          "slot": 472431977,
+          "transactionIndex": 111
+        },
+        {
+          "blockTime": 1795323462,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3JYEYwmswYRTx7qrFRyvxteW6wfUJU9kYxZknGymK6MGaknBrXVyoHsteHNwWhZmxNuJ3TZQBSfNn4KXQQCojqpS",
+          "slot": 472415055,
+          "transactionIndex": 65
+        },
+        {
+          "blockTime": 1795319827,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3osTJLiyVGdUYE8VE9wCVEJQhdECA5ia6Tuq1hcp1R1kFauLPSS7gGqysV6SfasPPT3VjihEs8XBRoUvG8VLWhJN",
+          "slot": 472398157,
+          "transactionIndex": 22
+        },
+        {
+          "blockTime": 1795316215,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "4bE9mLxuRrxExEB99sdphJSMoPkDDEsjf8Hd8zCCaLyvbZTjS2RqLM3j3F84AJTSeWgrZ9wWs5Y7WT2BDcJJ3WFC",
+          "slot": 472381397,
+          "transactionIndex": 17
+        },
+        {
+          "blockTime": 1795276340,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "46GxWbSnRZ71pAxMG59pujJ5d983RdtiUUjYRKePkm6HJdpr4H19zogBvnMRpdR3mbJHzfDB31EJvR7PiDZEDDYe",
+          "slot": 472195970,
+          "transactionIndex": 20
+        },
+        {
+          "blockTime": 1795272711,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3EamCvcYh5jebEsT85NvvgXcQkMTe3KWndxUv5gBcBGvJRNXsYmdQdM6xjJzS5L23NoKDPX1eUH3EVLSvRNajsfk",
+          "slot": 472179117,
+          "transactionIndex": 98
+        },
+        {
+          "blockTime": 1795269075,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3naDY3tjy1ugmdgYU6CQDhnexsAPP2zWVJ4Gk7bY23PaWqsBrwCrzV9GiADptdsRfVBoXGD9PzfEg2xk2Kgt3HDu",
+          "slot": 472162175,
+          "transactionIndex": 119
+        },
+        {
+          "blockTime": 1795265456,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "7FRbDeQtBm7LPLuKves5VWSzZDrbFbdbHfBD5HFnpyx8KyyPMPCspoPEyHKSnMV1AXzNJxDFBVyjtLMDdzPMRGZ",
+          "slot": 472145324,
+          "transactionIndex": 56
+        },
+        {
+          "blockTime": 1795261836,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "56qjcavZAUWa3hmiNZtmPW1wC9NZMMT1A9DsPc5Vxgen3JmSdHSQaZm8DKBS1Tevm9MmdYne22cHWRLVcivbWov3",
+          "slot": 472128464,
+          "transactionIndex": 39
+        },
+        {
+          "blockTime": 1795258203,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "mEJ4EWXCA984Xs27Z4srMu5oMp6ABr8udQaYChefJWd6ijqDcVmPyuXwXKZ6Td86JUPeJcBrUQkgU6Y4bBgEBuX",
+          "slot": 472111546,
+          "transactionIndex": 89
+        },
+        {
+          "blockTime": 1795254582,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3EeYdSNKWgBK2x6XKra3wzrXTh3vMpydEswpLf2NZoDC9wB6VTYmG2JH5kheQzHfrtGU3hdeRiop3A6Mi4jQbmey",
+          "slot": 472094719,
+          "transactionIndex": 162
+        },
+        {
+          "blockTime": 1795250949,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "4p2JL5wYz17iYgTkrkZ2AGPJG9ZhtKoyUNM7Hm6CXdn67ZVxwURyVus58DVztUWgKpCipqQww5pZSqivN8UfPa7Q",
+          "slot": 472077804,
+          "transactionIndex": 254
+        },
+        {
+          "blockTime": 1795247323,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "2MFM56GZzFYnLSbpxV3YMWANEpj3BA9EPSfgi36x7sUJYamZsFjvibpk82eFu9rzjxnZoxvHqvFtR6jknHmT2tqq",
+          "slot": 472060903,
+          "transactionIndex": 96
+        },
+        {
+          "blockTime": 1795240070,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "2WZs3VLnQrWBhQt9gRzNmAL7fdqe3vmBJQ18upRkfpUYjBpm1734L7TR4qhLNCSaqAWDeoUFmFofNTSNqfnFkCnL",
+          "slot": 472027133,
+          "transactionIndex": 224
+        },
+        {
+          "blockTime": 1795236447,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5kbXTzcHdF6y15vfLitQEDGhs4Um4HJXh4NrjtHJHbgYBAdRXqLsGkGtkSGAM6buvnV9xke7NkvXoc2hS4D3ewpa",
+          "slot": 472010325,
+          "transactionIndex": 282
+        },
+        {
+          "blockTime": 1795232838,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "2ydPoJucVXhJ86yt9uPQ3rRQLy3wR5u5mCKUxG4GFaY9peFYkNoB6XferUWd22PKvxktkpsNCoLCjKTHAT4gRZ7c",
+          "slot": 471993598,
+          "transactionIndex": 31
+        }
+      ],
+      "id": 1
+    }
+  },
+  "ray-collection-signatures": {
+    "source": "https://api.mainnet-beta.solana.com",
+    "method": "getSignaturesForAddress",
+    "params": [
+      "PNLCQcVCD26aC7ZWgRyr5ptfaR7bBrWdTFgRWwu2tvF",
+      {
+        "limit": 5,
+        "commitment": "finalized"
+      }
+    ],
+    "retrieved_at": "2026-12-08T16:32:59.331435+00:00",
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "blockTime": 1796747290,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R",
+          "slot": 479059156,
+          "transactionIndex": 152
+        },
+        {
+          "blockTime": 1796747290,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "4mDxK8CXdnnmDHdxc7vm5JpFoyfCFmB1DZi6YsgL3kEZHQkgNCbLSjNkTvcxfLP2qERWA8YnEA4kWCgJGK42Z3kD",
+          "slot": 479059156,
+          "transactionIndex": 150
+        },
+        {
+          "blockTime": 1796747287,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "65zmJoE2fDPkrdfGviEqc3HQ72uYs4Y9xUuPziQcTNw7psnnamNpTeMXwGszn3eXLvZhVwyRjBKiTs6LrDiNLDz4",
+          "slot": 479059145,
+          "transactionIndex": 262
+        },
+        {
+          "blockTime": 1796746977,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "AdDNoa7dNxy4KVoPM6MLzGn34VXXYCpmDJpG4WaeCve2df6XucWgvQ6QgEdPvBqGArQtbg7pmU8CgP5RNrb1CLv",
+          "slot": 479057700,
+          "transactionIndex": 338
+        },
+        {
+          "blockTime": 1796746977,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5ubdyXaKdt86Hv7JpiCfcZ47JVse1et1cuDq1nz3c1Eg4fCxJV8pHbDXqkea1Z3MmPHfvNHZi1JXbvq9Y2C4C2Fo",
+          "slot": 479057700,
+          "transactionIndex": 238
+        }
+      ],
+      "id": 1
+    }
+  }
+}

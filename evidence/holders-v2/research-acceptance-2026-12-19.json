@@ -1,0 +1,1254 @@
+{
+  "observed_at": "2026-12-19T20:52:47.818019+00:00",
+  "release_accepted": false,
+  "implementation_sha": "4493979c08d8a79e358eef109583217cd386b6a3",
+  "state_sha": "d83660e25fd6116cea50aec259ace2f60628893a",
+  "current_ci": [
+    {
+      "conclusion": "success",
+      "databaseId": 50538149533,
+      "event": "pull_request",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538149533",
+      "workflowName": "Tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50538149575,
+      "event": "pull_request",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538149575",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50538149527,
+      "event": "pull_request",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538149527",
+      "workflowName": "Holders V2 historical validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50538149430,
+      "event": "pull_request",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538149430",
+      "workflowName": "Holders V2 live read-only validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50538149557,
+      "event": "pull_request",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538149557",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50538143528,
+      "event": "push",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538143528",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50538143488,
+      "event": "push",
+      "headSha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538143488",
+      "workflowName": "Holders V2 direct capture preview"
+    }
+  ],
+  "previous_implementation_ci": [
+    {
+      "conclusion": "success",
+      "databaseId": 50537954803,
+      "event": "pull_request",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537954803",
+      "workflowName": "Tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537954807,
+      "event": "pull_request",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537954807",
+      "workflowName": "Holders V2 preview tests"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537954877,
+      "event": "pull_request",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537954877",
+      "workflowName": "Holders V2 live read-only validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537954840,
+      "event": "pull_request",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537954840",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537954857,
+      "event": "pull_request",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537954857",
+      "workflowName": "Holders V2 historical validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537951013,
+      "event": "push",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537951013",
+      "workflowName": "Holders V2 direct capture preview"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537951044,
+      "event": "push",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537951044",
+      "workflowName": "Holders V2 market adapter validation"
+    },
+    {
+      "conclusion": "success",
+      "databaseId": 50537951122,
+      "event": "push",
+      "headSha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "status": "completed",
+      "url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537951122",
+      "workflowName": "Holders V2 preview tests"
+    }
+  ],
+  "receipts": [
+    {
+      "run_id": "50537806593",
+      "code_sha": "fb8b6f97e8711e28e7e54f23e96240f32c0c14da",
+      "previous_state_sha": "19766d07b2427386e23e2521eafa7d3574546c1f",
+      "resulting_state_sha": "ff5bf389a32e56df6ff34dce45654ebb60c41907",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537806593",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 88,
+            "changed_bindings": 7,
+            "classified": 1384,
+            "current_protocols": 1384,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 35,
+            "new_protocols": 1,
+            "protocols_with_discovery_attempt": 146,
+            "request_count": 71,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 300,
+              "Pending review": 749,
+              "Unsupported network": 295,
+              "Verified": 35
+            },
+            "unique_token_discovery_records": 557,
+            "unique_tokens_with_discovery_attempt": 91,
+            "unique_verified_tokens": 14
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 284
+          }
+        }
+      },
+      "ci_health_status": "degraded",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "50537951013",
+      "code_sha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "previous_state_sha": "ff5bf389a32e56df6ff34dce45654ebb60c41907",
+      "resulting_state_sha": "86bb9bcf48056ce05862d326fa9c9481bafc7bd8",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50537951013",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 147,
+            "changed_bindings": 1,
+            "classified": 1384,
+            "current_protocols": 1384,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 153,
+            "request_count": 11,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 300,
+              "Pending review": 748,
+              "Unsupported network": 295,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 557,
+            "unique_tokens_with_discovery_attempt": 97,
+            "unique_verified_tokens": 15
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 286
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "50538063384",
+      "code_sha": "a6b6634969d242b44f0b76852bafec12e4ec7fca",
+      "previous_state_sha": "86bb9bcf48056ce05862d326fa9c9481bafc7bd8",
+      "resulting_state_sha": "121eb76efb8ad03d217c951530b4791682bba09f",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538063384",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 151,
+            "changed_bindings": 0,
+            "classified": 1384,
+            "current_protocols": 1384,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 160,
+            "request_count": 6,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 300,
+              "Pending review": 748,
+              "Unsupported network": 295,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 557,
+            "unique_tokens_with_discovery_attempt": 103,
+            "unique_verified_tokens": 15
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 286
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    },
+    {
+      "run_id": "50538143488",
+      "code_sha": "4493979c08d8a79e358eef109583217cd386b6a3",
+      "previous_state_sha": "121eb76efb8ad03d217c951530b4791682bba09f",
+      "resulting_state_sha": "d83660e25fd6116cea50aec259ace2f60628893a",
+      "run_url": "https://github.com/orhmz/defillama-revenue-radar/actions/runs/50538143488",
+      "completion": {
+        "alerts_enabled": false,
+        "critical_provider_failure": false,
+        "health_status": "degraded",
+        "steps": {
+          "advance_first": "same_period_preserved",
+          "advance_repeat": "same_period_preserved",
+          "independent_restart": "same_period_preserved",
+          "market": "passed",
+          "market_acceptance": "incomplete",
+          "research": "classified_current_universe",
+          "research_summary": {
+            "cache_hits": 151,
+            "changed_bindings": 2,
+            "classified": 1384,
+            "current_protocols": 1384,
+            "discovery_deferred": 0,
+            "discovery_jobs_this_run": 8,
+            "effective_market_mappings": 36,
+            "new_protocols": 0,
+            "protocols_with_discovery_attempt": 175,
+            "request_count": 8,
+            "statuses": {
+              "Deprecated or migrated": 5,
+              "Insufficient evidence": 300,
+              "Pending review": 748,
+              "Unsupported network": 295,
+              "Verified": 36
+            },
+            "unique_token_discovery_records": 557,
+            "unique_tokens_with_discovery_attempt": 110,
+            "unique_verified_tokens": 15
+          },
+          "tests": {
+            "errors": 0,
+            "failures": 0,
+            "successful": true,
+            "tests": 286
+          }
+        }
+      },
+      "ci_health_status": "observed_no_current_failure",
+      "device_delivery_verified": false
+    }
+  ],
+  "artifact_ids": [
+    17329782727,
+    17329048800,
+    17329678566,
+    17329872966
+  ],
+  "offline_tests": {
+    "count": 286,
+    "new_tests": 10,
+    "failures": 0,
+    "errors": 0
+  },
+  "research_summary": {
+    "cache_hits": 151,
+    "changed_bindings": 2,
+    "classified": 1384,
+    "current_protocols": 1384,
+    "discovery_deferred": 0,
+    "discovery_jobs_this_run": 8,
+    "effective_market_mappings": 36,
+    "new_protocols": 0,
+    "protocols_with_discovery_attempt": 175,
+    "request_count": 8,
+    "statuses": {
+      "Deprecated or migrated": 5,
+      "Insufficient evidence": 300,
+      "Pending review": 748,
+      "Unsupported network": 295,
+      "Verified": 36
+    },
+    "unique_token_discovery_records": 557,
+    "unique_tokens_with_discovery_attempt": 110,
+    "unique_verified_tokens": 15
+  },
+  "reviewed_current_records": {
+    "8691": {
+      "address_changed": false,
+      "binding_changed": true,
+      "binding_fingerprint": "4103d93572d6b30abfbcbb238221abc8c2f77a8c30623c78752388adc2f905f3",
+      "binding_selection": "reviewed_parent_and_exact_domain",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "source": "https://base-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "2176662086011037450412998111"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://base-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": {
+        "official_claim": {
+          "execution_verified": false,
+          "official_claim": "Aero launched 2026-10-22; legacy AERO converts 1:1 and VELO converts 0.044:1 to new AERO, or their locked forms convert to sAERO (staked AERO). New AERO on Base is separately bound by the official security table. No xAERO identity or token-form claim is made from this upgrade article.",
+          "source": "https://aero.xyz/aero-upgrade/"
+        },
+        "transaction_verified": false
+      },
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [
+          {
+            "additional_sources": [],
+            "article_projection": {
+              "heading": "Aero Upgrade and Launch Hub",
+              "links": [
+                "https://aerodrome.finance/docs/upgrade",
+                "https://velodrome.finance/docs/upgrade",
+                "https://app.aero.xyz/docs/security/",
+                "https://app.aero.xyz/docs/security/",
+                "https://aerodrome.finance",
+                "https://velodrome.finance",
+                "https://app.aero.xyz",
+                "https://aerodrome.finance",
+                "https://velodrome.finance",
+                "https://app.aero.xyz",
+                "#aero-velo-holders",
+                "#veaero-vevelo-holders",
+                "#liquidity-providers",
+                "https://app.aero.xyz/docs/security/",
+                "https://app.aero.xyz/docs/security/"
+              ],
+              "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+            },
+            "json_projection": null,
+            "markdown_projection": null,
+            "observed_at": "2026-12-19T20:47:14.858911+00:00",
+            "reviewed_context": "Official migration announcement links legacy Aerodrome and Velodrome to new Aero. Claim only, not an on-chain migration receipt.",
+            "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+            "solidity_projection": null,
+            "source": "https://aero.xyz/aero-upgrade/",
+            "table_projection": null
+          }
+        ],
+        "article_projection": null,
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T11:08:24.109621+00:00",
+        "reviewed_context": "Official Aero core table binds new unified AERO to Base. Exact reviewed parent and aero.xyz hostname required for new products. Old Aerodrome/Velodrome products are excluded from this family rule.",
+        "sha256": "e5f0d54885a803b4d80bc19653b617c60af334df57d203357a1eb05e5be126f4",
+        "solidity_projection": null,
+        "source": "https://app.aero.xyz/docs/security/",
+        "table_projection": {
+          "network_clause": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+          "token_row": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+        }
+      },
+      "official_sources": [
+        "https://app.aero.xyz/docs/security/"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://aero.xyz/",
+      "protocol_id": "8691",
+      "protocol_name": "Aero Slipstream",
+      "protocol_networks": [
+        "Arc",
+        "OP Mainnet",
+        "Arbitrum",
+        "Ethereum",
+        "Robinhood Chain",
+        "Ink",
+        "Base",
+        "Elysium"
+      ],
+      "status": "Verified",
+      "symbol": "AERO",
+      "token_form": "migrated_protocol_token",
+      "token_name": "Aero",
+      "verified_at": "2026-12-19T20:50:48.644294+00:00"
+    },
+    "9172": {
+      "address_changed": false,
+      "binding_changed": true,
+      "binding_fingerprint": "4103d93572d6b30abfbcbb238221abc8c2f77a8c30623c78752388adc2f905f3",
+      "binding_selection": "reviewed_parent_and_exact_domain",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "source": "https://base-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "2176662086011037450412998111"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://base-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": {
+        "official_claim": {
+          "execution_verified": false,
+          "official_claim": "Aero launched 2026-10-22; legacy AERO converts 1:1 and VELO converts 0.044:1 to new AERO, or their locked forms convert to sAERO (staked AERO). New AERO on Base is separately bound by the official security table. No xAERO identity or token-form claim is made from this upgrade article.",
+          "source": "https://aero.xyz/aero-upgrade/"
+        },
+        "transaction_verified": false
+      },
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [
+          {
+            "additional_sources": [],
+            "article_projection": {
+              "heading": "Aero Upgrade and Launch Hub",
+              "links": [
+                "https://aerodrome.finance/docs/upgrade",
+                "https://velodrome.finance/docs/upgrade",
+                "https://app.aero.xyz/docs/security/",
+                "https://app.aero.xyz/docs/security/",
+                "https://aerodrome.finance",
+                "https://velodrome.finance",
+                "https://app.aero.xyz",
+                "https://aerodrome.finance",
+                "https://velodrome.finance",
+                "https://app.aero.xyz",
+                "#aero-velo-holders",
+                "#veaero-vevelo-holders",
+                "#liquidity-providers",
+                "https://app.aero.xyz/docs/security/",
+                "https://app.aero.xyz/docs/security/"
+              ],
+              "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+            },
+            "json_projection": null,
+            "markdown_projection": null,
+            "observed_at": "2026-12-19T20:47:14.858911+00:00",
+            "reviewed_context": "Official migration announcement links legacy Aerodrome and Velodrome to new Aero. Claim only, not an on-chain migration receipt.",
+            "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+            "solidity_projection": null,
+            "source": "https://aero.xyz/aero-upgrade/",
+            "table_projection": null
+          }
+        ],
+        "article_projection": null,
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T11:08:24.109621+00:00",
+        "reviewed_context": "Official Aero core table binds new unified AERO to Base. Exact reviewed parent and aero.xyz hostname required for new products. Old Aerodrome/Velodrome products are excluded from this family rule.",
+        "sha256": "e5f0d54885a803b4d80bc19653b617c60af334df57d203357a1eb05e5be126f4",
+        "solidity_projection": null,
+        "source": "https://app.aero.xyz/docs/security/",
+        "table_projection": {
+          "network_clause": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee",
+          "token_row": "AERO token ( Token ) Base 0x3f5bF3EdAc59d650D8fDf9657a71F2f904A3a4Ee"
+        }
+      },
+      "official_sources": [
+        "https://app.aero.xyz/docs/security/"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://aero.xyz/",
+      "protocol_id": "9172",
+      "protocol_name": "Aero Basic",
+      "protocol_networks": [
+        "Ink",
+        "Arc",
+        "Ethereum",
+        "Arbitrum",
+        "Robinhood Chain",
+        "OP Mainnet",
+        "Base",
+        "Elysium"
+      ],
+      "status": "Verified",
+      "symbol": "AERO",
+      "token_form": "migrated_protocol_token",
+      "token_name": "Aero",
+      "verified_at": "2026-12-19T20:50:48.644294+00:00"
+    },
+    "1799": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "c96130624a814ef8fea0d386792b87c19427a61bed353fbb158c5c1d5d1f8b0a",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "unverified",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": null,
+      "independent_sources": [
+        "https://api.llama.fi/protocols"
+      ],
+      "issues": [
+        "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+      ],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "article_projection": {
+          "heading": "Aero Upgrade and Launch Hub",
+          "links": [
+            "https://aerodrome.finance/docs/upgrade",
+            "https://velodrome.finance/docs/upgrade",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "#aero-velo-holders",
+            "#veaero-vevelo-holders",
+            "#liquidity-providers",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/"
+          ],
+          "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+        },
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "reviewed_context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit.",
+        "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+        "solidity_projection": null,
+        "source": "https://aero.xyz/aero-upgrade/",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://aero.xyz/aero-upgrade/"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://velodrome.finance/",
+      "protocol_id": "1799",
+      "protocol_name": "Velodrome V1",
+      "protocol_networks": [
+        "OP Mainnet"
+      ],
+      "status": "Deprecated or migrated",
+      "symbol": "AERO",
+      "token_form": "legacy_protocol_token_binding",
+      "token_name": "Legacy Aerodrome / Velodrome",
+      "verified_at": null
+    },
+    "3302": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "c96130624a814ef8fea0d386792b87c19427a61bed353fbb158c5c1d5d1f8b0a",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "unverified",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": null,
+      "independent_sources": [
+        "https://api.llama.fi/protocols"
+      ],
+      "issues": [
+        "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+      ],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "article_projection": {
+          "heading": "Aero Upgrade and Launch Hub",
+          "links": [
+            "https://aerodrome.finance/docs/upgrade",
+            "https://velodrome.finance/docs/upgrade",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "#aero-velo-holders",
+            "#veaero-vevelo-holders",
+            "#liquidity-providers",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/"
+          ],
+          "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+        },
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "reviewed_context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit.",
+        "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+        "solidity_projection": null,
+        "source": "https://aero.xyz/aero-upgrade/",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://aero.xyz/aero-upgrade/"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://velodrome.finance/",
+      "protocol_id": "3302",
+      "protocol_name": "Velodrome V2",
+      "protocol_networks": [
+        "OP Mainnet",
+        "Fraxtal",
+        "Mode",
+        "Lisk",
+        "BOB",
+        "Unichain",
+        "Soneium",
+        "Ink",
+        "Swellchain",
+        "Celo"
+      ],
+      "status": "Deprecated or migrated",
+      "symbol": "AERO",
+      "token_form": "legacy_protocol_token_binding",
+      "token_name": "Legacy Aerodrome / Velodrome",
+      "verified_at": null
+    },
+    "3450": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "6f4000e4fc6764cfaeabdf9eb4ec63b91cbab53b27d872e0e6d0d25f49d179b2",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "unverified",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": null,
+      "independent_sources": [
+        "https://api.llama.fi/protocols"
+      ],
+      "issues": [
+        "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+      ],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "article_projection": {
+          "heading": "Aero Upgrade and Launch Hub",
+          "links": [
+            "https://aerodrome.finance/docs/upgrade",
+            "https://velodrome.finance/docs/upgrade",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "#aero-velo-holders",
+            "#veaero-vevelo-holders",
+            "#liquidity-providers",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/"
+          ],
+          "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+        },
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "reviewed_context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit.",
+        "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+        "solidity_projection": null,
+        "source": "https://aero.xyz/aero-upgrade/",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://aero.xyz/aero-upgrade/"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://aerodrome.finance/",
+      "protocol_id": "3450",
+      "protocol_name": "Aerodrome V1",
+      "protocol_networks": [
+        "Base"
+      ],
+      "status": "Deprecated or migrated",
+      "symbol": "AERO",
+      "token_form": "legacy_protocol_token_binding",
+      "token_name": "Legacy Aerodrome / Velodrome",
+      "verified_at": null
+    },
+    "4249": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "c96130624a814ef8fea0d386792b87c19427a61bed353fbb158c5c1d5d1f8b0a",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "unverified",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": null,
+      "independent_sources": [
+        "https://api.llama.fi/protocols"
+      ],
+      "issues": [
+        "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+      ],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "article_projection": {
+          "heading": "Aero Upgrade and Launch Hub",
+          "links": [
+            "https://aerodrome.finance/docs/upgrade",
+            "https://velodrome.finance/docs/upgrade",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "#aero-velo-holders",
+            "#veaero-vevelo-holders",
+            "#liquidity-providers",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/"
+          ],
+          "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+        },
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "reviewed_context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit.",
+        "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+        "solidity_projection": null,
+        "source": "https://aero.xyz/aero-upgrade/",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://aero.xyz/aero-upgrade/"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://velodrome.finance/",
+      "protocol_id": "4249",
+      "protocol_name": "Velodrome V3",
+      "protocol_networks": [
+        "OP Mainnet",
+        "Lisk",
+        "Mode",
+        "Fraxtal",
+        "Ink",
+        "Soneium",
+        "Swellchain",
+        "Unichain",
+        "Celo"
+      ],
+      "status": "Deprecated or migrated",
+      "symbol": "AERO",
+      "token_form": "legacy_protocol_token_binding",
+      "token_name": "Legacy Aerodrome / Velodrome",
+      "verified_at": null
+    },
+    "4524": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "6f4000e4fc6764cfaeabdf9eb4ec63b91cbab53b27d872e0e6d0d25f49d179b2",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "unverified",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": null,
+      "independent_sources": [
+        "https://api.llama.fi/protocols"
+      ],
+      "issues": [
+        "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit."
+      ],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "article_projection": {
+          "heading": "Aero Upgrade and Launch Hub",
+          "links": [
+            "https://aerodrome.finance/docs/upgrade",
+            "https://velodrome.finance/docs/upgrade",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "https://aerodrome.finance",
+            "https://velodrome.finance",
+            "https://app.aero.xyz",
+            "#aero-velo-holders",
+            "#veaero-vevelo-holders",
+            "#liquidity-providers",
+            "https://app.aero.xyz/docs/security/",
+            "https://app.aero.xyz/docs/security/"
+          ],
+          "text": "Aero Upgrade and Launch Hub Aero launched October 21, 8:00 PM EDT Aero launched 2026-10-22T00:00:00Z. General AERO & VELO Holders ve AERO & ve VELO Holders Liquidity Providers Partners On October 21, 2026 at 8:00 PM EDT , Aerodrome and Velodrome upgraded together to become Aero: the unified liquidity layer for all of Ethereum. If you hold AERO, VELO, veAERO, or veVELO, or you provide liquidity on either exchange, this hub has everything you need to upgrade and participate on Aero. Detailed upgrade guides are now live on Aerodrome and Velodrome Aerodrome aerodrome.finance/docs/upgrade Velodrome velodrome.finance/docs/upgrade Key dates October 14 Final Maxi Relay rewards become available after epoch flip. October 15 All xVELO on chains other than OP Mainnet and Ink should be bridged back to OP Mainnet. October 20 All veNFTs should be withdrawn from Relays or other vaults and protocols. October 21 Aero app goes live. Current AERO and VELO emissions end. New AERO emissions begin. Upgrade portals open. An upgraded liquidity network token with an immutable claim on exchange revenue. At launch, AERO and VELO can be upgraded to the new AERO, and veAERO and veVELO can be upgraded to sAERO (staked AERO). sAERO will give holders the ability to allocate AERO Rewards to pools on any Aero chain and to earn Exchange Revenue from those pools as it accrues. Conversion rates You hold You receive 1 AERO liquid or in a veAERO 1 AERO liquid or in sAERO 1 VELO liquid or in a veVELO 0.044 AERO liquid or in sAERO The VELO rate reflects how ownership of the new AERO supply is divided: Velodrome holders receive 5.5% and Aerodrome holders receive 94.5%. The rate converts that share into a per-token amount using each token's supply at launch. This rate is calculated based on projected supplies. Token Supply and Conversion Details Existing AERO and VELO supply at launch AERO (Aerodrome): 2.01B VELO (Velodrome): 2.66B Max new AERO supply at launch ~2.127B max. As existing AERO and VELO both upgrade to a unified token, the total supply of the new AERO token increases from ~2B to a max ~2.127B. The circulating supply of AERO increases from ~1.01B to a max ~1.07B. Any tokens that are not upgraded to the new AERO unified token will never reach circulation. AERO allocation and resulting supplies The new AERO supply is split 94.5% to Aerodrome and 5.5% to Velodrome. Since AERO converts 1:1, these percentages translate directly to AERO supplies at launch. Aerodrome: 94.5% = 2.01B AERO Velodrome: 5.5% = 117M AERO VELO conversion rate Distribute the 117M AERO across the 2.66B VELO supply to get the per-token rate: 117M AERO / 2.66B VELO = 0.044 AERO per VELO Inflation rate The realized annual inflation rate for AERO is expected to be ~12%. The annual rate ceiling at launch is 20%. Long term, supply growth is not primarily determined by the ceiling but by features of Aero's economic system: mint-on-redeem, gauge caps, and liquidity rewards denominated in $ value vs. raw number. Contract address The contract address for the new AERO token is listed on the Aero docs security page . Timeline The final Aerodrome and Velodrome epoch and launch. Days to the left of launch, hours to the right, each half to scale. Days, Oct 14 to 21 Hours, Oct 22 UTC 14 15 16 17 18 19 20 21 00:00 Launch 04:00 08:00 12:00 16:00 20:00 00:00 Oct 23 Final Aerodrome epoch Final Aerodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Final Velodrome epoch Final Velodrome epoch Oct 14 00:00 to Oct 21 22:59 UTC Oct 14 00:00 to Oct 21 22:59 UTC Aerodrome & Velodrome emissions Aerodrome & Velodrome emissions Until Oct 22 00:00 UTC Until Oct 22 00:00 UTC Upgrade portal opens Upgrade portal opens Oct 22 00:00 UTC Oct 22 00:00 UTC New Aero protocol live New Aero protocol live Oct 22 00:00 UTC Oct 22 00:00 UTC AERO Rewards streaming AERO Rewards streaming Oct 22 00:00 UTC Oct 22 00:00 UTC General FAQ Expand all When did Aero launch? October 21, 2026 at 8:00 PM EDT (October 22, 00:00 UTC) . When should I upgrade? Any time. The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , and liquid AERO, VELO and veNFTs can all upgrade now. Which chains did Aero launch on? Base, Ethereum Mainnet, OP Mainnet, Arc, Ink, Robinhood Chain, and Arbitrum. Do I have to upgrade? AERO and VELO emissions on Aerodrome and Velodrome stopped at launch. To earn AERO Rewards as an LP or Exchange Revenue as a token operator, you need to upgrade. Is there a deadline to upgrade? There is no set deadline. However, front ends for legacy protocols may be shut down at a later date. Is the upgrade reversible? No. Once you upgrade, you cannot convert back. What happens to the Aerodrome and Velodrome apps? Both front ends stay live to facilitate the upgrade process. All gauges are deactivated and emissions have stopped. Velodrome will also continue to support trading and liquidity deposits, without its token economy, on Celo, Fraxtal, Soneium, and Unichain. Where can I find the official contract addresses? All official contract addresses, including the AERO token, are listed on the Aero docs security page . Tokens and conversion Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. I hold AERO or VELO on a centralized exchange. What should I do? Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline for upgrades. Predictive Allocation Expand all How does allocation work? sAERO gives you the ability to choose which pools receive AERO Rewards. In return, you earn a pro rata share of Pool Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. How often can I change my allocation? Each sAERO position has a 47-hour cooldown between allocation changes at launch. The cooldown is subject to change, with notice. Can one sAERO NFT allocate across chains? Yes. sAERO can allocate AERO Rewards to pools on any Aero chain in one transaction, and pay gas on Base only. Incentives (Liquidity Payments) Expand all When should protocols deposit their final incentives on Aerodrome and Velodrome? Final incentives were due before the second-to-last voting epoch. Incentives now go on Aero pools. Aero Foundation and Contributors Expand all How did the Aero Foundation prepare for the launch of Aero? The Aero Foundation upgraded part of the Momentum Fund's veNFTs early ( 6:00 PM EDT ) to kick-start new gauges, so AERO Rewards could flow to new pools the moment Aero launched. The Foundation gave up the final epoch's voting rewards on those veNFTs. Did Aero contributors upgrade early? No. Aero contributors upgraded when the upgrade portal opened, with all other participants. AERO and VELO Holders Liquid AERO and VELO tokens can be upgraded to the new AERO. For users with tokens in self-custody, the process starts at aerodrome.finance and velodrome.finance . Timeline Before you upgrade Check each item Checklist xVELO on any chain other than OP Mainnet has to be bridged to OP Mainnet before it can be upgraded. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Upgrade portals open on aerodrome.finance and velodrome.finance. Liquid AERO and VELO can be upgraded to the new AERO. New AERO can be staked as sAERO. FAQs Expand all What is the conversion rate? 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Why is VELO 0.044? Velodrome holders receive 5.5% of the new AERO supply, and Aerodrome holders receive 94.5%. 0.044 converts Velodrome's share into a per-token rate. Do I need to do anything to move from AERO to the new AERO token? Yes. All tokens need to be upgraded through the Upgrade portal. Nothing converts automatically. Do I need a wallet compatible with Base? Yes. When will my new AERO be transferable? New AERO lands in your wallet as soon as you upgrade, and transfers and trading open at the time of upgrade. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). Is the upgrade for Velodrome users different from Aerodrome? Velodrome runs on OP Mainnet, while Aero lives on Base, so the upgrade starts on one chain and settles on another. Any xVELO sitting on another chain has to be bridged back to OP Mainnet first. My VELO is not on OP Mainnet. What do I do? Bridge it back to OP Mainnet first. The upgrade flow only picks up once your VELO is already on OP Mainnet. Where do I go after upgrading? The upgrade flow ends on a success screen with the option to go straight to the Aero app . What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. veAERO and veVELO Holders veAERO and veVELO can be upgraded to the new sAERO using the upgrade portal. Your veNFT has to be in your own wallet: if it sits in a Relay or another protocol, withdraw it first. A note for veVELO holders When you upgrade veVELO on OP Mainnet, your sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH on OP Mainnet. If your wallet doesn't support Base, the flow asks for a Base address. Timeline October 14 A week before launch Final Relay rewards available to claim Maxi Relays cast their final votes on Wednesday October 7. Rewards are claimed and compounded and become available after the October 14th Epoch. These will be the final rewards available for the relay to claim. All rewards that can be compounded have been compounded. If your veNFT sits in a Relay, withdraw it by October 20 and vote manually in the final epoch to earn that week's rewards. October 21, 6:59 PM EDT October 21, 22:59 UTC Final voting closes The last chance to vote on Aerodrome and Velodrome. The vote closes one hour before epoch flip. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Newly staked sAERO can begin to allocate AERO Rewards to liquidity pools on Aero. veAERO and veVELO used to vote in the final voting rounds of Aerodrome and Velodrome must wait one more hour to upgrade to sAERO. October 21, 9:00 PM EDT October 22, 01:00 UTC Final-epoch voters can upgrade veNFT holders who voted in the final epoch can now upgrade to sAERO from the Upgrade portals at aerodrome.finance and velodrome.finance. Upgraded sAERO can begin allocating AERO Rewards to pools on Aero to earn exchange revenue. FAQs Expand all What is sAERO? sAERO is staked AERO, and it replaces veAERO and veVELO. sAERO gives holders the ability to direct AERO Rewards to pools and to earn Exchange Revenue from those pools. When can I start allocating? Now. Allocation opened at 8:00 PM EDT on October 21 , as soon as you upgrade to sAERO. Are there incentives after launch? The Aero Foundation is depositing liquid AERO as incentives from the liquid incentive budget it received at Aerodrome's launch to support Aero's migration. The value of liquid AERO earmarked for incentives is roughly equivalent to the final voting rewards accrued on Aerodrome and Velodrome locked in gauges during the upgrade. These incentives are distributed over the course of several weeks. To recoup the value fronted as incentives, The Aero Foundation plans to reactivate the gauges at a later date in order to reclaim locked fees. Does my lock duration carry over? Yes. Your sAERO keeps the time remaining on your veNFT, rounded up to the next full week. A permanent lock becomes an sAERO at Maximum Stake Duration. Do I keep my veNFT ID? No. Your veNFT is retired during the upgrade, and you receive a new sAERO position. What does \"reset your votes\" mean? A reset clears your veNFT's active votes on Aerodrome or Velodrome. A veNFT with active votes cannot be upgraded. The upgrade flow includes the reset as a step. Do I need to claim rewards before I upgrade? Yes. The upgrade flow takes you through the claiming process. Can I upgrade a veNFT that is in a Relay or held by another protocol? No. Get it back into your own wallet first. Do I need ETH to upgrade? Yes, a small amount of ETH is needed to cover the network fee for the upgrade process (ETH on Base for Aerodrome, and ETH on OP Mainnet for Velodrome). What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. Liquidity Providers The upgrade portals on aerodrome.finance and velodrome.finance opened at 8:00 PM EDT on October 21 , making it easy to migrate liquidity deposits to pools on the new Aero. Gauges are active and AERO Rewards are streaming, directed by sAERO holders using Predictive Allocation. Timeline Before you upgrade Check each item Checklist All deposits using ALM on Aerodrome and Velodrome should be withdrawn and manually managed. The ALM solution has wound down and no longer rebalances automatically. On Velodrome, all VELO-earning deposits on chains other than OP Mainnet and Ink should be unstaked as gauges on other chains are shut down. Any deposit on Lisk should be withdrawn before October 31. October 21, 8:00 PM EDT October 22, 00:00 UTC Launch Aero launches Aerodrome and Velodrome emissions stop at epoch flip. New AERO emissions start. Upgrade portals open on aerodrome.finance and velodrome.finance. Liquidity providers can migrate deposits to pools on Aero using the upgrade portal on Aerodrome and Velodrome. FAQs Expand all When can I move my liquidity? Now. Aero pools went live on October 21, and liquidity in eligible Aero pools earns AERO Rewards. Which pools are eligible to earn AERO Rewards? Check the Aero app to see which pools are eligible to earn AERO Rewards. Can I create a new pool? Yes. Anyone can create a pool on Aero. Can I upgrade if I am LPing in a pool that includes a token paired with VELO? VELO exists on OP Mainnet but the upgraded AERO exists on Base. Users LPing in a pool that pairs with VELO should withdraw from their position, upgrade their VELO, and bridge it back to OP Mainnet to begin LPing in an upgraded pool. What if I am using a multisig? Upgrade supports multisig wallets, and there are additional steps in the upgrade process for multisig users. Multisig users are required to denote a destination wallet for their upgrade. The destination wallet must support the Base network. What if there's no matching pool for my liquidity deposit on Aero? Not all pools on Velodrome and Aerodrome have a comparable pool on the new Aero. For deposits without a 1:1 pool destination in the upgrade flow, manual withdrawal will be required and new pools can be created on the Liquidity tab. For Partners This section covers additional detail for those who integrate Aero, manage liquidity for others, hold locks as a protocol, deposit incentives, or make markets. Upgrading your own holdings? Liquid AERO or VELO AERO & VELO Holders \u203a veAERO or veVELO veAERO & veVELO Holders \u203a Liquidity deposits Liquidity Providers \u203a Aggregators and integrators Aero contracts were deployed before launch on October 21. Integration partners receive contract addresses directly at deployment. Addresses are also listed on the Aero docs security page . Verify any address you receive against that page. Gauges were activated within the first hour after launch on October 21, 8:00 PM EDT (October 22, 00:00 UTC) . Aerodrome and Velodrome pools stay live but stopped receiving emissions at launch. ALMs and vaults Users should withdraw from ALMs on Aerodrome and Velodrome. Positions do not move automatically. Liquidity in eligible Aero pools earns AERO Rewards. If a pair you manage has no Aero pool, anyone can create a Basic or Slipstream pool on Aero. Protocols holding locks If your protocol holds veAERO or veVELO, your own or on behalf of users: Only the wallet that owns a veNFT can upgrade it. Locks held in a vault, lending market or other contract must go back to their owner first, or be upgraded by the protocol that owns them. The flow is: claim rewards and rebase, reset votes, upgrade. Anything left unclaimed cannot be recovered after the upgrade. Contract wallets and multisigs are asked to confirm a recipient address that supports Base. Transfers to that address cannot be reversed. The veNFT ID is retired. Each upgrade creates a new sAERO position, so any system that tracks positions by veNFT ID needs to map to the new position. All locks can upgrade now. Remaining lock time carries over, rounded up to the next full week. Permanent locks become sAERO at Maximum Stake Duration. Velodrome locks upgrade on OP Mainnet and the sAERO arrives on Base. The upgrade includes a cross-chain messaging fee paid in ETH. Protocols depositing incentives On Aero, incentives stream continuously over a set period, and you can deposit them now. Each sAERO position has a 47-hour cooldown between allocation changes. The Aero Foundation is depositing AERO incentives on Aero pools over the weeks after launch. Market makers Liquid AERO and VELO upgrade with no cooldown. VELO upgraded on OP Mainnet arrives as AERO on Base. New AERO is transferable as soon as you receive it. 1 AERO becomes 1 AERO. 1 VELO becomes 0.044 AERO. Aero has coordinated with all major exchanges on the upgrade details and timeline. Each exchange runs its own process and timeline. The AERO token address can be found here: https://app.aero.xyz/docs/security/ Relay operators Operators are encouraged to call vote([],[]) on their Relay contract as soon as possible (address is found next to your Relay name on the Lock page). After the old gauges are disabled, this vote transaction is required in order to withdraw veNFTs from the Relay. Locked liquidity Partners that locked liquidity in the Aerodrome pool launcher will be able to migrate their liquidity when the locks expire. Coordinate with your Aero contacts for assistance. For locked liquidity with a long-time horizon, liquidity no longer earns AERO rewards now that all gauges are deactivated. Liquidity can be unstaked and continue earning fees. Aggregators will continue to service liquidity in Aerodrome pools."
+        },
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T20:47:14.858911+00:00",
+        "reviewed_context": "Official upgrade page states old AERO/VELO emissions ended and upgrade is required for new rewards/revenue operation. Legacy trading can continue; this is not a no-revenue claim and current metadata new-token address is not enough to infer legacy holder benefit.",
+        "sha256": "a30aea219cbc41b297a520ee4ae614fe59930322dafc051d95a61f1f504cf5cd",
+        "solidity_projection": null,
+        "source": "https://aero.xyz/aero-upgrade/",
+        "table_projection": null
+      },
+      "official_sources": [
+        "https://aero.xyz/aero-upgrade/"
+      ],
+      "priority": "remaining_universe",
+      "project_url_unverified": "https://aerodrome.finance/",
+      "protocol_id": "4524",
+      "protocol_name": "Aerodrome Slipstream",
+      "protocol_networks": [
+        "Base"
+      ],
+      "status": "Deprecated or migrated",
+      "symbol": "AERO",
+      "token_form": "legacy_protocol_token_binding",
+      "token_name": "Legacy Aerodrome / Velodrome",
+      "verified_at": null
+    },
+    "7891": {
+      "address_changed": false,
+      "binding_changed": false,
+      "binding_fingerprint": "e5ddc8a84bde01a0d1c0635eaf74df769d2213a120621378967d18774e57a34c",
+      "binding_selection": "explicit_protocol_id",
+      "candidate": {
+        "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+        "chain_id": 8453,
+        "network": "base",
+        "supported": true
+      },
+      "confidence": "official_binding_and_independent_metadata_and_rpc",
+      "cross_network_market_reviewed": false,
+      "discovery": {},
+      "first_seen_at": "2026-12-14T17:19:58.592272+00:00",
+      "in_current_universe": true,
+      "independent_evidence": {
+        "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+        "chain_id": 8453,
+        "decimals": 18,
+        "limitation": "Existence/supply is not protocol ownership, revenue, circulating or maximum supply proof",
+        "observed_at": "2026-12-19T20:48:43.045804+00:00",
+        "source": "https://base-rpc.publicnode.com",
+        "status": "token_contract_observed",
+        "total_supply_raw": "115401307062718842464915294"
+      },
+      "independent_sources": [
+        "https://api.llama.fi/protocols",
+        "https://base-rpc.publicnode.com"
+      ],
+      "issues": [],
+      "last_checked_at": "2026-12-19T20:50:48.644294+00:00",
+      "migration": null,
+      "notification_eligible": false,
+      "official_evidence": {
+        "additional_sources": [],
+        "article_projection": null,
+        "json_projection": null,
+        "markdown_projection": null,
+        "observed_at": "2026-12-19T20:48:43.045804+00:00",
+        "reviewed_context": "Official Venice docs Asset/Contract (Base) table binds VVV exact token; DIEM and sVVV are separate assets. Independent protocol-ID metadata and finalized Base token RPC are mandatory. Staking emissions and compute credits are not independently proven cash revenue or buyback.",
+        "sha256": "ba89460d07a25df79c88553a932ebfa85919a013d36adfc14860663bf7e19289",
+        "solidity_projection": null,
+        "source": "https://docs.venice.ai/overview/vvv-diem",
+        "table_projection": {
+          "network_clause": "Asset Contract (Base) VVV 0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
+          "token_row": "VVV 0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf"
+        }
+      },
+      "official_sources": [
+        "https://docs.venice.ai/overview/vvv-diem"
+      ],
+      "priority": "holders_revenue",
+      "project_url_unverified": "https://venice.ai/",
+      "protocol_id": "7891",
+      "protocol_name": "Venice",
+      "protocol_networks": [
+        "Base"
+      ],
+      "status": "Verified",
+      "symbol": "VVV",
+      "token_form": "canonical_protocol_token",
+      "token_name": "Venice",
+      "verified_at": "2026-12-19T20:50:48.644294+00:00"
+    }
+  },
+  "ledger": {
+    "byte_equal_between_independent_workflows_and_final_claim_correction": true,
+    "sha256": "bf410412a5bde7023b8227e2e90dc3bb6eb6856f837d062d3753f878202809d4",
+    "events": 137,
+    "last_day": "2026-12-18",
+    "notification_eligible_count": 0
+  },
+  "market": {
+    "acceptance_status": "incomplete",
+    "alerts_enabled": false,
+    "failed_protocols": [],
+    "incomplete_market_fields": {},
+    "missing_extended_fields": {
+      "111": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "118": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "1599": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "194": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "214": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2197": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2198": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2529": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2769": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "2994": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "3": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "319": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "382": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "3905": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "4321": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "4449": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "5690": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "5936": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6074": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6133": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6643": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6694": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6735": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6751": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "6893": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7141": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7594": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7768": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7883": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "7891": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8009": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8261": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8404": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "8691": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "9172": [
+        "circulating_supply",
+        "max_supply"
+      ],
+      "9583": [
+        "circulating_supply",
+        "max_supply"
+      ]
+    },
+    "mode": "live_provider_read_only",
+    "observed_at": "2026-12-19T20:50:48.644294+00:00",
+    "persistent_provider_cache": {
+      "cache_hits": 0,
+      "errors": [],
+      "repairs": [],
+      "requests": 0,
+      "scope": "CoinGecko raw responses; provider quote timestamps still checked"
+    },
+    "reviewed_count": 36,
+    "source_day": "2026-12-18",
+    "status": "passed"
+  },
+  "history": {
+    "complete": 1010,
+    "incomplete": 374
+  },
+  "provider_review": "evidence/holders-v2/rpc-provider-access-review.json",
+  "delivery": {
+    "reserved_canary_replayed": false,
+    "device_delivery_verified": false
+  },
+  "protected": {
+    "main_sha": "f9517f09b26f7c6147bd4592c86aaf007135ce3f",
+    "merged": false,
+    "deployed": false,
+    "existing_automations_modified": false
+  },
+  "open_acceptance": [
+    "1348 protocols not Verified",
+    "36 mappings missing circulating/max supply in current capture",
+    "Incomplete/invalid history remains unknown",
+    "Historical public RPC availability is intermittent; OnFinality candidate returned 429 and was not adopted",
+    "No complete revenue funding/burn/distribution proof for these identities",
+    "Latest application has not yet been observed in an independently timed run",
+    "No observable real ChatGPT/device delivery receipt"
+  ]
+}

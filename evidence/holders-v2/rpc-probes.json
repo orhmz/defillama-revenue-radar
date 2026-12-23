@@ -1,0 +1,122 @@
+{
+  "solana": {
+    "source": "https://api.mainnet-beta.solana.com",
+    "method": "getAccountInfo",
+    "params": [
+      "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+      {
+        "encoding": "jsonParsed",
+        "commitment": "finalized"
+      }
+    ],
+    "retrieved_at": "2026-12-08T16:31:14.111534+00:00",
+    "response": {
+      "jsonrpc": "2.0",
+      "result": {
+        "context": {
+          "apiVersion": "4.5.0-rc.1",
+          "slot": 479060007
+        },
+        "value": {
+          "data": {
+            "parsed": {
+              "info": {
+                "decimals": 6,
+                "freezeAuthority": null,
+                "isInitialized": true,
+                "mintAuthority": null,
+                "supply": "554997244133829"
+              },
+              "type": "mint"
+            },
+            "program": "spl-token",
+            "space": 82
+          },
+          "executable": false,
+          "lamports": 346827788910,
+          "owner": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "rentEpoch": 18446744073709551615,
+          "space": 82
+        }
+      },
+      "id": 1
+    }
+  },
+  "ray-buyback-signatures": {
+    "source": "https://api.mainnet-beta.solana.com",
+    "method": "getSignaturesForAddress",
+    "params": [
+      "DdHDoz94o2WJmD9myRobHCwtx1bESpHTd4SSPe6VEZaz",
+      {
+        "limit": 3,
+        "commitment": "finalized"
+      }
+    ],
+    "retrieved_at": "2026-12-08T16:31:14.112202+00:00",
+    "response": {
+      "jsonrpc": "2.0",
+      "result": [
+        {
+          "blockTime": 1795377841,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "3i5EVsoQMgsPCfo1bStJNmSTtwFfk19T8CYNV7qUMXvmh8yckDtzwsWVBAqptbzhqqfvAZWkf8G4MijX58fW6ejs",
+          "slot": 472668012,
+          "transactionIndex": 280
+        },
+        {
+          "blockTime": 1795374214,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "26hxxyEW6W1dTKvSGRh2r6xqehLdSDNWbmLUhf7Pjni1DxEBWB3zNVnXkiKPyxwDTZVcEtx13fuXxeUzEo7xWx7z",
+          "slot": 472651188,
+          "transactionIndex": 92
+        },
+        {
+          "blockTime": 1795370592,
+          "confirmationStatus": "finalized",
+          "err": null,
+          "memo": null,
+          "signature": "5uSUgRns6uzsqaVz5H4AG9553vnaVxqxwfU91XGxzDamSt5y1bQipLQyP5jFXZJkh4irBqbWL8TuASNvYrxien6K",
+          "slot": 472634363,
+          "transactionIndex": 200
+        }
+      ],
+      "id": 1
+    }
+  },
+  "robinhood": {
+    "source": "https://rpc.mainnet.chain.robinhood.com",
+    "method": "eth_chainId",
+    "params": [],
+    "retrieved_at": "2026-12-08T16:31:14.112640+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "elysium": {
+    "source": "https://rpc.elysium.kinetiq.xyz",
+    "method": "eth_chainId",
+    "params": [],
+    "retrieved_at": "2026-12-08T16:31:14.113569+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "ethereum": {
+    "source": "https://ethereum-rpc.publicnode.com",
+    "method": "eth_chainId",
+    "params": [],
+    "retrieved_at": "2026-12-08T16:31:14.114056+00:00",
+    "response": {
+      "jsonrpc": "2.0",
+      "result": "0x1",
+      "id": 1
+    }
+  },
+  "arbitrum": {
+    "source": "https://arb1.arbitrum.io/rpc",
+    "method": "eth_chainId",
+    "params": [],
+    "retrieved_at": "2026-12-08T16:31:14.118152+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

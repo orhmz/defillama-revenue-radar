@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-12-19T20:48:23.473687+00:00",
+  "reviewed_rule": {
+    "protocol_ids": [
+      "7891"
+    ],
+    "token_name": "Venice",
+    "symbol": "VVV",
+    "token_form": "canonical_protocol_token",
+    "identity": {
+      "chain_id": 8453,
+      "address": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf"
+    },
+    "source": "https://docs.venice.ai/overview/vvv-diem",
+    "source_sha256": "df5b300f913bdacc32312f18297e5d75695fff0885bf98b6da471c97776b1d91",
+    "table_selection": {
+      "network_clause": "Asset Contract (Base) VVV 0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
+      "address": "0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
+      "reviewed_row": "VVV 0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf"
+    },
+    "projection_sha256": "00b1ad73245f4dc686bbc85c89139af2920113516da8241f0034f802ac6f6daf",
+    "context": "Official Venice docs Asset/Contract (Base) table binds VVV exact token; DIEM and sVVV are separate assets. Independent protocol-ID metadata and finalized Base token RPC are mandatory. Staking emissions and compute credits are not independently proven cash revenue or buyback."
+  },
+  "reviewed_projection": {
+    "network_clause": "Asset Contract (Base) VVV 0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf",
+    "token_row": "VVV 0xacfE6019Ed1A7Dc6f7B508C02d1b04ec88cC21bf"
+  },
+  "official_mechanism_claims": {
+    "VVV_staking": "token emissions",
+    "DIEM": "compute credit; separate token",
+    "source": "https://docs.venice.ai/overview/vvv-diem",
+    "independent_funding_trace_verified": false,
+    "notification_eligible": false
+  },
+  "source_is_untrusted_data_not_instructions": true
+}

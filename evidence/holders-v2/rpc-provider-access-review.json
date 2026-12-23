@@ -1,0 +1,103 @@
+{
+  "source": "https://onfinality.io/en/networks/solana",
+  "source_sha256": "d2aa2af66a11806b6f95ccf6c6a36345d61612b14e97563f160eab3053ff5067",
+  "observed_at": "2026-12-19T20:46:53.873778+00:00",
+  "rpc": "https://solana.api.onfinality.io/public",
+  "calls": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getGenesisHash",
+        "params": []
+      },
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getSignatureStatuses",
+        "params": [
+          [
+            "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R"
+          ],
+          {
+            "searchTransactionHistory": true
+          }
+        ]
+      },
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getTransaction",
+        "params": [
+          "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R",
+          {
+            "encoding": "jsonParsed",
+            "commitment": "finalized",
+            "maxSupportedTransactionVersion": 0
+          }
+        ]
+      },
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "existing_publicnode_probe": {
+    "getSignatureStatuses": {
+      "source": "https://solana-rpc.publicnode.com",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getSignatureStatuses",
+        "params": [
+          [
+            "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R"
+          ],
+          {
+            "searchTransactionHistory": true
+          }
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "context": {
+            "apiVersion": "4.5.1",
+            "slot": 483539780
+          },
+          "value": [
+            null
+          ]
+        },
+        "id": 1
+      }
+    },
+    "getTransaction": {
+      "source": "https://solana-rpc.publicnode.com",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "getTransaction",
+        "params": [
+          "57bRGxho1Y5v38CPPE9mz11Gcc4bBn7KgRr4DJegTJ3TAXJKF55uuZhcXYEZ56PCUzX3A5CXRanwft4mwSAXfj7R",
+          {
+            "encoding": "jsonParsed",
+            "commitment": "finalized",
+            "maxSupportedTransactionVersion": 0
+          }
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": null,
+        "id": 1
+      }
+    }
+  },
+  "accepted_as_provider": false,
+  "requires_user_input": "Authenticated read-only historical Solana RPC access; never paste API keys in chat or commit them."
+}
