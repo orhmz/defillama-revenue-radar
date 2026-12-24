@@ -1,8 +1,5919 @@
 {
   "alerts_enabled": false,
-  "from_day": "2026-12-19",
-  "missing_days": 2,
-  "mode": "gap_rebaseline",
-  "preview_events": [],
-  "to_day": "2026-12-22"
+  "baseline_day": "2026-12-22",
+  "candidates": [
+    {
+      "chains": [
+        "Ethereum",
+        "Polygon",
+        "OP Mainnet",
+        "Gnosis",
+        "Fantom",
+        "Arbitrum",
+        "Avalanche",
+        "Base",
+        "Celo",
+        "Mantle",
+        "BSC",
+        "Fraxtal",
+        "Sonic",
+        "Ink",
+        "Hyperliquid L1",
+        "Plasma",
+        "Unichain",
+        "Monad",
+        "Stable",
+        "Robinhood Chain",
+        "Etherlink"
+      ],
+      "closed_daily_usd": 123723.0,
+      "current_7d_usd": 295637.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "3",
+      "name": "Curve DEX",
+      "notification_eligible": false,
+      "previous_7d_usd": 192563.0,
+      "prior_closed_daily_usd": 8843.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 123358.0,
+        "total30d": 1360986.0,
+        "total7d": 295637.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 247500.0,
+      "current_7d_usd": 1707894.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "118",
+      "name": "Sky Lending",
+      "notification_eligible": false,
+      "previous_7d_usd": 1702384.0,
+      "prior_closed_daily_usd": 244494.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 247500.0,
+        "total30d": 9730205.0,
+        "total7d": 1707894.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Avalanche",
+        "Arbitrum",
+        "Gnosis",
+        "OP Mainnet",
+        "BSC",
+        "Polygon",
+        "Ethereum"
+      ],
+      "closed_daily_usd": 33584.0,
+      "current_7d_usd": 224743.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "148",
+      "name": "Tornado Cash",
+      "notification_eligible": false,
+      "previous_7d_usd": 116526.0,
+      "prior_closed_daily_usd": 45085.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 31597.0,
+        "total30d": 597601.0,
+        "total7d": 224743.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Ethereum",
+        "Polygon zkEVM",
+        "ZKsync Era",
+        "Arbitrum",
+        "Linea",
+        "Base",
+        "opBNB",
+        "Aptos",
+        "Monad",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 35348.0,
+      "current_7d_usd": 442864.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "194",
+      "name": "PancakeSwap AMM",
+      "notification_eligible": false,
+      "previous_7d_usd": 227892.0,
+      "prior_closed_daily_usd": 53262.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 35348.0,
+        "total30d": 1254627.0,
+        "total7d": 442864.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 22918.0,
+      "current_7d_usd": 134936.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "214",
+      "name": "Raydium AMM",
+      "notification_eligible": false,
+      "previous_7d_usd": 132154.0,
+      "prior_closed_daily_usd": 22929.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 20374.0,
+        "total30d": 688034.0,
+        "total7d": 134936.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Base",
+        "OP Mainnet"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 4191.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "220",
+      "name": "Vesper V1",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 4191.0,
+        "total7d": 4191.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 3839.1,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "270",
+      "name": "Liquity V1",
+      "notification_eligible": false,
+      "previous_7d_usd": 2461.0,
+      "prior_closed_daily_usd": 5.1,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 16834.1,
+        "total7d": 3839.1
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana",
+        "Eclipse"
+      ],
+      "closed_daily_usd": 1873.0,
+      "current_7d_usd": 11789.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "283",
+      "name": "Orca DEX",
+      "notification_eligible": false,
+      "previous_7d_usd": 8998.0,
+      "prior_closed_daily_usd": 2252.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 1630.0,
+        "total30d": 54450.0,
+        "total7d": 11789.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 2510.0,
+      "current_7d_usd": 141933.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "319",
+      "name": "Convex Finance",
+      "notification_eligible": false,
+      "previous_7d_usd": 17203.0,
+      "prior_closed_daily_usd": 128344.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 2619.0,
+        "total30d": 456477.0,
+        "total7d": 141933.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "MultiversX"
+      ],
+      "closed_daily_usd": 164.0,
+      "current_7d_usd": 2651.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "854",
+      "name": "xExchange",
+      "notification_eligible": false,
+      "previous_7d_usd": 653.0,
+      "prior_closed_daily_usd": 221.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 97.0,
+        "total30d": 6103.0,
+        "total7d": 2651.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "OP Mainnet",
+        "BSC",
+        "Ethereum",
+        "Linea",
+        "Avalanche",
+        "Polygon",
+        "Solana",
+        "Arbitrum",
+        "Base",
+        "Fantom",
+        "Neon",
+        "Gnosis",
+        "Metis",
+        "Sonic",
+        "Cronos zkEVM",
+        "Abstract",
+        "Berachain",
+        "Data Network",
+        "Hyperliquid L1",
+        "Zircuit",
+        "Flow",
+        "BOB",
+        "Mantle",
+        "Plume Mainnet",
+        "Sophon",
+        "Sei",
+        "Tron",
+        "Plasma",
+        "Injective",
+        "Monad",
+        "Cronos",
+        "Robinhood Chain",
+        "Arc",
+        "Tempo",
+        "MegaETH"
+      ],
+      "closed_daily_usd": 17753.0,
+      "current_7d_usd": 124682.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "1462",
+      "name": "deBridge",
+      "notification_eligible": false,
+      "previous_7d_usd": 111996.0,
+      "prior_closed_daily_usd": 17859.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 17753.0,
+        "total30d": 408099.0,
+        "total7d": 124682.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "Polygon",
+        "OP Mainnet",
+        "Base",
+        "BSC",
+        "Avalanche",
+        "Zora",
+        "Blast",
+        "Unichain",
+        "Monad",
+        "X Layer",
+        "Ink",
+        "Tempo",
+        "Robinhood Chain",
+        "Arc",
+        "Elysium"
+      ],
+      "closed_daily_usd": 6651.0,
+      "current_7d_usd": 63907.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "2197",
+      "name": "Uniswap V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 63443.0,
+      "prior_closed_daily_usd": 6775.0,
+      "reasons": [
+        "daily_threshold"
+      ],
+      "rolling": {
+        "total24h": 4013.0,
+        "total30d": 346908.0,
+        "total7d": 63907.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Arbitrum",
+        "OP Mainnet",
+        "Polygon",
+        "Celo",
+        "BSC",
+        "ZKsync Era",
+        "Sei",
+        "Taiko",
+        "Scroll",
+        "Rootstock",
+        "Filecoin",
+        "Boba",
+        "Moonbeam",
+        "Manta",
+        "Mantle",
+        "Linea",
+        "Avalanche",
+        "Base",
+        "Polygon zkEVM",
+        "Blast",
+        "Gnosis",
+        "BOB",
+        "Lisk",
+        "Corn",
+        "Unichain",
+        "Hemi",
+        "Saga",
+        "LightLink",
+        "GOAT",
+        "XDC",
+        "Lens",
+        "Telos",
+        "World Chain",
+        "Nibiru",
+        "Plasma",
+        "Monad",
+        "Etherlink",
+        "Sonic",
+        "Zora",
+        "X Layer",
+        "Robinhood Chain",
+        "Ink",
+        "Tempo",
+        "0G",
+        "Arc",
+        "Redbelly",
+        "Elysium"
+      ],
+      "closed_daily_usd": 123510.0,
+      "current_7d_usd": 836259.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "2198",
+      "name": "Uniswap V3",
+      "notification_eligible": false,
+      "previous_7d_usd": 727821.0,
+      "prior_closed_daily_usd": 150904.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 95488.0,
+        "total30d": 5032854.0,
+        "total7d": 836259.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Ethereum",
+        "Polygon zkEVM",
+        "ZKsync Era",
+        "Arbitrum",
+        "Linea",
+        "Base",
+        "opBNB",
+        "Solana",
+        "Monad",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 19397.0,
+      "current_7d_usd": 145489.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "2769",
+      "name": "PancakeSwap AMM V3",
+      "notification_eligible": false,
+      "previous_7d_usd": 163013.0,
+      "prior_closed_daily_usd": 24127.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 19397.0,
+        "total30d": 837804.0,
+        "total7d": 145489.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Tron"
+      ],
+      "closed_daily_usd": 691.0,
+      "current_7d_usd": 8474.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "3005",
+      "name": "SUNSwap V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 6051.0,
+      "prior_closed_daily_usd": 869.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 691.0,
+        "total30d": 42862.0,
+        "total7d": 8474.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Arbitrum",
+        "Avalanche",
+        "MegaETH"
+      ],
+      "closed_daily_usd": 8719.0,
+      "current_7d_usd": 50911.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "3365",
+      "name": "GMX EVM",
+      "notification_eligible": false,
+      "previous_7d_usd": 58715.0,
+      "prior_closed_daily_usd": 14290.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 6476.0,
+        "total30d": 310967.0,
+        "total7d": 50911.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Manta",
+        "WEMIX3.0"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 1156.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "3548",
+      "name": "Shoebill V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 1156.0,
+        "total7d": 1156.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Chainflip"
+      ],
+      "closed_daily_usd": 1570.0,
+      "current_7d_usd": 3698.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "3853",
+      "name": "Chainflip AMM",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 2064.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 3645.0,
+        "total30d": 3698.0,
+        "total7d": 3698.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Base"
+      ],
+      "closed_daily_usd": 1614.0,
+      "current_7d_usd": 30335.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4108",
+      "name": "Veranta",
+      "notification_eligible": false,
+      "previous_7d_usd": 10519.0,
+      "prior_closed_daily_usd": 1795.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 1614.0,
+        "total30d": 112709.0,
+        "total7d": 30335.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 462520.0,
+      "current_7d_usd": 2996417.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4449",
+      "name": "pump.fun",
+      "notification_eligible": false,
+      "previous_7d_usd": 3157311.0,
+      "prior_closed_daily_usd": 425333.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 462520.0,
+        "total30d": 13674861.0,
+        "total7d": 2996417.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "TON"
+      ],
+      "closed_daily_usd": 1.0,
+      "current_7d_usd": 4.63,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4988",
+      "name": "JVault",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 1.51,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 1.0,
+        "total30d": 15.839999999999998,
+        "total7d": 4.63
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Arbitrum"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 0.85,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "5472",
+      "name": "Hermes V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.01,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.85,
+        "total7d": 0.85
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 2197138.0,
+      "current_7d_usd": 16070270.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "5507",
+      "name": "Hyperliquid Perps",
+      "notification_eligible": false,
+      "previous_7d_usd": 14581768.0,
+      "prior_closed_daily_usd": 3149363.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 2197138.0,
+        "total30d": 84707108.0,
+        "total7d": 16070270.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Unichain",
+        "OP Mainnet",
+        "Base",
+        "Arbitrum",
+        "Polygon",
+        "Blast",
+        "Zora",
+        "World Chain",
+        "Ink",
+        "Soneium",
+        "Avalanche",
+        "BSC",
+        "Monad",
+        "X Layer",
+        "MegaETH",
+        "Robinhood Chain",
+        "Celo",
+        "Tempo",
+        "Arc",
+        "Elysium"
+      ],
+      "closed_daily_usd": 15582.0,
+      "current_7d_usd": 119093.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "5690",
+      "name": "Uniswap V4",
+      "notification_eligible": false,
+      "previous_7d_usd": 135214.0,
+      "prior_closed_daily_usd": 22586.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 13892.0,
+        "total30d": 832266.0,
+        "total7d": 119093.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 44693.0,
+      "current_7d_usd": 274947.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "5761",
+      "name": "Hyperliquid Spot Orderbook",
+      "notification_eligible": false,
+      "previous_7d_usd": 257257.0,
+      "prior_closed_daily_usd": 55686.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 44693.0,
+        "total30d": 2008070.0,
+        "total7d": 274947.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Sonic",
+        "Base",
+        "Ethereum",
+        "Arbitrum",
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 0.09,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "5796",
+      "name": "Lazy Summer Protocol",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.09,
+        "total7d": 0.09
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 3812.0,
+      "current_7d_usd": 18934.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6074",
+      "name": "LaunchLab",
+      "notification_eligible": false,
+      "previous_7d_usd": 12248.0,
+      "prior_closed_daily_usd": 5708.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 3812.0,
+        "total30d": 69838.0,
+        "total7d": 18934.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC"
+      ],
+      "closed_daily_usd": 737.0,
+      "current_7d_usd": 5833.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6179",
+      "name": "THENA INTEGRAL",
+      "notification_eligible": false,
+      "previous_7d_usd": 4514.0,
+      "prior_closed_daily_usd": 1164.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 737.0,
+        "total30d": 39343.0,
+        "total7d": 5833.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Near"
+      ],
+      "closed_daily_usd": 33863.0,
+      "current_7d_usd": 275792.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6225",
+      "name": "NEAR Intents",
+      "notification_eligible": false,
+      "previous_7d_usd": 453371.0,
+      "prior_closed_daily_usd": 44845.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 33863.0,
+        "total30d": 2077234.0,
+        "total7d": 275792.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 14.82,
+      "current_7d_usd": 7449.7,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6282",
+      "name": "BONK.fun Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": 3112.0,
+      "prior_closed_daily_usd": 12.84,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 25.46,
+        "total30d": 66089.7,
+        "total7d": 7449.7
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 5544.0,
+      "current_7d_usd": 41083.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6359",
+      "name": "SSV Network",
+      "notification_eligible": false,
+      "previous_7d_usd": 38346.0,
+      "prior_closed_daily_usd": 5982.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 6380.0,
+        "total30d": 173258.0,
+        "total7d": 41083.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Gnosis",
+        "Base",
+        "BSC",
+        "Polygon",
+        "Arbitrum",
+        "OP Mainnet",
+        "Plasma",
+        "Stellar",
+        "Arc",
+        "Citrea",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 4965.0,
+      "current_7d_usd": 5539.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "concentrated_latest_day"
+      ],
+      "id": "6402",
+      "name": "BIM Yield",
+      "notification_eligible": false,
+      "previous_7d_usd": 466.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 4965.0,
+        "total30d": 11513.0,
+        "total7d": 5539.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Arbitrum"
+      ],
+      "closed_daily_usd": 834.0,
+      "current_7d_usd": 9080.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6613",
+      "name": "Livepeer",
+      "notification_eligible": false,
+      "previous_7d_usd": 3760.0,
+      "prior_closed_daily_usd": 776.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 628.0,
+        "total30d": 24897.0,
+        "total7d": 9080.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC"
+      ],
+      "closed_daily_usd": 10687.0,
+      "current_7d_usd": 78222.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6643",
+      "name": "PancakeSwap Prediction",
+      "notification_eligible": false,
+      "previous_7d_usd": 56336.0,
+      "prior_closed_daily_usd": 11450.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 9632.0,
+        "total30d": 276229.0,
+        "total7d": 78222.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana",
+        "Base",
+        "Robinhood Chain",
+        "Arbitrum"
+      ],
+      "closed_daily_usd": 3746.0,
+      "current_7d_usd": 18868.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6675",
+      "name": "Collector Crypt",
+      "notification_eligible": false,
+      "previous_7d_usd": 14422.0,
+      "prior_closed_daily_usd": 5019.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 3563.0,
+        "total30d": 100854.0,
+        "total7d": 18868.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "BSC",
+        "Aster"
+      ],
+      "closed_daily_usd": 151774.0,
+      "current_7d_usd": 925725.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6735",
+      "name": "Aster Spot",
+      "notification_eligible": false,
+      "previous_7d_usd": 812193.0,
+      "prior_closed_daily_usd": 110574.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 154427.0,
+        "total30d": 3494208.0,
+        "total7d": 925725.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "zkLighter"
+      ],
+      "closed_daily_usd": 111933.0,
+      "current_7d_usd": 760129.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6751",
+      "name": "Lighter Perps",
+      "notification_eligible": false,
+      "previous_7d_usd": 552691.0,
+      "prior_closed_daily_usd": 132282.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 111933.0,
+        "total30d": 5749771.0,
+        "total7d": 760129.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Avalanche"
+      ],
+      "closed_daily_usd": 10659.0,
+      "current_7d_usd": 93775.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6854",
+      "name": "Pharaoh V3",
+      "notification_eligible": false,
+      "previous_7d_usd": 81812.0,
+      "prior_closed_daily_usd": 14019.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 11118.0,
+        "total30d": 484349.0,
+        "total7d": 93775.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 62094.0,
+      "current_7d_usd": 479425.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6893",
+      "name": "ORE Protocol",
+      "notification_eligible": false,
+      "previous_7d_usd": 510630.0,
+      "prior_closed_daily_usd": 78061.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 62094.0,
+        "total30d": 2072946.0,
+        "total7d": 479425.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "THORChain",
+        "Terra Classic",
+        "Ethereum",
+        "BSC",
+        "Bitcoin",
+        "Litecoin",
+        "Bitcoincash",
+        "CosmosHub",
+        "Doge",
+        "Avalanche",
+        "Polkadot",
+        "Dash",
+        "Arbitrum",
+        "Mayachain",
+        "Radix",
+        "Solana",
+        "Base",
+        "XRPL",
+        "Tron",
+        "Zcash",
+        "OP Mainnet",
+        "Near",
+        "Polygon",
+        "Monad",
+        "Sui",
+        "X Layer",
+        "Berachain",
+        "Gnosis",
+        "Starknet",
+        "Cardano",
+        "TON",
+        "Stellar",
+        "ALEO",
+        "Robinhood Chain",
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 8931.0,
+      "current_7d_usd": 42901.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "6941",
+      "name": "THORSwap",
+      "notification_eligible": false,
+      "previous_7d_usd": 47486.0,
+      "prior_closed_daily_usd": 8287.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 8931.0,
+        "total30d": 302700.0,
+        "total7d": 42901.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 2029.0,
+      "current_7d_usd": 20788.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7024",
+      "name": "GODL protocol",
+      "notification_eligible": false,
+      "previous_7d_usd": 14768.0,
+      "prior_closed_daily_usd": 2551.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 2029.0,
+        "total30d": 89332.0,
+        "total7d": 20788.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 15736.0,
+      "current_7d_usd": 111091.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7209",
+      "name": "nest CL",
+      "notification_eligible": false,
+      "previous_7d_usd": 87022.0,
+      "prior_closed_daily_usd": 19962.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 15736.0,
+        "total30d": 785310.0,
+        "total7d": 111091.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "TON"
+      ],
+      "closed_daily_usd": 27.0,
+      "current_7d_usd": 220.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7224",
+      "name": "GroypFi",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 103.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 27.0,
+        "total30d": 801.0,
+        "total7d": 220.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 25371.0,
+      "current_7d_usd": 171566.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7297",
+      "name": "GMX Solana",
+      "notification_eligible": false,
+      "previous_7d_usd": 304816.0,
+      "prior_closed_daily_usd": 40065.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 25371.0,
+        "total30d": 1586375.0,
+        "total7d": 171566.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Base",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 10180.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7340",
+      "name": "Bankr",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 5060.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 71132.0,
+        "total7d": 10180.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Base"
+      ],
+      "closed_daily_usd": 41615.0,
+      "current_7d_usd": 261696.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7891",
+      "name": "Venice",
+      "notification_eligible": false,
+      "previous_7d_usd": 278725.0,
+      "prior_closed_daily_usd": 39820.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 42227.0,
+        "total30d": 1564226.0,
+        "total7d": 261696.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 11819.0,
+      "current_7d_usd": 252920.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "7966",
+      "name": "Render Network BME",
+      "notification_eligible": false,
+      "previous_7d_usd": 134177.0,
+      "prior_closed_daily_usd": 46416.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 11669.0,
+        "total30d": 628665.0,
+        "total7d": 252920.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 4661.0,
+      "current_7d_usd": 29675.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8201",
+      "name": "SLVR",
+      "notification_eligible": false,
+      "previous_7d_usd": 22460.0,
+      "prior_closed_daily_usd": 4599.0,
+      "reasons": [
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 5665.0,
+        "total30d": 128088.0,
+        "total7d": 29675.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "incomplete_history"
+      ],
+      "id": "8237",
+      "name": "Pons V1",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 5840.0,
+        "total30d": 261021.0,
+        "total7d": 39022.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 14.0,
+      "current_7d_usd": 20.9,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8292",
+      "name": "Fake World Assets V1",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 14.0,
+        "total30d": 34.34,
+        "total7d": 20.9
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 46380.0,
+      "current_7d_usd": 180841.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8382",
+      "name": "Sat Rush",
+      "notification_eligible": false,
+      "previous_7d_usd": 3319.0,
+      "prior_closed_daily_usd": 41641.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 46380.0,
+        "total30d": 194597.0,
+        "total7d": 180841.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "incomplete_history"
+      ],
+      "id": "8450",
+      "name": "StonkFun",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 48102.0,
+        "total30d": 867797.0,
+        "total7d": 231120.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 661.0,
+      "current_7d_usd": 5054.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8651",
+      "name": "Kinetiq KNTQ",
+      "notification_eligible": false,
+      "previous_7d_usd": 2459.0,
+      "prior_closed_daily_usd": 1007.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 661.0,
+        "total30d": 28770.0,
+        "total7d": 5054.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Arc",
+        "OP Mainnet",
+        "Arbitrum",
+        "Ethereum",
+        "Robinhood Chain",
+        "Ink",
+        "Base",
+        "Elysium"
+      ],
+      "closed_daily_usd": 216310.0,
+      "current_7d_usd": 1568041.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8691",
+      "name": "Aero Slipstream",
+      "notification_eligible": false,
+      "previous_7d_usd": 1386212.0,
+      "prior_closed_daily_usd": 256094.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 204858.0,
+        "total30d": 7398086.0,
+        "total7d": 1568041.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 42.39,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8767",
+      "name": "Fake World Assets V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 20.82,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 3617.39,
+        "total7d": 42.39
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 6526.0,
+      "current_7d_usd": 39442.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8941",
+      "name": "Hyperliquid Outcomes",
+      "notification_eligible": false,
+      "previous_7d_usd": 38561.0,
+      "prior_closed_daily_usd": 4773.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 6526.0,
+        "total30d": 192189.0,
+        "total7d": 39442.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Off Chain"
+      ],
+      "closed_daily_usd": 19166.0,
+      "current_7d_usd": 179456.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9065",
+      "name": "Papertrade",
+      "notification_eligible": false,
+      "previous_7d_usd": 2609994.0,
+      "prior_closed_daily_usd": 28459.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 17801.0,
+        "total30d": 6485595.0,
+        "total7d": 179456.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 3674.0,
+      "current_7d_usd": 6733.38,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9169",
+      "name": "Sapling",
+      "notification_eligible": false,
+      "previous_7d_usd": 278.78999999999996,
+      "prior_closed_daily_usd": 2938.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 485.0,
+        "total30d": 8923.93,
+        "total7d": 6733.38
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ink",
+        "Arc",
+        "Ethereum",
+        "Arbitrum",
+        "Robinhood Chain",
+        "OP Mainnet",
+        "Base",
+        "Elysium"
+      ],
+      "closed_daily_usd": 5703.0,
+      "current_7d_usd": 48994.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9172",
+      "name": "Aero Basic",
+      "notification_eligible": false,
+      "previous_7d_usd": 41353.0,
+      "prior_closed_daily_usd": 7896.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 5273.0,
+        "total30d": 314029.0,
+        "total7d": 48994.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Hyperliquid L1"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": null,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "9180",
+      "name": "Hyperliquid Earn",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "rolling": {
+        "total24h": 0.0,
+        "total30d": 0.0,
+        "total7d": 0.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Robinhood Chain",
+        "Ink"
+      ],
+      "closed_daily_usd": 2512.0,
+      "current_7d_usd": 11845.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9322",
+      "name": "Quotrons",
+      "notification_eligible": false,
+      "previous_7d_usd": 7186.0,
+      "prior_closed_daily_usd": 753.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 2947.0,
+        "total30d": 22571.309999999998,
+        "total7d": 11845.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Base",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 7217.0,
+      "current_7d_usd": 179149.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9425",
+      "name": "wstO Vault",
+      "notification_eligible": false,
+      "previous_7d_usd": 17363.0,
+      "prior_closed_daily_usd": 47758.0,
+      "reasons": [
+        "daily_threshold",
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 10.65,
+        "total30d": 237474.0,
+        "total7d": 179149.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Elysium"
+      ],
+      "closed_daily_usd": 1754.0,
+      "current_7d_usd": 14128.0,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9511",
+      "name": "Eloscape",
+      "notification_eligible": false,
+      "previous_7d_usd": 7127.0,
+      "prior_closed_daily_usd": 1915.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 1820.0,
+        "total30d": 92064.0,
+        "total7d": 14128.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Starknet"
+      ],
+      "closed_daily_usd": 0.45,
+      "current_7d_usd": 1.21,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9619",
+      "name": "Qubyt Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.45,
+        "total30d": 1.21,
+        "total7d": 1.21
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ink"
+      ],
+      "closed_daily_usd": null,
+      "current_7d_usd": null,
+      "day": "2026-12-23",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "9711",
+      "name": "Octopad Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "rolling": {
+        "total24h": 17.26,
+        "total30d": 22.65,
+        "total7d": 22.65
+      },
+      "tier": "watch"
+    }
+  ],
+  "coverage": {
+    "complete_14d_protocols": 984,
+    "daily_window_end": "2026-12-23",
+    "daily_window_start": "2026-11-24",
+    "incomplete_14d_protocols": 406,
+    "metadata_protocols": 1454,
+    "product_protocols": 1390,
+    "scope": "Source metadata and observed daily history; missing protocol days are unknown",
+    "with_recent_daily_observation": 1058
+  },
+  "day": "2026-12-23",
+  "mode": "preview",
+  "observations": {
+    "1018": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1028": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1044": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1053": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1108": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "111": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1115": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "113": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "114": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1140": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "115": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "116": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "118": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1181": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "119": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1207": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "122": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1229": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1241": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1262": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "128": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1303": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1320": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1339": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1351": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1377": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1397": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1452": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "146": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1461": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1462": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1466": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "148": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "1494": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "150": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1544": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1546": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1554": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1568": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1581": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1584": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1594": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1599": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1635": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1642": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1660": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1700": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "172": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1738": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1765": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1773": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1788": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1792": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1807": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1812": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "182": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1823": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1883": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1895": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1896": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1918": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "1962": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1979": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "1995": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "202": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2038": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "204": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2076": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "212": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2139": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "214": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2169": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2179": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2197": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2198": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "220": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "2221": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2239": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "225": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2252": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2254": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "228": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2289": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2307": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2308": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2309": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2331": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2332": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2378": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2385": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2393": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2400": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2402": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2414": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2417": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2428": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2433": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2454": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "246": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2467": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2469": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2487": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "249": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2491": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2511": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2519": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2529": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2535": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2542": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2602": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2608": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2610": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2611": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2626": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2641": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2643": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2644": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2675": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2685": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2695": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "270": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "2706": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2727": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2760": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2769": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "277": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2776": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "278": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2792": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2822": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "283": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "2832": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2833": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2837": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2842": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2858": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2864": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2901": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2904": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2906": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2910": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "292": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2926": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2928": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2929": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2931": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2946": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2950": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2954": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2959": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2962": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2968": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2974": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2977": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2994": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2995": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "3005": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3032": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3038": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3041": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "306": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3060": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3083": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3096": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3106": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3107": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3180": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3181": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "3191": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3193": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3233": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3243": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3257": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "326": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3264": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "327": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3281": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3291": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3300": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3320": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3325": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3328": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3333": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3336": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3345": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3354": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3355": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3361": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3365": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3376": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3377": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3388": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "340": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3408": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3421": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3439": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3450": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3468": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "347": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3481": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3489": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3498": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3499": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3502": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3505": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3507": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3515": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3528": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3536": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3548": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "3564": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3572": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3575": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3602": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3620": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3667": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3672": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3693": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3711": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3722": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3723": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3758": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3770": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3790": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3791": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3792": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3801": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3853": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "3882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3883": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3888": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3905": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3908": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3912": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3914": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3921": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3933": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3944": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3946": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3973": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "398": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3982": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "3985": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4009": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4019": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4025": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4043": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "405": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4063": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4067": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4072": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4077": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4078": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4091": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4108": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "4109": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4116": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "412": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4133": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4146": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4154": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4215": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4227": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4249": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4257": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4274": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4285": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4287": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "429": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4295": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4304": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4321": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4333": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4339": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4366": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4367": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4368": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4371": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4372": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4373": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4376": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "438": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4411": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4420": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4429": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4432": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4448": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4449": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4455": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4457": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "447": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4473": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4477": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "449": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4512": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4518": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4524": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4553": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "458": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4580": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4582": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4583": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4606": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4620": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "467": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "468": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4691": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4705": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4720": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4721": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4725": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4727": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4734": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4741": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "475": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4752": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4794": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4812": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4821": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4822": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "483": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "484": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4860": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4863": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4867": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4871": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4879": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4881": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4888": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4915": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4916": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4921": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "494": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4959": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4977": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4978": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4988": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "4994": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "4996": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5006": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5010": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5016": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5035": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "504": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5044": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5046": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5061": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5065": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5066": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5097": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5131": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5139": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5158": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5181": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5199": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5223": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5241": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5272": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5280": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5286": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5294": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5295": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5298": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5307": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5309": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5312": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5317": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "534": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5344": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "535": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5350": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5369": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5381": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5391": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5392": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5424": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5432": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5446": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5472": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "5491": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5492": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5504": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5505": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5507": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5535": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5551": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5554": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5570": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5575": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5577": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5591": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5600": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5608": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5611": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5619": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5627": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5647": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5671": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5682": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5688": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5690": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5721": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5728": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5743": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5744": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5754": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5760": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5761": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5766": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "577": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5777": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5789": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5795": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5796": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "5798": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5807": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5836": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5837": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5865": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5867": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "587": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5871": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5876": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5880": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "589": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5907": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5921": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5934": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5936": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5940": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5948": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "595": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5954": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5963": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5964": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5966": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5970": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5982": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "5989": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6000": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6004": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6012": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6014": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6022": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6034": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6050": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6056": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6065": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6069": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6074": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6084": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6085": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6102": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6114": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6121": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6122": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6129": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "613": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6130": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6133": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6147": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6155": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6168": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6169": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6179": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6184": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6212": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6216": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6225": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6228": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6243": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6245": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6250": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6255": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "626": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6275": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6281": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6282": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6283": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6286": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6288": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6289": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6290": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6294": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6297": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6302": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6312": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6325": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6340": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6345": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6349": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6350": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6359": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6365": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6372": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6373": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6395": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6402": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6407": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6413": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6430": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6431": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6441": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6447": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6466": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6500": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6501": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6502": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6506": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6515": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6522": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6533": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6536": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6551": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6554": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "657": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6576": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6579": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6582": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6584": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "659": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6592": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6608": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6613": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6622": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6625": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6631": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6633": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6639": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6643": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6650": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6660": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6663": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6664": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6671": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6672": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6675": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6684": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6686": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6692": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6694": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6712": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6722": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6735": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6736": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6738": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6743": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6751": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "6753": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6760": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6765": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6790": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6795": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6798": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "680": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6809": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6821": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6824": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6825": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6826": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6840": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6853": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6854": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6865": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6866": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6869": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6880": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6889": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6892": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6893": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6907": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6919": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6924": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6926": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6933": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6937": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6940": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6941": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6945": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6947": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6974": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6976": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6983": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "6985": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7005": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7012": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7018": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7020": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7024": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "7041": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7051": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7064": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7077": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7088": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7100": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7122": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7125": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7130": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7141": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7144": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7158": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7167": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7183": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7188": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7209": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "7220": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7224": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "7244": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7261": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7270": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "728": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7297": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7298": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7307": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7340": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "7348": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7360": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7362": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7381": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7386": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7423": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7430": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7433": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7437": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7447": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7449": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7468": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7469": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7476": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7478": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7484": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7486": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7496": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7510": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7524": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7543": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7546": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7559": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7566": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7570": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7571": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7575": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7578": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7591": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7594": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7599": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7604": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7611": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7613": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7622": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7625": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7647": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7649": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7655": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7659": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7706": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7715": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7718": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7747": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7749": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7750": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7758": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7759": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7762": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7763": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7768": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7779": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7780": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7824": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7832": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7837": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7838": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7857": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7858": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7859": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7868": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7870": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7876": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7883": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7891": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7896": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7899": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7910": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7918": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7933": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7938": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "794": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7955": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7958": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7961": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7963": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "7966": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "799": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8009": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8010": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8022": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8027": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8034": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8036": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8037": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8043": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8044": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8057": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8058": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8067": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8105": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8109": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8113": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8123": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8158": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8161": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8173": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8196": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8198": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8200": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8201": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "8205": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8206": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8209": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8225": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8227": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8229": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8235": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8241": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8242": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8250": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8251": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8256": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8258": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8259": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8261": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8264": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8268": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8286": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8290": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8292": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "8295": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8296": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "831": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8310": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8311": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8313": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8318": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8339": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8345": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8348": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8350": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8356": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8366": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8379": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "8386": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8400": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8405": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8422": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8434": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8440": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8446": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8452": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8454": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8462": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8463": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8471": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8482": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8484": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8496": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8500": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8512": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8524": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8538": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "854": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "8559": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8571": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8573": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8577": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8579": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8582": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8584": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8590": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8602": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8612": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8619": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8629": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8631": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8634": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8651": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "8656": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8670": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8674": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8687": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8691": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8706": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8711": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8719": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8720": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8721": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8727": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8730": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8733": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8734": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8736": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8740": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8743": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8746": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8752": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8755": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8759": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8762": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8764": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8767": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "8768": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8775": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8790": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8797": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8802": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8814": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8821": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8824": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8827": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8838": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "885": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8857": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8858": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8878": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8880": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8882": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8884": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8890": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8893": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8897": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8898": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8915": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8930": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8931": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8932": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "894": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "8941": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "896": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "900": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9065": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9069": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9072": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9079": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9080": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9083": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9100": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9103": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "911": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9123": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9124": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9128": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9129": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9130": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9131": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9140": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9141": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9145": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9149": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9154": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9163": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9169": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "9172": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9182": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9183": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9186": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9188": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9190": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9194": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9205": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9207": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9208": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9228": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9233": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "924": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9244": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9258": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9262": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9263": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9296": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9313": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9319": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9320": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9322": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "9328": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9330": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9334": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9335": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9336": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9353": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9367": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9374": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9377": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9381": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9382": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9386": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9392": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9397": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9398": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9399": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9406": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9415": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9419": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9425": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "9426": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9427": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9432": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9446": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9452": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9460": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9476": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9494": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9511": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": true
+    },
+    "9513": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9516": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9519": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9520": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9528": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9531": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9533": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9534": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9536": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9556": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9563": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9578": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9581": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9586": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9590": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9592": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9614": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9619": {
+      "positive_after_zero_window": true,
+      "weekly_momentum": false
+    },
+    "9630": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9632": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9637": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "9652": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    }
+  },
+  "preview_events": [
+    {
+      "current_7d_usd": 442864.0,
+      "event_id": "906e57ea35f9f4ba2a638fdf8f556e481f990e6cf3631f838cbffdb3f16f902b",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "194",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 3698.0,
+      "event_id": "f9f305da4440149ca212b8c8626725f3af1a5ec908a171d792bfcb2f2f8ef346",
+      "first_period": "2026-12-23",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "3853",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 0.85,
+      "event_id": "d6c406c4d66cc9312ecfebb37c7b274774c3ddb72b1c92cee61debc6f0d58490",
+      "first_period": "2026-12-23",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "5472",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 78222.0,
+      "event_id": "912ea0a7740f63244b5a20df358a05ddda537f1a3acf9d4a80d05d74a9bf6ea4",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6643",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 18868.0,
+      "event_id": "020716f959096e932e07310e5ba0404ff6ed7b4aeefd3b91c626a336cf90d767",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "6675",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 10180.0,
+      "event_id": "0600283b79606772dafa080b2e21d2c2628eb69a4552b162bb8b0780104b4cef",
+      "first_period": "2026-12-23",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "7340",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 29675.0,
+      "event_id": "e3e65fd36ee421f8a8011241f38c04e7465502e288983f2aee9f453d794ca3ae",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8201",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 42.39,
+      "event_id": "faeadaddc5cfc3d3b0b44a7bce96dc674bd7a4a4bbe9144874b7d1d252092029",
+      "first_period": "2026-12-23",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "8767",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 6733.38,
+      "event_id": "18db65a030d8c9dc2b2754836d3c04d8872acecfb8002c9b6aa51fe3c450b1bf",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9169",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 11845.0,
+      "event_id": "40addada21f53d76198281fb6303b30bb4dda8eb0ae580e2def4410c911e100a",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9322",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 179149.0,
+      "event_id": "988bd0c6134400059efbbf44d4a96efaaf55b4973fe256edeccf30549ddd3be9",
+      "first_period": "2026-12-23",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "9425",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 1.21,
+      "event_id": "158105b48bcfd53263bc59c1151799631b48442ccef271a0b8fd58b073a210c5",
+      "first_period": "2026-12-23",
+      "kind": "positive_after_zero_window",
+      "notification_eligible": false,
+      "protocol_id": "9619",
+      "status": "preview_unverified"
+    }
+  ],
+  "source": "https://api.llama.fi/overview/fees?dataType=dailyHoldersRevenue"
 }
