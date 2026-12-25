@@ -1,6 +1,6 @@
 {
   "alerts_enabled": false,
-  "baseline_day": "2026-12-22",
+  "baseline_day": "2026-12-23",
   "candidates": [
     {
       "chains": [
@@ -26,25 +26,50 @@
         "Robinhood Chain",
         "Etherlink"
       ],
-      "closed_daily_usd": 123723.0,
-      "current_7d_usd": 295637.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 9369.0,
+      "current_7d_usd": 293156.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "3",
       "name": "Curve DEX",
       "notification_eligible": false,
-      "previous_7d_usd": 192563.0,
-      "prior_closed_daily_usd": 8843.0,
+      "previous_7d_usd": 190261.0,
+      "prior_closed_daily_usd": 123723.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 123358.0,
-        "total30d": 1360986.0,
-        "total7d": 295637.0
+        "total24h": 9242.0,
+        "total30d": 1356521.0,
+        "total7d": 293156.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 242258.0,
+      "current_7d_usd": 1699845.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "118",
+      "name": "Sky Lending",
+      "notification_eligible": false,
+      "previous_7d_usd": 1713339.0,
+      "prior_closed_daily_usd": 247500.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 242258.0,
+        "total30d": 9002412.0,
+        "total7d": 1699845.0
       },
       "tier": "very_strong"
     },
@@ -52,26 +77,25 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 247500.0,
-      "current_7d_usd": 1707894.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 637.0,
+      "current_7d_usd": 4144.61,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
-      "id": "118",
-      "name": "Sky Lending",
+      "id": "122",
+      "name": "Nexus Mutual Insurance",
       "notification_eligible": false,
-      "previous_7d_usd": 1702384.0,
-      "prior_closed_daily_usd": 244494.0,
+      "previous_7d_usd": 3139.62,
+      "prior_closed_daily_usd": 1216.0,
       "reasons": [
-        "daily_threshold",
-        "rolling_watch"
+        "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 247500.0,
-        "total30d": 9730205.0,
-        "total7d": 1707894.0
+        "total24h": 637.0,
+        "total30d": 33449.56,
+        "total7d": 4144.61
       },
-      "tier": "very_strong"
+      "tier": "watch"
     },
     {
       "chains": [
@@ -83,25 +107,25 @@
         "Polygon",
         "Ethereum"
       ],
-      "closed_daily_usd": 33584.0,
-      "current_7d_usd": 224743.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 31268.0,
+      "current_7d_usd": 230162.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "148",
       "name": "Tornado Cash",
       "notification_eligible": false,
-      "previous_7d_usd": 116526.0,
-      "prior_closed_daily_usd": 45085.0,
+      "previous_7d_usd": 112803.0,
+      "prior_closed_daily_usd": 33584.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 31597.0,
-        "total30d": 597601.0,
-        "total7d": 224743.0
+        "total24h": 28442.0,
+        "total30d": 618062.0,
+        "total7d": 230162.0
       },
       "tier": "strong"
     },
@@ -119,125 +143,74 @@
         "Monad",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 35348.0,
-      "current_7d_usd": 442864.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 60498.0,
+      "current_7d_usd": 290638.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "194",
       "name": "PancakeSwap AMM",
       "notification_eligible": false,
-      "previous_7d_usd": 227892.0,
-      "prior_closed_daily_usd": 53262.0,
+      "previous_7d_usd": 403660.0,
+      "prior_closed_daily_usd": 35348.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 35348.0,
-        "total30d": 1254627.0,
-        "total7d": 442864.0
+        "total24h": 60498.0,
+        "total30d": 1209067.0,
+        "total7d": 290638.0
       },
-      "tier": "strong"
+      "tier": "very_strong"
     },
     {
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 22918.0,
-      "current_7d_usd": 134936.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 18927.0,
+      "current_7d_usd": 131556.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "214",
       "name": "Raydium AMM",
       "notification_eligible": false,
-      "previous_7d_usd": 132154.0,
-      "prior_closed_daily_usd": 22929.0,
+      "previous_7d_usd": 131918.0,
+      "prior_closed_daily_usd": 22918.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 20374.0,
-        "total30d": 688034.0,
-        "total7d": 134936.0
+        "total24h": 17567.0,
+        "total30d": 682983.0,
+        "total7d": 131556.0
       },
       "tier": "strong"
-    },
-    {
-      "chains": [
-        "Ethereum",
-        "Base",
-        "OP Mainnet"
-      ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 4191.0,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "220",
-      "name": "Vesper V1",
-      "notification_eligible": false,
-      "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
-      "reasons": [
-        "positive_after_zero_window"
-      ],
-      "rolling": {
-        "total24h": 0.0,
-        "total30d": 4191.0,
-        "total7d": 4191.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Ethereum"
-      ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 3839.1,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "270",
-      "name": "Liquity V1",
-      "notification_eligible": false,
-      "previous_7d_usd": 2461.0,
-      "prior_closed_daily_usd": 5.1,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "rolling": {
-        "total24h": 0.0,
-        "total30d": 16834.1,
-        "total7d": 3839.1
-      },
-      "tier": "watch"
     },
     {
       "chains": [
         "Solana",
         "Eclipse"
       ],
-      "closed_daily_usd": 1873.0,
-      "current_7d_usd": 11789.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 1743.0,
+      "current_7d_usd": 12170.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "283",
       "name": "Orca DEX",
       "notification_eligible": false,
-      "previous_7d_usd": 8998.0,
-      "prior_closed_daily_usd": 2252.0,
+      "previous_7d_usd": 8688.0,
+      "prior_closed_daily_usd": 1873.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 1630.0,
-        "total30d": 54450.0,
-        "total7d": 11789.0
+        "total24h": 1777.0,
+        "total30d": 54766.0,
+        "total7d": 12170.0
       },
       "tier": "watch"
     },
@@ -245,47 +218,49 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 2510.0,
-      "current_7d_usd": 141933.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 1487.0,
+      "current_7d_usd": 142007.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "319",
       "name": "Convex Finance",
       "notification_eligible": false,
-      "previous_7d_usd": 17203.0,
-      "prior_closed_daily_usd": 128344.0,
+      "previous_7d_usd": 17075.0,
+      "prior_closed_daily_usd": 2510.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 2619.0,
-        "total30d": 456477.0,
-        "total7d": 141933.0
+        "total24h": 1483.0,
+        "total30d": 314512.0,
+        "total7d": 142007.0
       },
       "tier": "watch"
     },
     {
       "chains": [
-        "MultiversX"
+        "Ethereum"
       ],
-      "closed_daily_usd": 164.0,
-      "current_7d_usd": 2651.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 7279.0,
+      "current_7d_usd": 11659.26,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
-      "id": "854",
-      "name": "xExchange",
+      "id": "900",
+      "name": "Rocket Pool",
       "notification_eligible": false,
-      "previous_7d_usd": 653.0,
-      "prior_closed_daily_usd": 221.0,
+      "previous_7d_usd": 4521.87,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
-        "weekly_momentum"
+        "daily_threshold",
+        "weekly_momentum",
+        "rolling_watch"
       ],
       "rolling": {
-        "total24h": 97.0,
-        "total30d": 6103.0,
-        "total7d": 2651.0
+        "total24h": 7381.0,
+        "total30d": 21093.96,
+        "total7d": 11659.26
       },
       "tier": "watch"
     },
@@ -327,24 +302,24 @@
         "Tempo",
         "MegaETH"
       ],
-      "closed_daily_usd": 17753.0,
-      "current_7d_usd": 124682.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 17809.0,
+      "current_7d_usd": 124979.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "1462",
       "name": "deBridge",
       "notification_eligible": false,
-      "previous_7d_usd": 111996.0,
-      "prior_closed_daily_usd": 17859.0,
+      "previous_7d_usd": 125521.0,
+      "prior_closed_daily_usd": 17753.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 17753.0,
-        "total30d": 408099.0,
-        "total7d": 124682.0
+        "total24h": 17809.0,
+        "total30d": 412311.0,
+        "total7d": 124979.0
       },
       "tier": "strong"
     },
@@ -368,23 +343,24 @@
         "Arc",
         "Elysium"
       ],
-      "closed_daily_usd": 6651.0,
-      "current_7d_usd": 63907.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 8360.0,
+      "current_7d_usd": 58296.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "2197",
       "name": "Uniswap V2",
       "notification_eligible": false,
-      "previous_7d_usd": 63443.0,
-      "prior_closed_daily_usd": 6775.0,
+      "previous_7d_usd": 70977.0,
+      "prior_closed_daily_usd": 6651.0,
       "reasons": [
-        "daily_threshold"
+        "daily_threshold",
+        "rolling_watch"
       ],
       "rolling": {
-        "total24h": 4013.0,
-        "total30d": 346908.0,
-        "total7d": 63907.0
+        "total24h": 8360.0,
+        "total30d": 346660.0,
+        "total7d": 58296.0
       },
       "tier": "watch"
     },
@@ -439,24 +415,24 @@
         "Redbelly",
         "Elysium"
       ],
-      "closed_daily_usd": 123510.0,
-      "current_7d_usd": 836259.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 130602.0,
+      "current_7d_usd": 829086.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "2198",
       "name": "Uniswap V3",
       "notification_eligible": false,
-      "previous_7d_usd": 727821.0,
-      "prior_closed_daily_usd": 150904.0,
+      "previous_7d_usd": 738992.0,
+      "prior_closed_daily_usd": 123510.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 95488.0,
-        "total30d": 5032854.0,
-        "total7d": 836259.0
+        "total24h": 132116.0,
+        "total30d": 5028395.0,
+        "total7d": 829086.0
       },
       "tier": "very_strong"
     },
@@ -474,24 +450,24 @@
         "Monad",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 19397.0,
-      "current_7d_usd": 145489.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 18083.0,
+      "current_7d_usd": 134835.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "2769",
       "name": "PancakeSwap AMM V3",
       "notification_eligible": false,
-      "previous_7d_usd": 163013.0,
-      "prior_closed_daily_usd": 24127.0,
+      "previous_7d_usd": 164968.0,
+      "prior_closed_daily_usd": 19397.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 19397.0,
-        "total30d": 837804.0,
-        "total7d": 145489.0
+        "total24h": 18083.0,
+        "total30d": 823264.0,
+        "total7d": 134835.0
       },
       "tier": "strong"
     },
@@ -499,23 +475,23 @@
       "chains": [
         "Tron"
       ],
-      "closed_daily_usd": 691.0,
-      "current_7d_usd": 8474.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 697.0,
+      "current_7d_usd": 8469.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "3005",
       "name": "SUNSwap V2",
       "notification_eligible": false,
-      "previous_7d_usd": 6051.0,
-      "prior_closed_daily_usd": 869.0,
+      "previous_7d_usd": 6330.0,
+      "prior_closed_daily_usd": 691.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 691.0,
-        "total30d": 42862.0,
-        "total7d": 8474.0
+        "total24h": 697.0,
+        "total30d": 42903.0,
+        "total7d": 8469.0
       },
       "tier": "watch"
     },
@@ -525,49 +501,24 @@
         "Avalanche",
         "MegaETH"
       ],
-      "closed_daily_usd": 8719.0,
-      "current_7d_usd": 50911.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 5594.0,
+      "current_7d_usd": 50967.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "3365",
       "name": "GMX EVM",
       "notification_eligible": false,
-      "previous_7d_usd": 58715.0,
-      "prior_closed_daily_usd": 14290.0,
+      "previous_7d_usd": 56368.0,
+      "prior_closed_daily_usd": 8719.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 6476.0,
-        "total30d": 310967.0,
-        "total7d": 50911.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Manta",
-        "WEMIX3.0"
-      ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 1156.0,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "3548",
-      "name": "Shoebill V2",
-      "notification_eligible": false,
-      "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
-      "reasons": [
-        "positive_after_zero_window"
-      ],
-      "rolling": {
-        "total24h": 0.0,
-        "total30d": 1156.0,
-        "total7d": 1156.0
+        "total24h": 5629.0,
+        "total30d": 311340.0,
+        "total7d": 50967.0
       },
       "tier": "watch"
     },
@@ -575,96 +526,256 @@
       "chains": [
         "Chainflip"
       ],
-      "closed_daily_usd": 1570.0,
-      "current_7d_usd": 3698.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 4652.0,
+      "current_7d_usd": 8350.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "3853",
       "name": "Chainflip AMM",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 2064.0,
+      "prior_closed_daily_usd": 1570.0,
       "reasons": [
-        "positive_after_zero_window"
+        "positive_after_zero_window",
+        "rolling_watch"
       ],
       "rolling": {
-        "total24h": 3645.0,
-        "total30d": 3698.0,
-        "total7d": 3698.0
+        "total24h": 7620.0,
+        "total30d": 8350.0,
+        "total7d": 8350.0
       },
       "tier": "watch"
     },
     {
       "chains": [
-        "Base"
+        "Ethereum"
       ],
-      "closed_daily_usd": 1614.0,
-      "current_7d_usd": 30335.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 1134268.0,
+      "current_7d_usd": 1134268.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "4108",
-      "name": "Veranta",
-      "notification_eligible": false,
-      "previous_7d_usd": 10519.0,
-      "prior_closed_daily_usd": 1795.0,
-      "reasons": [
-        "weekly_momentum"
+      "flags": [
+        "concentrated_latest_day"
       ],
-      "rolling": {
-        "total24h": 1614.0,
-        "total30d": 112709.0,
-        "total7d": 30335.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Solana"
-      ],
-      "closed_daily_usd": 462520.0,
-      "current_7d_usd": 2996417.0,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "4449",
-      "name": "pump.fun",
+      "id": "3905",
+      "name": "Chainlink Staking",
       "notification_eligible": false,
-      "previous_7d_usd": 3157311.0,
-      "prior_closed_daily_usd": 425333.0,
+      "previous_7d_usd": 1157264.0,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 462520.0,
-        "total30d": 13674861.0,
-        "total7d": 2996417.0
+        "total24h": 1134268.0,
+        "total30d": 5679856.0,
+        "total7d": 1134268.0
       },
       "tier": "very_strong"
     },
     {
       "chains": [
+        "Base"
+      ],
+      "closed_daily_usd": 920.0,
+      "current_7d_usd": 29401.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4108",
+      "name": "Veranta",
+      "notification_eligible": false,
+      "previous_7d_usd": 11218.0,
+      "prior_closed_daily_usd": 1614.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 920.0,
+        "total30d": 107666.0,
+        "total7d": 29401.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Polygon",
+        "Solana"
+      ],
+      "closed_daily_usd": 32313.0,
+      "current_7d_usd": 137010.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4304",
+      "name": "Geodnet",
+      "notification_eligible": false,
+      "previous_7d_usd": 142549.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 32313.0,
+        "total30d": 668256.0,
+        "total7d": 137010.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 464279.0,
+      "current_7d_usd": 2975936.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4449",
+      "name": "pump.fun",
+      "notification_eligible": false,
+      "previous_7d_usd": 3167738.0,
+      "prior_closed_daily_usd": 462520.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 464279.0,
+        "total30d": 13571588.0,
+        "total7d": 2975936.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Base",
+        "Unichain",
+        "OP Mainnet",
+        "Robinhood Chain"
+      ],
+      "closed_daily_usd": 0.86,
+      "current_7d_usd": 0.86,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "concentrated_latest_day"
+      ],
+      "id": "4455",
+      "name": "Arcadia V2",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.86,
+        "total30d": 1.4500000000000002,
+        "total7d": 0.86
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "Arbitrum"
+      ],
+      "closed_daily_usd": 5601.0,
+      "current_7d_usd": 29545.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "4822",
+      "name": "Apex Omni",
+      "notification_eligible": false,
+      "previous_7d_usd": 33411.0,
+      "prior_closed_daily_usd": 4370.0,
+      "reasons": [
+        "daily_threshold",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 5601.0,
+        "total30d": 281900.0,
+        "total7d": 29545.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Ethereum",
+        "BSC",
+        "Avalanche",
+        "Polygon",
+        "Arbitrum",
+        "OP Mainnet",
+        "Metis",
+        "Linea",
+        "Mantle",
+        "Base",
+        "Kava",
+        "Scroll",
+        "Aurora",
+        "Unichain",
+        "Abstract",
+        "Gnosis",
+        "LightLink",
+        "Sonic",
+        "Hemi",
+        "Soneium",
+        "Manta",
+        "Sei",
+        "Swellchain",
+        "CORE",
+        "Doma"
+      ],
+      "closed_daily_usd": 653.0,
+      "current_7d_usd": null,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "incomplete_history",
+        "no_prior_coverage"
+      ],
+      "id": "4831",
+      "name": "Stargate V2",
+      "notification_eligible": false,
+      "previous_7d_usd": null,
+      "prior_closed_daily_usd": null,
+      "reasons": [
+        "new_listing_unconfirmed"
+      ],
+      "rolling": {
+        "total24h": 438.0,
+        "total30d": 653.0,
+        "total7d": 653.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
         "TON"
       ],
-      "closed_daily_usd": 1.0,
-      "current_7d_usd": 4.63,
-      "day": "2026-12-23",
+      "closed_daily_usd": 0.86,
+      "current_7d_usd": 5.49,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "4988",
       "name": "JVault",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 1.51,
+      "prior_closed_daily_usd": 1.0,
       "reasons": [
         "positive_after_zero_window"
       ],
       "rolling": {
-        "total24h": 1.0,
-        "total30d": 15.839999999999998,
-        "total7d": 4.63
+        "total24h": 0.86,
+        "total30d": 16.7,
+        "total7d": 5.49
       },
       "tier": "watch"
     },
@@ -674,14 +785,14 @@
       ],
       "closed_daily_usd": 0.0,
       "current_7d_usd": 0.85,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "5472",
       "name": "Hermes V2",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.01,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
         "positive_after_zero_window"
       ],
@@ -696,24 +807,24 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 2197138.0,
-      "current_7d_usd": 16070270.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 2176882.0,
+      "current_7d_usd": 15469831.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "5507",
       "name": "Hyperliquid Perps",
       "notification_eligible": false,
-      "previous_7d_usd": 14581768.0,
-      "prior_closed_daily_usd": 3149363.0,
+      "previous_7d_usd": 15052732.0,
+      "prior_closed_daily_usd": 2197138.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 2197138.0,
-        "total30d": 84707108.0,
-        "total7d": 16070270.0
+        "total24h": 2176882.0,
+        "total30d": 84385685.0,
+        "total7d": 15469831.0
       },
       "tier": "very_strong"
     },
@@ -741,24 +852,24 @@
         "Arc",
         "Elysium"
       ],
-      "closed_daily_usd": 15582.0,
-      "current_7d_usd": 119093.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 20823.0,
+      "current_7d_usd": 113211.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "5690",
       "name": "Uniswap V4",
       "notification_eligible": false,
-      "previous_7d_usd": 135214.0,
-      "prior_closed_daily_usd": 22586.0,
+      "previous_7d_usd": 140650.0,
+      "prior_closed_daily_usd": 15582.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 13892.0,
-        "total30d": 832266.0,
-        "total7d": 119093.0
+        "total24h": 19624.0,
+        "total30d": 835046.0,
+        "total7d": 113211.0
       },
       "tier": "strong"
     },
@@ -766,24 +877,24 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 44693.0,
-      "current_7d_usd": 274947.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 72802.0,
+      "current_7d_usd": 297130.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "5761",
       "name": "Hyperliquid Spot Orderbook",
       "notification_eligible": false,
-      "previous_7d_usd": 257257.0,
-      "prior_closed_daily_usd": 55686.0,
+      "previous_7d_usd": 266813.0,
+      "prior_closed_daily_usd": 44693.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 44693.0,
-        "total30d": 2008070.0,
-        "total7d": 274947.0
+        "total24h": 72802.0,
+        "total30d": 2033077.0,
+        "total7d": 297130.0
       },
       "tier": "very_strong"
     },
@@ -797,7 +908,7 @@
       ],
       "closed_daily_usd": 0.0,
       "current_7d_usd": 0.09,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "5796",
@@ -819,23 +930,23 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 3812.0,
-      "current_7d_usd": 18934.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 2816.0,
+      "current_7d_usd": 19039.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6074",
       "name": "LaunchLab",
       "notification_eligible": false,
-      "previous_7d_usd": 12248.0,
-      "prior_closed_daily_usd": 5708.0,
+      "previous_7d_usd": 13434.0,
+      "prior_closed_daily_usd": 3812.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 3812.0,
-        "total30d": 69838.0,
-        "total7d": 18934.0
+        "total24h": 2816.0,
+        "total30d": 71092.0,
+        "total7d": 19039.0
       },
       "tier": "watch"
     },
@@ -843,23 +954,23 @@
       "chains": [
         "BSC"
       ],
-      "closed_daily_usd": 737.0,
-      "current_7d_usd": 5833.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 943.0,
+      "current_7d_usd": 6033.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6179",
       "name": "THENA INTEGRAL",
       "notification_eligible": false,
-      "previous_7d_usd": 4514.0,
-      "prior_closed_daily_usd": 1164.0,
+      "previous_7d_usd": 4410.0,
+      "prior_closed_daily_usd": 737.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 737.0,
-        "total30d": 39343.0,
-        "total7d": 5833.0
+        "total24h": 943.0,
+        "total30d": 39598.0,
+        "total7d": 6033.0
       },
       "tier": "watch"
     },
@@ -867,73 +978,49 @@
       "chains": [
         "Near"
       ],
-      "closed_daily_usd": 33863.0,
-      "current_7d_usd": 275792.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 43952.0,
+      "current_7d_usd": 253619.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6225",
       "name": "NEAR Intents",
       "notification_eligible": false,
-      "previous_7d_usd": 453371.0,
-      "prior_closed_daily_usd": 44845.0,
+      "previous_7d_usd": 465798.0,
+      "prior_closed_daily_usd": 33863.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 33863.0,
-        "total30d": 2077234.0,
-        "total7d": 275792.0
+        "total24h": 43952.0,
+        "total30d": 2069854.0,
+        "total7d": 253619.0
       },
-      "tier": "strong"
-    },
-    {
-      "chains": [
-        "Solana"
-      ],
-      "closed_daily_usd": 14.82,
-      "current_7d_usd": 7449.7,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "6282",
-      "name": "BONK.fun Launchpad",
-      "notification_eligible": false,
-      "previous_7d_usd": 3112.0,
-      "prior_closed_daily_usd": 12.84,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "rolling": {
-        "total24h": 25.46,
-        "total30d": 66089.7,
-        "total7d": 7449.7
-      },
-      "tier": "watch"
+      "tier": "very_strong"
     },
     {
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 5544.0,
-      "current_7d_usd": 41083.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 6877.0,
+      "current_7d_usd": 42741.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6359",
       "name": "SSV Network",
       "notification_eligible": false,
-      "previous_7d_usd": 38346.0,
-      "prior_closed_daily_usd": 5982.0,
+      "previous_7d_usd": 38095.0,
+      "prior_closed_daily_usd": 5544.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 6380.0,
-        "total30d": 173258.0,
-        "total7d": 41083.0
+        "total24h": 6882.0,
+        "total30d": 174429.0,
+        "total7d": 42741.0
       },
       "tier": "watch"
     },
@@ -952,25 +1039,23 @@
         "Citrea",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 4965.0,
-      "current_7d_usd": 5539.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 5063.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [
-        "concentrated_latest_day"
-      ],
+      "flags": [],
       "id": "6402",
       "name": "BIM Yield",
       "notification_eligible": false,
-      "previous_7d_usd": 466.0,
-      "prior_closed_daily_usd": 0.0,
+      "previous_7d_usd": 714.0,
+      "prior_closed_daily_usd": 4965.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 4965.0,
-        "total30d": 11513.0,
-        "total7d": 5539.0
+        "total24h": 0.0,
+        "total30d": 11464.0,
+        "total7d": 5063.0
       },
       "tier": "watch"
     },
@@ -978,23 +1063,23 @@
       "chains": [
         "Arbitrum"
       ],
-      "closed_daily_usd": 834.0,
-      "current_7d_usd": 9080.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 535.0,
+      "current_7d_usd": 9119.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6613",
       "name": "Livepeer",
       "notification_eligible": false,
-      "previous_7d_usd": 3760.0,
-      "prior_closed_daily_usd": 776.0,
+      "previous_7d_usd": 3532.0,
+      "prior_closed_daily_usd": 834.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 628.0,
-        "total30d": 24897.0,
-        "total7d": 9080.0
+        "total24h": 465.0,
+        "total30d": 25091.0,
+        "total7d": 9119.0
       },
       "tier": "watch"
     },
@@ -1002,25 +1087,25 @@
       "chains": [
         "BSC"
       ],
-      "closed_daily_usd": 10687.0,
-      "current_7d_usd": 78222.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 12578.0,
+      "current_7d_usd": 78253.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6643",
       "name": "PancakeSwap Prediction",
       "notification_eligible": false,
-      "previous_7d_usd": 56336.0,
-      "prior_closed_daily_usd": 11450.0,
+      "previous_7d_usd": 62022.0,
+      "prior_closed_daily_usd": 10687.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 9632.0,
-        "total30d": 276229.0,
-        "total7d": 78222.0
+        "total24h": 13447.0,
+        "total30d": 282762.0,
+        "total7d": 78253.0
       },
       "tier": "watch"
     },
@@ -1031,23 +1116,23 @@
         "Robinhood Chain",
         "Arbitrum"
       ],
-      "closed_daily_usd": 3746.0,
-      "current_7d_usd": 18868.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 1946.0,
+      "current_7d_usd": 20814.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6675",
       "name": "Collector Crypt",
       "notification_eligible": false,
-      "previous_7d_usd": 14422.0,
-      "prior_closed_daily_usd": 5019.0,
+      "previous_7d_usd": 12041.0,
+      "prior_closed_daily_usd": 3746.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 3563.0,
-        "total30d": 100854.0,
-        "total7d": 18868.0
+        "total24h": 1872.0,
+        "total30d": 102800.0,
+        "total7d": 20814.0
       },
       "tier": "watch"
     },
@@ -1056,24 +1141,24 @@
         "BSC",
         "Aster"
       ],
-      "closed_daily_usd": 151774.0,
-      "current_7d_usd": 925725.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 137098.0,
+      "current_7d_usd": 912161.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6735",
       "name": "Aster Spot",
       "notification_eligible": false,
-      "previous_7d_usd": 812193.0,
-      "prior_closed_daily_usd": 110574.0,
+      "previous_7d_usd": 790842.0,
+      "prior_closed_daily_usd": 151774.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 154427.0,
-        "total30d": 3494208.0,
-        "total7d": 925725.0
+        "total24h": 133929.0,
+        "total30d": 3513634.0,
+        "total7d": 912161.0
       },
       "tier": "very_strong"
     },
@@ -1081,25 +1166,53 @@
       "chains": [
         "zkLighter"
       ],
-      "closed_daily_usd": 111933.0,
-      "current_7d_usd": 760129.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 119455.0,
+      "current_7d_usd": 759177.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6751",
       "name": "Lighter Perps",
       "notification_eligible": false,
-      "previous_7d_usd": 552691.0,
-      "prior_closed_daily_usd": 132282.0,
+      "previous_7d_usd": 559872.0,
+      "prior_closed_daily_usd": 111933.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 111933.0,
-        "total30d": 5749771.0,
-        "total7d": 760129.0
+        "total24h": 119455.0,
+        "total30d": 5768800.0,
+        "total7d": 759177.0
+      },
+      "tier": "very_strong"
+    },
+    {
+      "chains": [
+        "Ethereum"
+      ],
+      "closed_daily_usd": 103308.0,
+      "current_7d_usd": 103308.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [
+        "concentrated_latest_day"
+      ],
+      "id": "6826",
+      "name": "Grvt Perps",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
+      "reasons": [
+        "daily_threshold",
+        "positive_after_zero_window",
+        "rolling_watch"
+      ],
+      "rolling": {
+        "total24h": 103308.0,
+        "total30d": 103308.0,
+        "total7d": 103308.0
       },
       "tier": "very_strong"
     },
@@ -1107,24 +1220,24 @@
       "chains": [
         "Avalanche"
       ],
-      "closed_daily_usd": 10659.0,
-      "current_7d_usd": 93775.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 14186.0,
+      "current_7d_usd": 90306.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6854",
       "name": "Pharaoh V3",
       "notification_eligible": false,
-      "previous_7d_usd": 81812.0,
-      "prior_closed_daily_usd": 14019.0,
+      "previous_7d_usd": 85973.0,
+      "prior_closed_daily_usd": 10659.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 11118.0,
-        "total30d": 484349.0,
-        "total7d": 93775.0
+        "total24h": 13988.0,
+        "total30d": 481109.0,
+        "total7d": 90306.0
       },
       "tier": "watch"
     },
@@ -1132,83 +1245,48 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 62094.0,
-      "current_7d_usd": 479425.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 77462.0,
+      "current_7d_usd": 486010.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "6893",
       "name": "ORE Protocol",
       "notification_eligible": false,
-      "previous_7d_usd": 510630.0,
-      "prior_closed_daily_usd": 78061.0,
+      "previous_7d_usd": 517946.0,
+      "prior_closed_daily_usd": 62094.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 62094.0,
-        "total30d": 2072946.0,
-        "total7d": 479425.0
+        "total24h": 77462.0,
+        "total30d": 2081302.0,
+        "total7d": 486010.0
       },
       "tier": "very_strong"
     },
     {
       "chains": [
-        "THORChain",
-        "Terra Classic",
-        "Ethereum",
-        "BSC",
-        "Bitcoin",
-        "Litecoin",
-        "Bitcoincash",
-        "CosmosHub",
-        "Doge",
-        "Avalanche",
-        "Polkadot",
-        "Dash",
-        "Arbitrum",
-        "Mayachain",
-        "Radix",
-        "Solana",
-        "Base",
-        "XRPL",
-        "Tron",
-        "Zcash",
-        "OP Mainnet",
-        "Near",
-        "Polygon",
-        "Monad",
-        "Sui",
-        "X Layer",
-        "Berachain",
-        "Gnosis",
-        "Starknet",
-        "Cardano",
-        "TON",
-        "Stellar",
-        "ALEO",
-        "Robinhood Chain",
-        "Hyperliquid L1"
+        "Monad"
       ],
-      "closed_daily_usd": 8931.0,
-      "current_7d_usd": 42901.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 73.94,
+      "current_7d_usd": 3917.27,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
-      "id": "6941",
-      "name": "THORSwap",
+      "id": "7005",
+      "name": "Neverland",
       "notification_eligible": false,
-      "previous_7d_usd": 47486.0,
-      "prior_closed_daily_usd": 8287.0,
+      "previous_7d_usd": 2826.25,
+      "prior_closed_daily_usd": 1554.0,
       "reasons": [
-        "daily_threshold",
-        "rolling_watch"
+        "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 8931.0,
-        "total30d": 302700.0,
-        "total7d": 42901.0
+        "total24h": 135.0,
+        "total30d": 18126.249999999996,
+        "total7d": 3917.27
       },
       "tier": "watch"
     },
@@ -1216,23 +1294,23 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 2029.0,
-      "current_7d_usd": 20788.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 3410.0,
+      "current_7d_usd": 21523.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "7024",
       "name": "GODL protocol",
       "notification_eligible": false,
-      "previous_7d_usd": 14768.0,
-      "prior_closed_daily_usd": 2551.0,
+      "previous_7d_usd": 15749.0,
+      "prior_closed_daily_usd": 2029.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 2029.0,
-        "total30d": 89332.0,
-        "total7d": 20788.0
+        "total24h": 3410.0,
+        "total30d": 89677.0,
+        "total7d": 21523.0
       },
       "tier": "watch"
     },
@@ -1240,47 +1318,46 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 15736.0,
-      "current_7d_usd": 111091.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 11325.0,
+      "current_7d_usd": 106273.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "7209",
       "name": "nest CL",
       "notification_eligible": false,
-      "previous_7d_usd": 87022.0,
-      "prior_closed_daily_usd": 19962.0,
+      "previous_7d_usd": 87790.0,
+      "prior_closed_daily_usd": 15736.0,
       "reasons": [
         "daily_threshold",
-        "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 15736.0,
-        "total30d": 785310.0,
-        "total7d": 111091.0
+        "total24h": 11325.0,
+        "total30d": 776476.0,
+        "total7d": 106273.0
       },
-      "tier": "strong"
+      "tier": "watch"
     },
     {
       "chains": [
         "TON"
       ],
-      "closed_daily_usd": 27.0,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 220.0,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "7224",
       "name": "GroypFi",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 103.0,
+      "prior_closed_daily_usd": 27.0,
       "reasons": [
         "positive_after_zero_window"
       ],
       "rolling": {
-        "total24h": 27.0,
+        "total24h": 0.0,
         "total30d": 801.0,
         "total7d": 220.0
       },
@@ -1290,49 +1367,52 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 25371.0,
-      "current_7d_usd": 171566.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 30099.0,
+      "current_7d_usd": 171211.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "7297",
       "name": "GMX Solana",
       "notification_eligible": false,
-      "previous_7d_usd": 304816.0,
-      "prior_closed_daily_usd": 40065.0,
+      "previous_7d_usd": 273155.0,
+      "prior_closed_daily_usd": 25371.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 25371.0,
-        "total30d": 1586375.0,
-        "total7d": 171566.0
+        "total24h": 30099.0,
+        "total30d": 1543394.0,
+        "total7d": 171211.0
       },
       "tier": "strong"
     },
     {
       "chains": [
+        "BSC",
+        "Arc",
+        "Ethereum",
         "Base",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": 10180.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 670.0,
+      "current_7d_usd": 4160.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
-      "id": "7340",
-      "name": "Bankr",
+      "id": "7882",
+      "name": "Topaz CL",
       "notification_eligible": false,
-      "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 5060.0,
+      "previous_7d_usd": 2901.0,
+      "prior_closed_daily_usd": 802.0,
       "reasons": [
-        "positive_after_zero_window"
+        "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 0.0,
-        "total30d": 71132.0,
-        "total7d": 10180.0
+        "total24h": 674.0,
+        "total30d": 24167.0,
+        "total7d": 4160.0
       },
       "tier": "watch"
     },
@@ -1340,50 +1420,74 @@
       "chains": [
         "Base"
       ],
-      "closed_daily_usd": 41615.0,
-      "current_7d_usd": 261696.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 38083.0,
+      "current_7d_usd": 262694.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "7891",
       "name": "Venice",
       "notification_eligible": false,
-      "previous_7d_usd": 278725.0,
-      "prior_closed_daily_usd": 39820.0,
+      "previous_7d_usd": 262184.0,
+      "prior_closed_daily_usd": 41615.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 42227.0,
-        "total30d": 1564226.0,
-        "total7d": 261696.0
+        "total24h": 37379.0,
+        "total30d": 1576614.0,
+        "total7d": 262694.0
       },
-      "tier": "very_strong"
+      "tier": "strong"
     },
     {
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 11819.0,
-      "current_7d_usd": 252920.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 15463.0,
+      "current_7d_usd": 235891.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "7966",
       "name": "Render Network BME",
       "notification_eligible": false,
-      "previous_7d_usd": 134177.0,
-      "prior_closed_daily_usd": 46416.0,
+      "previous_7d_usd": 138339.0,
+      "prior_closed_daily_usd": 11819.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 11669.0,
-        "total30d": 628665.0,
-        "total7d": 252920.0
+        "total24h": 15389.0,
+        "total30d": 641817.0,
+        "total7d": 235891.0
+      },
+      "tier": "strong"
+    },
+    {
+      "chains": [
+        "Solana"
+      ],
+      "closed_daily_usd": 453.0,
+      "current_7d_usd": 1122.81,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "8043",
+      "name": "sendfun Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": 118.53,
+      "prior_closed_daily_usd": 3.01,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 453.0,
+        "total30d": 1394.62,
+        "total7d": 1122.81
       },
       "tier": "watch"
     },
@@ -1391,24 +1495,25 @@
       "chains": [
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 4661.0,
-      "current_7d_usd": 29675.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 7312.0,
+      "current_7d_usd": 33628.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8201",
       "name": "SLVR",
       "notification_eligible": false,
-      "previous_7d_usd": 22460.0,
-      "prior_closed_daily_usd": 4599.0,
+      "previous_7d_usd": 22900.0,
+      "prior_closed_daily_usd": 4661.0,
       "reasons": [
+        "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 5665.0,
-        "total30d": 128088.0,
-        "total7d": 29675.0
+        "total24h": 7012.0,
+        "total30d": 130408.0,
+        "total7d": 33628.0
       },
       "tier": "watch"
     },
@@ -1418,7 +1523,7 @@
       ],
       "closed_daily_usd": null,
       "current_7d_usd": null,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [
         "incomplete_history"
@@ -1432,9 +1537,9 @@
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 5840.0,
-        "total30d": 261021.0,
-        "total7d": 39022.0
+        "total24h": 5956.0,
+        "total30d": 245261.0,
+        "total7d": 39339.0
       },
       "tier": "watch"
     },
@@ -1442,21 +1547,21 @@
       "chains": [
         "Ethereum"
       ],
-      "closed_daily_usd": 14.0,
+      "closed_daily_usd": 0.0,
       "current_7d_usd": 20.9,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8292",
       "name": "Fake World Assets V1",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 0.0,
+      "prior_closed_daily_usd": 14.0,
       "reasons": [
         "positive_after_zero_window"
       ],
       "rolling": {
-        "total24h": 14.0,
+        "total24h": 0.0,
         "total30d": 34.34,
         "total7d": 20.9
       },
@@ -1466,25 +1571,25 @@
       "chains": [
         "Solana"
       ],
-      "closed_daily_usd": 46380.0,
-      "current_7d_usd": 180841.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 44048.0,
+      "current_7d_usd": 220335.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8382",
       "name": "Sat Rush",
       "notification_eligible": false,
-      "previous_7d_usd": 3319.0,
-      "prior_closed_daily_usd": 41641.0,
+      "previous_7d_usd": 7527.0,
+      "prior_closed_daily_usd": 46380.0,
       "reasons": [
         "daily_threshold",
         "weekly_momentum",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 46380.0,
-        "total30d": 194597.0,
-        "total7d": 180841.0
+        "total24h": 44048.0,
+        "total30d": 237900.0,
+        "total7d": 220335.0
       },
       "tier": "very_strong"
     },
@@ -1494,7 +1599,7 @@
       ],
       "closed_daily_usd": null,
       "current_7d_usd": null,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [
         "incomplete_history"
@@ -1509,8 +1614,8 @@
       ],
       "rolling": {
         "total24h": 48102.0,
-        "total30d": 867797.0,
-        "total7d": 231120.0
+        "total30d": 861399.0,
+        "total7d": 203896.0
       },
       "tier": "watch"
     },
@@ -1518,23 +1623,23 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 661.0,
-      "current_7d_usd": 5054.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 552.0,
+      "current_7d_usd": 4941.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8651",
       "name": "Kinetiq KNTQ",
       "notification_eligible": false,
-      "previous_7d_usd": 2459.0,
-      "prior_closed_daily_usd": 1007.0,
+      "previous_7d_usd": 2663.0,
+      "prior_closed_daily_usd": 661.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 661.0,
-        "total30d": 28770.0,
-        "total7d": 5054.0
+        "total24h": 552.0,
+        "total30d": 29078.0,
+        "total7d": 4941.0
       },
       "tier": "watch"
     },
@@ -1549,24 +1654,24 @@
         "Base",
         "Elysium"
       ],
-      "closed_daily_usd": 216310.0,
-      "current_7d_usd": 1568041.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 230089.0,
+      "current_7d_usd": 1546523.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8691",
       "name": "Aero Slipstream",
       "notification_eligible": false,
-      "previous_7d_usd": 1386212.0,
-      "prior_closed_daily_usd": 256094.0,
+      "previous_7d_usd": 1404954.0,
+      "prior_closed_daily_usd": 216310.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 204858.0,
-        "total30d": 7398086.0,
-        "total7d": 1568041.0
+        "total24h": 226912.0,
+        "total30d": 7365193.0,
+        "total7d": 1546523.0
       },
       "tier": "very_strong"
     },
@@ -1576,20 +1681,20 @@
       ],
       "closed_daily_usd": 0.0,
       "current_7d_usd": 42.39,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8767",
       "name": "Fake World Assets V2",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
-      "prior_closed_daily_usd": 20.82,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
         "positive_after_zero_window"
       ],
       "rolling": {
         "total24h": 0.0,
-        "total30d": 3617.39,
+        "total30d": 3118.39,
         "total7d": 42.39
       },
       "tier": "watch"
@@ -1598,24 +1703,24 @@
       "chains": [
         "Hyperliquid L1"
       ],
-      "closed_daily_usd": 6526.0,
-      "current_7d_usd": 39442.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 6829.0,
+      "current_7d_usd": 41108.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "8941",
       "name": "Hyperliquid Outcomes",
       "notification_eligible": false,
-      "previous_7d_usd": 38561.0,
-      "prior_closed_daily_usd": 4773.0,
+      "previous_7d_usd": 36422.0,
+      "prior_closed_daily_usd": 6526.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 6526.0,
-        "total30d": 192189.0,
-        "total7d": 39442.0
+        "total24h": 6829.0,
+        "total30d": 192978.0,
+        "total7d": 41108.0
       },
       "tier": "watch"
     },
@@ -1623,24 +1728,24 @@
       "chains": [
         "Off Chain"
       ],
-      "closed_daily_usd": 19166.0,
-      "current_7d_usd": 179456.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 21446.0,
+      "current_7d_usd": 173090.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "9065",
       "name": "Papertrade",
       "notification_eligible": false,
-      "previous_7d_usd": 2609994.0,
-      "prior_closed_daily_usd": 28459.0,
+      "previous_7d_usd": 2332401.0,
+      "prior_closed_daily_usd": 19166.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 17801.0,
-        "total30d": 6485595.0,
-        "total7d": 179456.0
+        "total24h": 21520.0,
+        "total30d": 6401729.0,
+        "total7d": 173090.0
       },
       "tier": "strong"
     },
@@ -1649,23 +1754,23 @@
         "Solana",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 3674.0,
-      "current_7d_usd": 6733.38,
-      "day": "2026-12-23",
+      "closed_daily_usd": 187.0,
+      "current_7d_usd": 6872.82,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "9169",
       "name": "Sapling",
       "notification_eligible": false,
-      "previous_7d_usd": 278.78999999999996,
-      "prior_closed_daily_usd": 2938.0,
+      "previous_7d_usd": 281.8,
+      "prior_closed_daily_usd": 3674.0,
       "reasons": [
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 485.0,
-        "total30d": 8923.93,
-        "total7d": 6733.38
+        "total24h": 148.0,
+        "total30d": 9045.66,
+        "total7d": 6872.82
       },
       "tier": "watch"
     },
@@ -1680,76 +1785,50 @@
         "Base",
         "Elysium"
       ],
-      "closed_daily_usd": 5703.0,
-      "current_7d_usd": 48994.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 7053.0,
+      "current_7d_usd": 47132.0,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "9172",
       "name": "Aero Basic",
       "notification_eligible": false,
-      "previous_7d_usd": 41353.0,
-      "prior_closed_daily_usd": 7896.0,
+      "previous_7d_usd": 43625.0,
+      "prior_closed_daily_usd": 5703.0,
       "reasons": [
         "daily_threshold",
         "rolling_watch"
       ],
       "rolling": {
-        "total24h": 5273.0,
-        "total30d": 314029.0,
-        "total7d": 48994.0
+        "total24h": 7483.0,
+        "total30d": 309718.0,
+        "total7d": 47132.0
       },
       "tier": "watch"
     },
     {
       "chains": [
-        "Hyperliquid L1"
+        "BSC"
       ],
-      "closed_daily_usd": 0.0,
-      "current_7d_usd": null,
-      "day": "2026-12-23",
+      "closed_daily_usd": 4.18,
+      "current_7d_usd": 4.18,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [
-        "incomplete_history",
-        "no_prior_coverage"
+        "concentrated_latest_day"
       ],
-      "id": "9180",
-      "name": "Hyperliquid Earn",
+      "id": "9367",
+      "name": "MING",
       "notification_eligible": false,
-      "previous_7d_usd": null,
-      "prior_closed_daily_usd": null,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.0,
       "reasons": [
-        "new_listing_unconfirmed"
+        "positive_after_zero_window"
       ],
       "rolling": {
-        "total24h": 0.0,
-        "total30d": 0.0,
-        "total7d": 0.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Robinhood Chain",
-        "Ink"
-      ],
-      "closed_daily_usd": 2512.0,
-      "current_7d_usd": 11845.0,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "9322",
-      "name": "Quotrons",
-      "notification_eligible": false,
-      "previous_7d_usd": 7186.0,
-      "prior_closed_daily_usd": 753.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "rolling": {
-        "total24h": 2947.0,
-        "total30d": 22571.309999999998,
-        "total7d": 11845.0
+        "total24h": 4.18,
+        "total30d": 10113.18,
+        "total7d": 4.18
       },
       "tier": "watch"
     },
@@ -1758,24 +1837,23 @@
         "Base",
         "Robinhood Chain"
       ],
-      "closed_daily_usd": 7217.0,
-      "current_7d_usd": 179149.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 1.45,
+      "current_7d_usd": 176184.45,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
       "id": "9425",
       "name": "wstO Vault",
       "notification_eligible": false,
-      "previous_7d_usd": 17363.0,
-      "prior_closed_daily_usd": 47758.0,
+      "previous_7d_usd": 11713.0,
+      "prior_closed_daily_usd": 7217.0,
       "reasons": [
-        "daily_threshold",
         "weekly_momentum"
       ],
       "rolling": {
-        "total24h": 10.65,
-        "total30d": 237474.0,
-        "total7d": 179149.0
+        "total24h": 1.99,
+        "total30d": 237350.45,
+        "total7d": 176184.45
       },
       "tier": "watch"
     },
@@ -1783,37 +1861,13 @@
       "chains": [
         "Elysium"
       ],
-      "closed_daily_usd": 1754.0,
-      "current_7d_usd": 14128.0,
-      "day": "2026-12-23",
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 0.78,
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [],
-      "id": "9511",
-      "name": "Eloscape",
-      "notification_eligible": false,
-      "previous_7d_usd": 7127.0,
-      "prior_closed_daily_usd": 1915.0,
-      "reasons": [
-        "weekly_momentum"
-      ],
-      "rolling": {
-        "total24h": 1820.0,
-        "total30d": 92064.0,
-        "total7d": 14128.0
-      },
-      "tier": "watch"
-    },
-    {
-      "chains": [
-        "Starknet"
-      ],
-      "closed_daily_usd": 0.45,
-      "current_7d_usd": 1.21,
-      "day": "2026-12-23",
-      "enrichment_status": "separate_market_audit; revenue_event_preserved",
-      "flags": [],
-      "id": "9619",
-      "name": "Qubyt Launchpad",
+      "id": "9426",
+      "name": "eleos",
       "notification_eligible": false,
       "previous_7d_usd": 0.0,
       "prior_closed_daily_usd": 0.0,
@@ -1821,7 +1875,55 @@
         "positive_after_zero_window"
       ],
       "rolling": {
-        "total24h": 0.45,
+        "total24h": 0.0,
+        "total30d": 8.52,
+        "total7d": 0.7799999999999999
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Elysium"
+      ],
+      "closed_daily_usd": 2049.0,
+      "current_7d_usd": 14666.0,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9511",
+      "name": "Eloscape",
+      "notification_eligible": false,
+      "previous_7d_usd": 8638.0,
+      "prior_closed_daily_usd": 1754.0,
+      "reasons": [
+        "weekly_momentum"
+      ],
+      "rolling": {
+        "total24h": 1987.0,
+        "total30d": 91744.0,
+        "total7d": 14666.0
+      },
+      "tier": "watch"
+    },
+    {
+      "chains": [
+        "Starknet"
+      ],
+      "closed_daily_usd": 0.0,
+      "current_7d_usd": 1.21,
+      "day": "2026-12-24",
+      "enrichment_status": "separate_market_audit; revenue_event_preserved",
+      "flags": [],
+      "id": "9619",
+      "name": "Qubyt Launchpad",
+      "notification_eligible": false,
+      "previous_7d_usd": 0.0,
+      "prior_closed_daily_usd": 0.45,
+      "reasons": [
+        "positive_after_zero_window"
+      ],
+      "rolling": {
+        "total24h": 0.0,
         "total30d": 1.21,
         "total7d": 1.21
       },
@@ -1829,18 +1931,18 @@
     },
     {
       "chains": [
-        "Ink"
+        "Elysium"
       ],
       "closed_daily_usd": null,
       "current_7d_usd": null,
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "enrichment_status": "separate_market_audit; revenue_event_preserved",
       "flags": [
         "incomplete_history",
         "no_prior_coverage"
       ],
-      "id": "9711",
-      "name": "Octopad Launchpad",
+      "id": "9749",
+      "name": "Perpium",
       "notification_eligible": false,
       "previous_7d_usd": null,
       "prior_closed_daily_usd": null,
@@ -1848,24 +1950,24 @@
         "new_listing_unconfirmed"
       ],
       "rolling": {
-        "total24h": 17.26,
-        "total30d": 22.65,
-        "total7d": 22.65
+        "total24h": 0.0,
+        "total30d": 3.47,
+        "total7d": 3.47
       },
       "tier": "watch"
     }
   ],
   "coverage": {
-    "complete_14d_protocols": 984,
-    "daily_window_end": "2026-12-23",
-    "daily_window_start": "2026-11-24",
-    "incomplete_14d_protocols": 406,
-    "metadata_protocols": 1454,
-    "product_protocols": 1390,
+    "complete_14d_protocols": 981,
+    "daily_window_end": "2026-12-24",
+    "daily_window_start": "2026-11-25",
+    "incomplete_14d_protocols": 411,
+    "metadata_protocols": 1456,
+    "product_protocols": 1392,
     "scope": "Source metadata and observed daily history; missing protocol days are unknown",
-    "with_recent_daily_observation": 1058
+    "with_recent_daily_observation": 1059
   },
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "mode": "preview",
   "observations": {
     "1018": {
@@ -1938,7 +2040,7 @@
     },
     "122": {
       "positive_after_zero_window": false,
-      "weekly_momentum": false
+      "weekly_momentum": true
     },
     "1229": {
       "positive_after_zero_window": false,
@@ -2146,7 +2248,7 @@
     },
     "194": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "1962": {
       "positive_after_zero_window": false,
@@ -2213,7 +2315,7 @@
       "weekly_momentum": false
     },
     "220": {
-      "positive_after_zero_window": true,
+      "positive_after_zero_window": false,
       "weekly_momentum": false
     },
     "2221": {
@@ -2328,10 +2430,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "2491": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "251": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -2380,10 +2478,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "2643": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "2644": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -2402,7 +2496,7 @@
     },
     "270": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "2706": {
       "positive_after_zero_window": false,
@@ -2437,6 +2531,10 @@
       "weekly_momentum": false
     },
     "2792": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
+    "2797": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -2564,10 +2662,6 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
-    "3038": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
     "3041": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -2601,10 +2695,6 @@
       "weekly_momentum": false
     },
     "3180": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "3181": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -2789,7 +2879,7 @@
       "weekly_momentum": false
     },
     "3548": {
-      "positive_after_zero_window": true,
+      "positive_after_zero_window": false,
       "weekly_momentum": false
     },
     "3564": {
@@ -3137,7 +3227,7 @@
       "weekly_momentum": false
     },
     "4455": {
-      "positive_after_zero_window": false,
+      "positive_after_zero_window": true,
       "weekly_momentum": false
     },
     "4457": {
@@ -3942,7 +4032,7 @@
     },
     "6282": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "6283": {
       "positive_after_zero_window": false,
@@ -4273,7 +4363,7 @@
       "weekly_momentum": false
     },
     "6826": {
-      "positive_after_zero_window": false,
+      "positive_after_zero_window": true,
       "weekly_momentum": false
     },
     "6840": {
@@ -4374,7 +4464,7 @@
     },
     "7005": {
       "positive_after_zero_window": false,
-      "weekly_momentum": false
+      "weekly_momentum": true
     },
     "7012": {
       "positive_after_zero_window": false,
@@ -4462,7 +4552,7 @@
     },
     "7209": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "7220": {
       "positive_after_zero_window": false,
@@ -4509,7 +4599,7 @@
       "weekly_momentum": false
     },
     "7340": {
-      "positive_after_zero_window": true,
+      "positive_after_zero_window": false,
       "weekly_momentum": false
     },
     "7348": {
@@ -4774,7 +4864,7 @@
     },
     "7882": {
       "positive_after_zero_window": false,
-      "weekly_momentum": false
+      "weekly_momentum": true
     },
     "7883": {
       "positive_after_zero_window": false,
@@ -4866,7 +4956,7 @@
     },
     "8043": {
       "positive_after_zero_window": false,
-      "weekly_momentum": false
+      "weekly_momentum": true
     },
     "8044": {
       "positive_after_zero_window": false,
@@ -5146,7 +5236,7 @@
     },
     "854": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "8559": {
       "positive_after_zero_window": false,
@@ -5422,7 +5512,7 @@
     },
     "900": {
       "positive_after_zero_window": false,
-      "weekly_momentum": false
+      "weekly_momentum": true
     },
     "9065": {
       "positive_after_zero_window": false,
@@ -5598,7 +5688,7 @@
     },
     "9322": {
       "positive_after_zero_window": false,
-      "weekly_momentum": true
+      "weekly_momentum": false
     },
     "9328": {
       "positive_after_zero_window": false,
@@ -5625,7 +5715,7 @@
       "weekly_momentum": false
     },
     "9367": {
-      "positive_after_zero_window": false,
+      "positive_after_zero_window": true,
       "weekly_momentum": false
     },
     "9374": {
@@ -5645,10 +5735,6 @@
       "weekly_momentum": false
     },
     "9386": {
-      "positive_after_zero_window": false,
-      "weekly_momentum": false
-    },
-    "9392": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
@@ -5681,7 +5767,7 @@
       "weekly_momentum": true
     },
     "9426": {
-      "positive_after_zero_window": false,
+      "positive_after_zero_window": true,
       "weekly_momentum": false
     },
     "9427": {
@@ -5800,6 +5886,10 @@
       "positive_after_zero_window": false,
       "weekly_momentum": false
     },
+    "9638": {
+      "positive_after_zero_window": false,
+      "weekly_momentum": false
+    },
     "9652": {
       "positive_after_zero_window": false,
       "weekly_momentum": false
@@ -5807,111 +5897,48 @@
   },
   "preview_events": [
     {
-      "current_7d_usd": 442864.0,
-      "event_id": "906e57ea35f9f4ba2a638fdf8f556e481f990e6cf3631f838cbffdb3f16f902b",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "194",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 3698.0,
-      "event_id": "f9f305da4440149ca212b8c8626725f3af1a5ec908a171d792bfcb2f2f8ef346",
-      "first_period": "2026-12-23",
+      "current_7d_usd": 103308.0,
+      "event_id": "0c0575775aa6b7329e129629f5ce365b09fbb5091c0c428ff6a4c2b5fbe8c72b",
+      "first_period": "2026-12-24",
       "kind": "positive_after_zero_window",
       "notification_eligible": false,
-      "protocol_id": "3853",
+      "protocol_id": "6826",
       "status": "preview_unverified"
     },
     {
-      "current_7d_usd": 0.85,
-      "event_id": "d6c406c4d66cc9312ecfebb37c7b274774c3ddb72b1c92cee61debc6f0d58490",
-      "first_period": "2026-12-23",
+      "current_7d_usd": 1122.81,
+      "event_id": "e4ed1606cbfae5dd2659c9ad3cc5a36204b963a734034f80d0f21ab72d6d3ff7",
+      "first_period": "2026-12-24",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8043",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 220335.0,
+      "event_id": "589e2d9c93e97593df8573b7a7c0a2d0dcec220cf7630d35017dceb038e5fb7e",
+      "first_period": "2026-12-24",
+      "kind": "weekly_momentum",
+      "notification_eligible": false,
+      "protocol_id": "8382",
+      "status": "preview_unverified"
+    },
+    {
+      "current_7d_usd": 4.18,
+      "event_id": "2f598a4c5960f0ac86f91e26bfece699dd005ac159147b0644ba5f4c05d0b042",
+      "first_period": "2026-12-24",
       "kind": "positive_after_zero_window",
       "notification_eligible": false,
-      "protocol_id": "5472",
+      "protocol_id": "9367",
       "status": "preview_unverified"
     },
     {
-      "current_7d_usd": 78222.0,
-      "event_id": "912ea0a7740f63244b5a20df358a05ddda537f1a3acf9d4a80d05d74a9bf6ea4",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "6643",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 18868.0,
-      "event_id": "020716f959096e932e07310e5ba0404ff6ed7b4aeefd3b91c626a336cf90d767",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "6675",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 10180.0,
-      "event_id": "0600283b79606772dafa080b2e21d2c2628eb69a4552b162bb8b0780104b4cef",
-      "first_period": "2026-12-23",
+      "current_7d_usd": 0.78,
+      "event_id": "ec8dcd57115e4c6ca7e388238fc836fd8471dfca279e104c9a3ea1316b27aed1",
+      "first_period": "2026-12-24",
       "kind": "positive_after_zero_window",
       "notification_eligible": false,
-      "protocol_id": "7340",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 29675.0,
-      "event_id": "e3e65fd36ee421f8a8011241f38c04e7465502e288983f2aee9f453d794ca3ae",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "8201",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 42.39,
-      "event_id": "faeadaddc5cfc3d3b0b44a7bce96dc674bd7a4a4bbe9144874b7d1d252092029",
-      "first_period": "2026-12-23",
-      "kind": "positive_after_zero_window",
-      "notification_eligible": false,
-      "protocol_id": "8767",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 6733.38,
-      "event_id": "18db65a030d8c9dc2b2754836d3c04d8872acecfb8002c9b6aa51fe3c450b1bf",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "9169",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 11845.0,
-      "event_id": "40addada21f53d76198281fb6303b30bb4dda8eb0ae580e2def4410c911e100a",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "9322",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 179149.0,
-      "event_id": "988bd0c6134400059efbbf44d4a96efaaf55b4973fe256edeccf30549ddd3be9",
-      "first_period": "2026-12-23",
-      "kind": "weekly_momentum",
-      "notification_eligible": false,
-      "protocol_id": "9425",
-      "status": "preview_unverified"
-    },
-    {
-      "current_7d_usd": 1.21,
-      "event_id": "158105b48bcfd53263bc59c1151799631b48442ccef271a0b8fd58b073a210c5",
-      "first_period": "2026-12-23",
-      "kind": "positive_after_zero_window",
-      "notification_eligible": false,
-      "protocol_id": "9619",
+      "protocol_id": "9426",
       "status": "preview_unverified"
     }
   ],
